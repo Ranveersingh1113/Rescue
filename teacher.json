@@ -1,0 +1,71 @@
+{
+  "FUTURE_DELIVERY_REQUESTED": [
+    "ऑफिस टाइम में डिलीवरी नहीं ले पाऊंगा",
+    "ट्रेन पकड़नी है, अभी नहीं मिल पाएगा",
+    "शादी में गए हैं, वापस आने में दो दिन लगेंगे",
+    "my office closes early so i might not be around when the parcel arrives",
+    "the whole family is away for a festival right now",
+    "my parents are traveling so no one will be there to collect",
+    "office se nikalne mein time lagega, abhi nahi mil sakta",
+    "family wale sab bahar hain, koi nahi milega abhi",
+    "gao jaane ka plan ban gaya, aaj ghar khali rahega",
+    "இப்போ வீட்ல யாரும் இல்லை, பின்னர் வரணும்",
+    "அலுவலகம் போயிருக்கேன், டெலிவரி எடுக்க முடியாது",
+    "ஆபீஸ் டைம் முடிஞ்சு தான் வீடு வர முடியும்"
+  ],
+  "COD_NOT_READY": [
+    "चेंज नहीं है, कुछ और तरीका है क्या?",
+    "डिजिटल पेमेंट कर दूं, कैश नहीं चलेगा",
+    "नोट छोटे नहीं हैं, कुछ अरेंजमेंट हो सकता है?",
+    "is there a way to pay through my phone instead of giving notes",
+    "the delivery guy never has change and it becomes a hassle",
+    "my wallet is usually empty by the end of the month",
+    "paise ka arrangement abhi nahi ho paya, cash mein dikkat hai",
+    "change nahi mila abhi, exact paise ka scene nahi ban raha",
+    "paise nikaalne ke liye atm tak jaana padega, abhi nahi",
+    "கேஷ் கொடுக்க முடியாது, ஆன்லைன் பேமெண்ட் இருக்கா",
+    "பணம் கொடுக்கறதுக்கு பிரச்சனை, டிஜிட்டல் ஆப்ஷன் இருக்கா",
+    "சில்லறை இல்லாம போச்சு, வேற வழி இருக்கா"
+  ],
+  "ADDRESS_ISSUE": [
+    "दूसरी तरफ चला गया, गली गलत बता दी",
+    "गेट के पास नहीं आया, दूसरी बिल्डिंग में चला गया",
+    "पहुंच गया होगा गलत जगह, यहां नहीं आया",
+    "the lane behind our building confuses every new rider",
+    "sometimes the map shows the back gate instead of the front",
+    "the courier keeps going to the shop next door by mistake",
+    "address mein thoda confusion ho gaya, galat taraf chale gaye",
+    "ghar shift ho gaya tha, purana pata pe aa gaye shayad",
+    "building ka entry dusri side se hai, wahan confuse ho gaye",
+    "கொரியர் தவறான பக்கம் போயிருக்கான்",
+    "இடம் மாறிட்டது, புது அட்ரஸ் தெரியல"
+  ],
+  "CUSTOMER_REFUSED": [
+    "ये तो मेरे भाई ने ऑर्डर किया होगा शायद",
+    "परिवार में किसी ने मंगवाया है क्या?",
+    "ये मेरा नहीं लगता, किसी और का होगा",
+    "maybe my roommate bought something and forgot to tell me",
+    "i dont recall buying anything so it might be someone else",
+    "not certain if this parcel belongs to our flat or the one above",
+    "ye cheez shayad kisi aur ne order ki hogi, mujhe nahi pata",
+    "shayad galti se mera number daal diya kisine, mujhe nahi chahiye",
+    "kisi aur ka order aa gaya shayad, main toh expect nahi kar raha",
+    "வீட்டுல யாரோ வாங்கியிருக்கலாம், எனக்கு தெரியல",
+    "தவறுதலா என் பேர்ல வந்திருக்கா, எனக்கு தெரியாது",
+    "இது எனக்கு அனுப்பல, வேற யாரோ ஆர்டர் பண்ணிருக்கலாம்"
+  ],
+  "OTHER": [
+    "बारिश हो रही है क्या बाहर?",
+    "कितने बजे बंद होता है मार्केट?",
+    "कौन सी बस जाती है स्टेशन?",
+    "does this brand also sell kitchen towels in other colors",
+    "how long does the tracking usually take to update",
+    "can you tell me the recipe for that sweet everyone makes",
+    "ye product ka color aur kya options hain, bas jaanna tha",
+    "kitne din lagega normally aane mein, bas yahi poochna tha",
+    "packing kaise hoti hai, curious tha bas dekhne mein",
+    "இந்த ப்ராடக்ட் எப்படி யூஸ் பண்றது",
+    "டிராக்கிங் ஐடி எப்படி செக் பண்ணலாம்",
+    "இன்னிக்கு மழை வருமா"
+  ]
+}

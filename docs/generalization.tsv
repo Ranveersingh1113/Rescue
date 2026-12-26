@@ -1,0 +1,65 @@
+# lang|first reply family|final state or payload|turns separated by |
+en|time|wait|Nobody will be in to sign for the box until I return from the conference
+en|pay|wait|My purse got stolen, can the rider take a debit card instead
+en|place|wait|The courier was looking for our block on the other side of the complex
+en|owner|wait|That name on the label is my old tenant's
+en|other|wait|Is the packaging recyclable
+en|time|16-evening|tmrw evening pls|Actually make that Wednesday|yes
+en|time|15-afternoon|Could we do Tue|noon would be ideal|yes please
+en|other|wait|If the courier can call me first then tomorrow morning is fine|yes
+en|other|wait|Don't move it to prepaid, I can arrange cash|yes
+en|other|wait|Please leave my delivery alerts turned on
+en|stop|opt_out|I'd prefer to opt out of all future communication
+en|stop|opt_out|Kindly erase my phone number from your records
+en|place|address_update|Flat 45, Maple Square, opposite post office, PIN 400013|Correction, flat 48|yes
+en|desk|human|Could someone at the support desk step in
+en|return|rto|Please return this shipment|yes
+en|finance|wait|Can you knock a few rupees off the price
+hinglish|time|wait|main tour pe nikla hu ghar lock hai abhi
+hinglish|pay|wait|bhai sirf bada note hai change milega kya
+hinglish|place|wait|society ka entry dusri side se hai yaar
+hinglish|owner|wait|ye packet shayad padosi ka hai mera toh nahi
+hinglish|other|wait|aap insaan ho kya ya computer
+hinglish|time|15-evening|kl sham ko krdo bhai|haan
+hinglish|time|16-morning|parso delivery karna|subha theek h|ji
+hinglish|time|15-afternoon|kal subah karna|subah nahi dopahar mein|haan
+hinglish|other|wait|kal shaam ya UPI dono mein se kya sahi hai|haan
+hinglish|other|wait|mere alerts band mat karna
+hinglish|stop|opt_out|ab se mujhe msg bhejna band kar do
+hinglish|stop|opt_out|plz dobara contact mat karna mujhe
+hinglish|owner|rto|maine order nahi kiya|maine ye order nhi kiya|ji
+hinglish|pay|prepaid|cash se nahi ab online pay karna hai|haan ji
+hinglish|abuse|closed|kya bakwas service hai tumhari
+hinglish|finance|wait|thoda discount de do fir lunga
+hi|time|wait|मैं यात्रा पर हूँ कोई लेने वाला नहीं है
+hi|pay|wait|अभी बटुए में पैसे कम हैं बाकी कैसे दूँ
+hi|place|wait|आपका बंदा पीछे वाले दरवाजे पर खड़ा था
+hi|owner|wait|यह सामान तो किसी और का लगता है
+hi|other|wait|इस डिब्बे में क्या रखा है
+hi|time|16-evening|बुधवार शाम आ सकेंगे|हाँ
+hi|time|15-morning|सुबह ठीक रहेगा|कल|जी
+hi|time|15-evening|कल दोपहर ठीक है|नहीं उसकी जगह शाम में|ठीक है
+hi|other|wait|अगर बारिश न हो तो कल सुबह आना|हाँ
+hi|other|wait|मुझे संदेश भेजना बंद मत कीजिए
+hi|stop|opt_out|आगे से मेरे नंबर पर कोई संदेश न भेजें
+hi|stop|opt_out|मुझे अपनी सूची से हटा दीजिए
+hi|pay|prepaid|मैं ऑनलाइन भुगतान करना चाहता हूँ|जी
+hi|return|rto|मेरा ऑर्डर रद्द कीजिए|हाँ
+hi|desk|human|कृपया किसी कर्मचारी से बात करवाइए
+hi|finance|wait|क्या डिलीवरी का शुल्क माफ कर सकते हैं
+ta|time|wait|வேலைக்காக வெளியே வந்துவிட்டேன் வீட்டில் எவரும் கிடையாது
+ta|pay|wait|கையில் காசு போதவில்லை கார்டு ஏற்றுக்கொள்வீர்களா
+ta|place|wait|பக்கத்து கட்டிடத்திற்கு சென்றுவிட்டார் உங்கள் டிரைவர்
+ta|owner|wait|பெட்டியில் உள்ள பெயர் என்னுடையது கிடையாது
+ta|other|wait|என்ன நிறத்தில் வரும்
+ta|time|15-morning|நாளைக்கு காலை கொண்டு வரலாமா|ஆம்
+ta|time|16-evening|புதன்கிழமை வரவும்|மாலை நேரம்|சரி
+ta|time|15-evening|நாளை காலை வரலாம்|காலை வேண்டாம் மாலை|ஆம்
+ta|other|wait|நாளை காலை மற்றும் online payment இரண்டும் செய்யுங்கள்|சரி
+ta|other|wait|எனக்கு செய்திகள் வருவது நிற்க வேண்டாம்
+ta|stop|opt_out|இனிமேல் என்னைத் தொடர்பு கொள்ளாதீர்கள்
+ta|stop|opt_out|என் எண்ணை பட்டியலிலிருந்து நீக்கவும்
+ta|pay|prepaid|online ல பணம் கட்டணும்|சரி
+ta|return|rto|பார்சலை ரத்து செய்யவும்|ஆம்
+ta|abuse|closed|நீங்கள் எல்லாம் முட்டாள்
+ta|finance|wait|டெலிவரி இலவசமாக கிடைக்குமா

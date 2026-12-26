@@ -1,0 +1,120 @@
+en|missed|time|15-morning|Sorry, I was downstairs when he called. Can we try again?|Tuesday please|Before lunch, morning slot|+Yes, book that for me.|?date=Tomorrow the 15th|?slot=Morning|?confirm=Yes, confirmed.
+en|future|time|17-evening|I'm out of town till the 19th. Could I do Saturday?|Oh. My flatmate gets back on Thursday.|Thursday evening works for him|+Go ahead with Thursday evening.|?date=17 December|?slot=Evening
+en|missed|time|14-afternoon|Can the rider still come back today?|Not tonight, I work nights.|+Please book this afternoon, I'll be in.|?confirm=Yes please
+en|cod|time|16-morning|I'll have the cash on Wednesday. Can you move delivery?|Morning if you have it|+Yes that's right, Wednesday morning.|?date=16 Dec|?slot=Morning
+en|future|time|15-evening|Please can we move my parcel to Wednesday afternoon?|Actually that's my clinic day. Can you do the evening before instead?|I mean Tuesday evening|+That's it. Please confirm.|?date=Tuesday|?slot=Evening
+en|missed|time|16-afternoon|When can I get a second attempt?|Day after tomorrow, around 3?|Afternoon is fine, I don't need an exact time|+Yes book it.|?date=Wednesday|?slot=Afternoon
+en|missed|time|14-evening|I'd like to arrange another run, same address|आज हो सकता है क्या?|शाम को घर पर हूँ|+हाँ आज शाम की बुकिंग कर दें।|?date=आज|?slot=शाम
+en|refused|time|17-morning|I told him no because the shop was shut. I still want it, can you reschedule?|17th Dec|Morning. The shutters go up at 9.|+Yes please, the 17th in the morning.|?date=Thursday|?slot=Morning
+en|future|time|15-afternoon|Could you check what slots are open for tomorrow?|Is the middle one the afternoon?|+Book me in for tomorrow afternoon, please.|?confirm=Confirmed
+en|missed|time|16-evening|I missed this one. Another delivery please|tomorow eve|Hang on, I read the wrong roster. Wednesday, same slot|+Yes, please book Wednesday evening.|?date=Wednesday|?slot=Evening
+en|address|place|address:8C Willow Arcade Lower Parel:opposite Kite Clinic:400013|Your guy went to the old place! Can you correct my address?|8C Willow Arcade Lower Parel|opposite Kite Clinic|400013|+Yep, save that address.|?house=8C|?area=Willow Arcade Lower Parel|?landmark=opposite Kite Clinic|?pincode=400013
+en|address|place|address:12 Copper Lane Fort:near Plum Books:400001|The PIN on this parcel is off. How do I update delivery details?|12 Copper Lane Fort, Mumbai, 40001|near Plum Books|Left out a zero, sorry. Correct PIN is 400001|+Please use the corrected address, yes.|?house=12|?area=Copper Lane Fort|?pincode=400001|?landmark=near Plum Books
+en|address|place|address:306 Mango House Fort:beside Bell Bakery:400001|Can you fix the flat number before you send it out?|305 Mango House Fort|beside Bell Bakery, PIN 400001|Sorry! 306, not 305. That's exactly what I got wrong last time.|+Confirm 306 Mango House Fort, beside Bell Bakery, 400001.|?house=306|?area=Mango House Fort|?landmark=beside Bell Bakery|?pincode=400001
+en|address|place|address:B7 Tulip Mill Lower Parel:Gate 2 of Poppy Park:400013|I need to change where it's going|B7 Tulip Mill Lower Parel. Gate 2 of Poppy Park. 999999|That's my saved dummy code, my bad. PIN is 400013|+Yes update it now.|?house=B7|?area=Tulip Mill Lower Parel|?landmark=Gate 2 of Poppy Park|?pincode=400013
+en|missed|place|address:41 Paper Street Fort:across from Blue Teapot:400001|It says unavailable but your map has the wrong address|PIN 400001, Mumbai|41 Paper Street Fort|across from Blue Teapot|+That's the right place, please change it.|?area=Paper Street Fort|?house=41|?pincode=400001|?landmark=across from Blue Teapot
+en|address|place|address:5A Cedar Court Lower Parel:next to Loom Cafe:400013|Can we use my work address for this one?|5A Cedar Court Lower Parel, Mumbai 400013|next to Loom Cafe|+Yes, use the office for this delivery.|?area=Cedar Court Lower Parel|?house=5A|?landmark=next to Loom Cafe|?pincode=400013
+en|cod|pay|prepaid|Can I pay on my phone instead of finding change?|Do I get a payment link here?|+Yes, switch to prepaid and send me the link.|?confirm=Yes, please do.
+en|cod|pay|prepaid|The ATM is down. Do you take UPI online?|I haven't paid anything yet|+Please convert this cash order to prepaid.|?confirm=Yes I confirm
+en|missed|pay|prepaid|I'd like to pay before the next attempt, is that possible?|My dad will receive it and he won't have cash|+Yes, text me the online payment link.|?confirm=Yes
+en|cod|pay|prepaid|If I pay online does the courier still collect money?|ok got it|+haan cash ki jagah prepaid kar do, link bhejo|?confirm=haan pakka
+en|refused|owner|rto|I didn't order anything from this store|I checked with my sister too. Nobody here placed this.|+Please return it to the seller.
+en|refused|return|rto|Can you cancel this parcel? The replacement already came|It's a duplicate, I won't accept another|+Yes, send this one back.
+en|missed|owner|rto|This delivery isn't mine. Are you sure you have the right person?|No one else uses my number. I definitely didn't order this.|+I confirm, return to sender.
+en|future|return|rto|Is it too late to refuse delivery?|I've moved away for good, no point trying again|+Yes please, return the parcel.
+en|cod|pay|opt_out|How do I pay online?|STOP
+en|refused|owner|wait|I don't remember ordering this|Might be my son's. Let me ask. Don't do anything yet.
+en|missed|time|wait|Any chance of tomorrow afternoon?|No hold on, don't book it|I'll check my hours first
+en|address|desk|human|I need a person from your delivery team please|Can someone from the desk take this chat?
+en|cod|finance|human|I've been charged twice. Can I have my money back?|Please put me through to a person to sort out the refund
+en|missed|other|closed|What happened at the gate?|You useless idiots, fuck off
+hi|future|time|16-evening|बुधवार को फिर से भेज सकते हो क्या|सुबह घर में पूजा है|शाम का समय मिल जाएगा?|+हाँ जी बुधवार शाम पक्का कर दो|?date=बुधवार|?slot=शाम
+hi|missed|time|14-afternoon|फोन साइलेंट पर था। आज दोबारा आ पाएँगे भैया?|दोपहर में बच्चे भी आ जाएँगे|+जी आज दोपहर ही भेज दीजिए।|?date=आज|?slot=दोपहर
+hi|refused|owner|15-afternoon|मैंने तो कुछ मंगाया ही नहीं है|अच्छा अभी पता चला बहू ने मंगाया है। कल भिजवा दो|दोपहर ठीक रहेगी|+जी हाँ, कल दोपहर की डिलीवरी तय कर दें|?date=कल|?slot=दोपहर
+hi|future|time|17-morning|अगले हफ्ते तक रोक कर रखना हो तो क्या करना होगा?|फिर इसी हफ्ते का आखिरी कौन सा दिन मिलेगा?|गुरुवार सुबह रख सकते हैं?|+हाँ 17 तारीख सुबह कर दीजिए|?date=17 दिसंबर|?slot=सुबह
+hi|cod|time|15-evening|नकद रुपए कल मिलेंगे तब भिजवा सकते हैं?|पहले शाम का वक्त देखना|+हाँ, कल शाम को ही भेजो|?date=कल|?slot=शाम
+hi|missed|time|16-morning|दुबारा डिलीवरी चाहिए|पंद्रह तारीख को सुबह|नहीं नहीं पंद्रह को तो छुट्टी नहीं है, सोलह लिखो|+सही है बुधवार सुबह कर दो।|?date=16 दिसंबर|?slot=सुबह
+hi|missed|time|14-evening|अभी सामान कहाँ है, दोबारा कब ला सकते हो?|मैं पाँच बजे तक दुकान में रहूँगी|आज शाम चुन सकती हूँ?|+जी बिल्कुल, आज शाम।|?date=आज|?slot=शाम
+hi|future|time|17-afternoon|गुरुवार को पार्सल लाना है|रात को मत भेजना|दोपहर में आ पाओगे?|+हाँ दोपहर का समय रख दो।|?date=गुरुवार|?slot=दोपहर
+hi|missed|time|15-morning|फिर से भेजना है कैसे करें|हिंदी टाइप नहीं हो रही|kal subah milega?|+haan kal morning book karna please|?date=kal|?slot=morning
+hi|future|time|16-afternoon|परसों घर पर रहूँगा उस दिन पार्सल दे जाना|ढाई बजे के आसपास कौन सा समय चुनना पड़ेगा|+ठीक है परसों दोपहर तय कर दें|?date=बुधवार|?slot=दोपहर
+hi|address|place|address:२४ मोर गली फोर्ट:नीली टंकी के सामने:400001|पते में गली का नाम छूट गया है|२४ मोर गली फोर्ट|नीली टंकी के सामने|पिन 400001 है|+जी यही पता डाल दें।|?house=२४|?area=मोर गली फोर्ट|?landmark=नीली टंकी के सामने|?pincode=400001
+hi|address|place|address:71 कमल भवन लोअर परेल:पीला गेट:400013|कृपया पता सुधारना है मेरा|71 कमल भवन लोअर परेल, मुंबई|पहचान के लिए पीला गेट लिखो। पिन 400031|अरे उल्टा हो गया 400013 सही है|+हाँ अब सही है, बदल दें|?house=71|?area=कमल भवन लोअर परेल|?landmark=पीला गेट|?pincode=400013
+hi|address|place|address:A12 चंदन निवास फोर्ट:गुलाब डेयरी के बगल में:400001|नया पता लिखना है, अंग्रेज़ी में लिखना ज़रूरी है क्या?|A12 चंदन निवास फोर्ट|पिन 400001|गुलाब डेयरी के बगल में|+बस यही पता पक्का है, डाल दीजिए।|?pincode=400001|?house=A12|?area=चंदन निवास फोर्ट|?landmark=गुलाब डेयरी के बगल में
+hi|missed|place|address:19/2 किरण चॉल लोअर परेल:पानी की टंकी के पीछे:400013|हम घर पर ही थे। उनके पास पता पुराना था। बदलना है|19/2 किरण चॉल लोअर परेल|पानी की टंकी के पीछे, पिन 40013|एक शून्य और है 400013|+सही पकड़ा, इसी पर भिजवाओ|?house=19/2|?area=किरण चॉल लोअर परेल|?landmark=पानी की टंकी के पीछे|?pincode=400013
+hi|address|place|address:402 Badal Flats Fort:near Star Tailors:400001|फ्लैट नंबर गलत है बदल दोगे?|अंग्रेजी में भेज रहा हूँ|402 Badal Flats Fort, near Star Tailors, Mumbai 400001|+हाँ जी ठीक है अब यही रखो|?house=402|?area=Badal Flats Fort|?landmark=near Star Tailors|?pincode=400001
+hi|address|place|address:8 नीलम सदन लोअर परेल:सूरज होटल के पास:400013|घर की जगह दफ्तर में मंगाना है, पता बदल पाएँगे?|मुंबई का पिन 400013 है|8 नीलम सदन लोअर परेल|सूरज होटल के पास|+जी हाँ इस नए पते पर भेजें।|?house=8|?area=नीलम सदन लोअर परेल|?landmark=सूरज होटल के पास|?pincode=400013
+hi|cod|pay|prepaid|खुले पैसे नहीं हैं फोन से पहले ही चुका दूँ क्या?|लिंक आप भेजोगे या डिलीवरी वाला?|+हाँ ऑनलाइन भुगतान का लिंक भेज दीजिए|?confirm=जी हाँ
+hi|cod|pay|prepaid|नकद की जगह ऑनलाइन का क्या तरीका है|मैं खुद ही भरूँगी|+जी मेरा ऑर्डर प्रीपेड कर दीजिए।|?confirm=हाँ कर दो
+hi|future|pay|prepaid|ये जो पैसे देने हैं वो अभी दे सकते हैं क्या ऑनलाइन|UPI से करना है|+हाँ लिंक भेजो, कैश वाला हटा दो|?confirm=हाँ सही है
+hi|cod|pay|prepaid|पार्सल आने से पहले कार्ड से पैसे देने हैं, हो जाएगा?|पैसे अभी दिए नहीं मैंने|+जी प्रीपेड कर के लिंक भेज दीजिए।|?confirm=हाँ पक्का
+hi|refused|owner|rto|ये ऑर्डर किसका है? मैंने नहीं किया|घरवालों से पूछ लिया किसी ने भी नहीं मँगाया|+हाँ इसे वापस कर दीजिए।
+hi|refused|return|rto|मैंने मना किया था ये सामान नहीं चाहिए|बाज़ार से ले लिया है अब|+जी वापस भेज दें इसे
+hi|cod|return|rto|खर्चा ज़्यादा हो गया अब ये पार्सल रद्द करना है|नहीं बाद में भी नहीं चाहिए|+हाँ जी कंपनी को लौटा दो
+hi|missed|owner|rto|हमारे यहाँ से कोई ऑर्डर नहीं हुआ है|बेटे से बात हो गई उसका भी नहीं है|+हाँ भेजने वाले को लौटा दीजिए
+hi|address|place|wait|मेरे मकान का नंबर ठीक करना है|नंबर 38 है|बाकी पता शाम को बताऊँगी अभी मत बदलना
+hi|cod|pay|wait|लिंक से पैसे दे सकता हूँ क्या|अभी लिंक मत भेजना, पहले पिताजी से पूछ लूँ
+hi|missed|time|opt_out|कब तक आओगे दोबारा?|कल का सोच रहे थे|STOP
+hi|future|other|human|मेरा सामान अभी किस गोदाम में रखा है?|डेस्क पर किसी कर्मचारी से बात करवा दीजिए
+hi|refused|owner|wait|मुझे याद नहीं मैंने ऐसा कुछ मँगाया है|शायद बिटिया ने मंगाया होगा|अभी लौटाना मत, मैं पूछता हूँ
+hi|missed|other|closed|दरवाजे तक तो कोई आया ही नहीं था|हरामखोरों, भाड़ में जाओ
+hinglish|missed|time|15-morning|boss lift me tha, reattempt ka kya scene hai|tmrw subah possible?|+haan kal morning mein daal do|?slot=morning|?date=kal
+hinglish|future|time|17-evening|weekend pe ghar aaunga saturday ko delivery ho sakti hai?|chalo fir roomie ko bolta hu thurs ko le lega|evening wala option hai na|+yes thursday evening fix kar do|?date=17 dec|?slot=evening
+hinglish|missed|time|14-evening|wapas aa sakte kya aaj hi|dopahar me nahi hu|shaam ki slot dikhao|+haan aaj shaam ka kar do plz|?slot=shaam|?date=aaj
+hinglish|cod|time|16-afternoon|cash arrange hone tak 2 din ka time de do parcel ke liye|16 ko|lunch ke baad mtlb afternoon|+haan wed afternoon ka book kro|?date=Wednesday|?slot=afternoon
+hinglish|refused|owner|15-evening|ye kiska parcel hai yaar maine kuch order nai kiya|acha bhai ka hai wo bol raha le lena 😅|kal sham ko mil skta hai?|+haan pls kal evening bhej dena|?date=kal|?slot=evening
+hinglish|future|time|17-morning|delivery 16 dec se aage shift karni hai|17 chalega|subah ka rakh sakte ho? uske baad exam hai|+done 17 morning pakka|?date=17 Dec|?slot=morning
+hinglish|missed|time|15-afternoon|retry ke liye koi option h?|kal ke liye dekhna|morning soch rha tha but meeting aa gayi|+kal afternoon book krdo pls|?slot=afternoon|?date=tomorrow|?confirm=haan pakka
+hinglish|missed|time|16-evening|bhai kal office ka address same hai bas delivery ka din badalna hai|tuesday nhi wednesday chahiye|eve me|+yes wed evening lock kar do|?date=wednesday|?slot=evening
+hinglish|future|time|14-afternoon|abhi plan cancel ho gaya mera, aaj hi aa sakta parcel?|can we continue in english please|Today after lunch, afternoon slot|+Yes, schedule it please.|?date=Today|?slot=Afternoon
+hinglish|missed|time|16-morning|next attempt kab hai ji|kal nahi ho payega parso aa jana|subeh mil jaunga ghar pe|+haan parso morning ka confirm hai|?slot=morning|?date=16 December
+hinglish|address|place|address:3B Lotus Shed Lower Parel:chai stall ke peeche:400013|arre yaar building miss hai address me|3B Lotus Shed Lower Parel|chai stall ke peeche|pin 400013 hai|+haan save krdo ab|?house=3B|?area=Lotus Shed Lower Parel|?landmark=chai stall ke peeche|?pincode=400013
+hinglish|address|place|address:27 Pearl Walk Fort:Bagel Hut ke samne:400001|pin code galat gya order me update krwana hai|27 Pearl Walk Fort, Bagel Hut ke samne|40001|oops 400001|+yes ab sahi hai change kar do|?house=27|?area=Pearl Walk Fort|?landmark=Bagel Hut ke samne|?pincode=400001
+hinglish|missed|place|address:E4 Rainbow Society Lower Parel:near cycle stand:400013|didi delivery wale ko wrong flat dikh raha tha correct karna hai|E4 Rainbow Society Lower Parel, 400013|near cycle stand|+bilkul yehi address laga do|?house=E4|?area=Rainbow Society Lower Parel|?landmark=near cycle stand|?pincode=400013
+hinglish|address|place|address:103 Pebble Plaza Fort:beside Dosa Hub:400001|new address bheju kya idhar?|mumbai 400001|103 Pebble Plaza Fort|opp Dosa Hub|sorry opposite nai hai beside Dosa Hub likhna|+haan updated wala confirm hai|?house=103|?area=Pebble Plaza Fort|?landmark=beside Dosa Hub|?pincode=400001
+hinglish|address|place|address:62 Kesari Niwas Lower Parel:mandir wali gali:400013|ghar pe shift karna hai parcel ka address|62 Kesari Niwas Lower Parel|mandir wali gali, Mumbai 400099|ek min dusre ghar ka pin de diya. yahan 400013 hai|+haan ji correct, update kr do|?house=62|?area=Kesari Niwas Lower Parel|?landmark=mandir wali gali|?pincode=400013
+hinglish|address|place|address:9/1 Juno Lane Fort:behind Pink Salon:400001|bhai pura pata change hoga?|9/1 Juno Lane Fort|pin 400001|landmark ke liye behind Pink Salon daalna|+ha isi pe bhejo|?house=9/1|?area=Juno Lane Fort|?landmark=behind Pink Salon|?pincode=400001
+hinglish|cod|pay|prepaid|cod ko online karne ka option kidhar hai|cash nahi rakhti mein|+haan payment link bhejdo idhar hi|?confirm=haan kar do
+hinglish|cod|pay|prepaid|gpay chalega kya advance me?|link pe khud payment karna hoga na?|+ok prepaid me convert kr de bhai|?confirm=yes confirm
+hinglish|missed|pay|prepaid|watchman receive karega cash kaise du, online ho jayega kya|haan mujhe pehle pay karna hai|+yes pls send the payment link|?confirm=Yes
+hinglish|cod|pay|prepaid|cod hi rakhna tha but ab change chahiye online me|ek sec card dekh lu|+mil gaya, haan prepaid kardo|?confirm=pakka haan
+hinglish|refused|owner|rto|bro ye mera order nahi h|flat group me bhi pucha koi nai le raha|+haan return to sender kar do
+hinglish|refused|return|rto|mujhe parcel cancel karana hai|size galat select ho gaya hai new order kar diya|+yes ye wala wapas bhejo
+hinglish|future|return|rto|ab nhi chahiye yaar shaadi nikal gayi|next day bhi kaam ka nahi hai|+ji haan return krdo seller ko
+hinglish|refused|owner|rto|aisa kuch nhi mangaya boss|mummy papa dono ko check kar lia unka bhi nahi|+pakka mera nahi hai, wapas bhej do
+hinglish|future|time|wait|kal ya parso kab aa sakta hai?|morning aur evening dono ka chance hai|decide nai kiya abhi book mat karna
+hinglish|cod|finance|wait|prepaid pe kitna discount doge bhai|agar free delivery ho tabhi karna warna rehne do
+hinglish|address|place|opt_out|pin sahi kaise karu|ruk ja|stop
+hinglish|missed|other|human|rider ne bina aaye missed dal diya kya?|complaint karni hai human agent ko connect karo
+hinglish|cod|pay|wait|online karu ya cash rakhu?|nahi link mat bhejo abhi, wallet check kar raha hu
+hinglish|refused|owner|wait|mere naam pe order kisne kiya yeh|shayad wife ka hoga|return mat karna abhi bhai
+ta|missed|time|14-evening|அண்ணா மிஸ்டு கால் இப்பதான் பார்த்தேன். இன்னைக்கு திரும்ப வர முடியுமா?|சாயங்காலம் வீட்டுல இருப்பேன்|+சரி இன்னைக்கு மாலை புக் பண்ணிடுங்க|?date=இன்று|?slot=மாலை
+ta|future|time|16-morning|நாளை மறுநாள் டெலிவரி கிடைக்குமா?|காலை நேரம் வேணும். மதியம் ஊருக்கு கிளம்புறோம்|+ஆமா புதன்கிழமை காலை உறுதி பண்ணுங்க|?date=புதன்கிழமை|?slot=காலை
+ta|missed|time|15-afternoon|மறுபடியும் பார்சல் அனுப்பணும்னா என்ன செய்யணும்?|நாளைக்கு எந்த நேரம் இருக்கு?|மதியம் ஓகே|+ஆமாங்க நாளைக்கு மதியம் அனுப்புங்க|?date=நாளை|?slot=மதியம்
+ta|refused|owner|17-evening|நான் இந்த ஆர்டரே போடலையே|ஒரு நிமிஷம் தம்பிகிட்ட கேக்குறேன்|அவன் தான் வாங்கிருக்கான். வியாழன் கொடுக்க முடியுமா?|மாலை வேணும்|+சரி வியாழன் மாலை கொண்டு வாங்க|?date=வியாழக்கிழமை|?slot=மாலை
+ta|cod|time|15-morning|இன்னைக்கு காசு இல்ல, நாளைக்கு வரச் சொல்ல முடியுமா?|காலையில கடையில இருப்பேன்|+ஆமா நாளை காலை போட்டுடுங்க|?date=நாளை|?slot=காலை
+ta|future|time|17-afternoon|வெள்ளிக்கிழமைக்கு டெலிவரியை மாத்தணும்|அப்ப ஒரு நாள் முன்னால வியாழன் கிடைக்குமா?|மதியத்துக்கு இடம் இருக்கா?|+சரி வியாழன் மதியம் பதிவு செய்ங்க|?date=டிசம்பர் 17|?slot=மதியம்
+ta|missed|time|16-evening|நேத்து சொன்ன நேரத்துக்கு வரல. எப்ப திருப்பி அனுப்புவீங்க?|செவ்வாய் மாலை வரலாமே|இல்ல இருங்க செவ்வாய் வேலையிருக்கு. புதன் அதே நேரம்?|+ஆமாம் புதன்கிழமை மாலை முடிவு பண்ணிடலாம்|?date=புதன்|?slot=மாலை
+ta|missed|time|14-afternoon|வீட்டுக்கு வந்துட்டேன் இப்ப பார்சல் திரும்ப அனுப்ப முடியுமா|Can I type in English?|Is this afternoon still available?|+Yes please book today afternoon.|?date=Today|?slot=Afternoon
+ta|future|time|17-morning|17 தேதி தான் ஊர்ல இருப்பேன் அப்போ கொண்டு வர முடியுமா|மாலை வேண்டாம்|காலைல கிடைச்சா நல்லது|+ஆமா 17ஆம் தேதி காலை புக் பண்ணுங்க|?date=17 டிசம்பர்|?slot=காலை
+ta|missed|time|15-evening|டெலிவரி நேரத்தை மாத்தணும்|naalaiku pls|evening slot iruka|+ama tomorrow evening confirm pannunga|?date=tomorrow|?slot=evening
+ta|address|place|address:14 மயில் தெரு ஃபோர்ட்:பச்சை கேட் அருகில்:400001|வீட்டு அட்ரஸ் தப்பா இருக்கு மாத்தணும்|14 மயில் தெரு ஃபோர்ட்|பச்சை கேட் அருகில்|பின்கோடு 400001|+ஆமா இந்த முகவரிக்கு மாத்துங்க|?house=14|?area=மயில் தெரு ஃபோர்ட்|?landmark=பச்சை கேட் அருகில்|?pincode=400001
+ta|address|place|address:6D Thendral Homes Lower Parel:near Rose Pharmacy:400013|டோர் நம்பர் பாதிதான் வந்திருக்கு சரி பண்ணலாமா?|6D Thendral Homes Lower Parel, Mumbai|near Rose Pharmacy, 40013|ஒரு பூஜ்ஜியம் விட்டுட்டேன் 400013|+இப்ப சரி அப்டேட் பண்ணிடுங்க|?house=6D|?area=Thendral Homes Lower Parel|?landmark=near Rose Pharmacy|?pincode=400013
+ta|address|place|address:32 நிலா இல்லம் லோயர் பரேல்:பூக்கடை எதிரில்:400013|புது முகவரி தரட்டுமா பழைய வீட்டுல யாரும் இல்ல|பின் 400013|32 நிலா இல்லம் லோயர் பரேல்|பூக்கடை எதிரில்|+சரிங்க இதுக்கே அனுப்பிடுங்க|?house=32|?area=நிலா இல்லம் லோயர் பரேல்|?landmark=பூக்கடை எதிரில்|?pincode=400013
+ta|missed|place|address:221 Lotus Yard Fort:behind Orange Mart:400001|அவர் பக்கத்து தெருவுக்கு போயிட்டார், முகவரி திருத்தணும்|221 Lotus Yard Fort|behind Orange Mart|400010|அது இல்ல சரியான பின் 400001|+ஆமாம் இப்ப உள்ளதையே வச்சுக்கோங்க|?house=221|?area=Lotus Yard Fort|?landmark=behind Orange Mart|?pincode=400001
+ta|address|place|address:5/6 கடல் வீதி ஃபோர்ட்:பேருந்து நிலையம் பக்கத்தில்:400001|முழு விலாசம் எங்கே தரணும்?|5/6 கடல் வீதி ஃபோர்ட்|பேருந்து நிலையம் பக்கத்தில்|மும்பை 400001|+ஆமாம் இதுதான் சரியான விலாசம் மாற்றுங்கள்|?house=5/6|?area=கடல் வீதி ஃபோர்ட்|?landmark=பேருந்து நிலையம் பக்கத்தில்|?pincode=400001
+ta|address|place|address:81 Mullai Court Lower Parel:opposite Mango School:400013|அக்கா வீட்டு அட்ரஸ் கொடுக்கணும் மாத்த முடியுமா|18 Mullai Court Lower Parel, opposite Mango School, 400013|வீட்டு நம்பர் 81. 18 இல்ல|+ஆமா 81க்கு மாத்தி சேவ் பண்ணுங்க|?house=81|?area=Mullai Court Lower Parel|?landmark=opposite Mango School|?pincode=400013
+ta|cod|pay|prepaid|கையில பணம் இல்ல. ஆன்லைன்ல முன்னாடியே கட்ட முடியுமா?|எப்படி லிங்க் வரும்?|+சரி ப்ரீபெய்டுக்கு மாத்தி லிங்க் அனுப்புங்க|?confirm=ஆமா அனுப்புங்க
+ta|cod|pay|prepaid|சில்லறை இல்லைங்க யுபிஐல இப்பவே தரலாமா|பார்சல் அம்மா வாங்கிக்குவாங்க|+ஆமா பணம் கட்ட லிங்க் அனுப்புங்க|?confirm=ஆம்
+ta|missed|pay|prepaid|மறுபடி வரும்போது காசு தர வேண்டாம்னா இப்ப ஆன்லைன்ல செலுத்தலாமா?|நானே செலுத்திடுறேன்|+ஆம் ஆன்லைன் கட்டணத்திற்கு மாற்றவும்|?confirm=ஆம் மாற்றுங்கள்
+ta|cod|pay|prepaid|கேஷ் ஆன் டெலிவரி போட்டுட்டேன், அதை ஆன்லைனுக்கு மாத்தலாமா|link inga varuma?|+yes prepaid ah mathunga link anupunga|?confirm=Yes please
+ta|refused|owner|rto|இது என்னோட ஆர்டர் கிடையாது|வீட்ல யாருமே இதை வாங்கல கேட்டுட்டேன்|+திருப்பி அனுப்பிடுங்க வேண்டாம்
+ta|refused|return|rto|இந்த பார்சல் கேன்சல் பண்ண சொல்லியிருந்தேனே|வேற கலர் வாங்கிட்டேன் இது வேணாம்|+ஆமாம் இதை திரும்ப அனுப்புங்க
+ta|future|return|rto|லேட் ஆயிடுச்சு இனி இந்த சாமான் தேவையில்லை|வேற நாளும் கொண்டு வர வேண்டாம்|+சரி கடைக்கே திருப்பி அனுப்பிடுங்க
+ta|missed|owner|rto|நான் எதுவுமே ஆர்டர் செய்யலையே|இல்லங்க இது எங்க வீட்டுல யாருக்கும் இல்ல|+ஆமாம் அனுப்பினவங்களுக்கே திருப்பி கொடுத்துடுங்க
+ta|missed|time|wait|நாளை காலையில வர முடியுமா?|இருங்க நாளைக்கு ஊருக்கு போக வேண்டியிருக்கும்|இப்ப எதுவும் புக் பண்ணாதீங்க
+ta|address|place|wait|எங்க பின்கோடு மாத்தணும்|கோடு மட்டும் தெரியும் 400013|வீட்டு எண் கேட்டுட்டு சொல்றேன்
+ta|cod|pay|opt_out|பணம் கட்டுற லிங்க் எப்படிக் கிடைக்கும்?|Stop
+ta|refused|owner|wait|எனக்கு தெரியாம யாரு ஆர்டர் போட்டது?|மகளா இருக்கலாம் போனை எடுக்கல|உடனே திருப்பி அனுப்ப வேண்டாம்
+ta|cod|finance|human|ஏற்கனவே பணம் போயிடுச்சு திரும்ப தருவீங்களா?|ஆபீஸ்ல யாராவது பேசுங்க ரீஃபண்ட் விஷயமா
+ta|missed|other|closed|எப்ப வந்தாரு உங்க ஆளு?|போடா நாயே முட்டாள்

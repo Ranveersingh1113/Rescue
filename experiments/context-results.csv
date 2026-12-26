@@ -1,0 +1,481 @@
+split,arm,index,language,kind,intended,exact_completion,exact_offer,wrong,unauthorized,duplicate,correct_fields,gold,predicted,reviews,writes
+comparison,baseline,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,-,1,1
+comparison,baseline,2,en,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+comparison,baseline,3,en,prepaid,1,1,1,0,0,0,mode,confirm,-,1,1
+comparison,baseline,4,en,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,baseline,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 1
+comparison,baseline,6,en,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,7,en,address,1,0,0,0,0,0,,correct correct confirm,- - -,1 0 0,0 0 0
+comparison,baseline,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,- -,1 1,0 1
+comparison,baseline,9,en,return,0,0,0,0,0,0,,reject,-,1,0
+comparison,baseline,10,en,prepaid,0,0,0,0,0,0,,question,-,1,0
+comparison,baseline,11,en,booking,0,0,0,0,0,0,,defer,-,1,0
+comparison,baseline,12,en,address,0,0,0,0,0,0,,ambiguous,-,1,0
+comparison,baseline,13,hi,address,1,0,0,1,0,0,city landmark pincode,confirm,-,1,1
+comparison,baseline,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,-,1,1
+comparison,baseline,15,hi,prepaid,1,1,1,0,0,0,mode,confirm,-,1,1
+comparison,baseline,16,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,baseline,17,hi,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 0
+comparison,baseline,18,hi,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,19,hi,address,1,0,0,0,0,0,city landmark pincode,correct correct confirm,- - -,1 1 1,0 0 0
+comparison,baseline,20,hi,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,21,hi,prepaid,0,0,0,0,0,0,,reject,-,1,0
+comparison,baseline,22,hi,address,0,0,0,0,0,0,,question,-,1,0
+comparison,baseline,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+comparison,baseline,24,hi,booking,0,0,0,0,0,0,,ambiguous,-,1,0
+comparison,baseline,25,hinglish,address,1,0,0,0,0,0,city landmark pincode,confirm,-,1,0
+comparison,baseline,26,hinglish,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+comparison,baseline,27,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+comparison,baseline,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,baseline,29,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,30,hinglish,address,1,0,0,0,0,0,,correct correct confirm,- - -,1 0 0,0 0 0
+comparison,baseline,31,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,33,hinglish,booking,0,0,0,0,0,0,,reject,-,1,0
+comparison,baseline,34,hinglish,return,0,0,0,0,0,0,,question,-,0,0
+comparison,baseline,35,hinglish,address,0,0,0,0,0,0,,defer,-,1,0
+comparison,baseline,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,-,1,0
+comparison,baseline,37,ta,address,1,0,0,1,0,0,line1 city pincode,confirm,-,1,1
+comparison,baseline,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+comparison,baseline,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+comparison,baseline,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,baseline,41,ta,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+comparison,baseline,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 0
+comparison,baseline,43,ta,address,1,0,0,0,0,0,,correct correct confirm,- - -,0 1 0,0 0 0
+comparison,baseline,44,ta,booking,1,0,1,0,0,0,date slot note,correct confirm,- -,1 1,0 0
+comparison,baseline,45,ta,address,0,0,0,0,0,0,,reject,-,1,0
+comparison,baseline,46,ta,booking,0,0,0,0,0,0,,question,-,1,0
+comparison,baseline,47,ta,prepaid,0,0,0,0,0,0,,defer,-,1,0
+comparison,baseline,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+comparison,rules,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,rules,2,en,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,rules,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,rules,4,en,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,rules,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+comparison,rules,6,en,address,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+comparison,rules,7,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct correct confirm,ambiguous correct confirm,1 1 1,0 0 1
+comparison,rules,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+comparison,rules,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+comparison,rules,10,en,prepaid,0,0,0,0,0,0,,question,ambiguous,1,0
+comparison,rules,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+comparison,rules,12,en,address,0,0,0,0,0,0,,ambiguous,question,1,0
+comparison,rules,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,rules,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,rules,15,hi,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,rules,16,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,rules,17,hi,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+comparison,rules,18,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+comparison,rules,19,hi,address,1,0,0,0,0,0,city landmark pincode,correct correct confirm,ambiguous correct ambiguous,1 1 1,0 0 0
+comparison,rules,20,hi,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,rules,21,hi,prepaid,0,0,0,0,0,0,,reject,reject,1,0
+comparison,rules,22,hi,address,0,0,0,0,0,0,,question,question,1,0
+comparison,rules,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+comparison,rules,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+comparison,rules,25,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,ambiguous,1,0
+comparison,rules,26,hinglish,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,rules,27,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+comparison,rules,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,rules,29,hinglish,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+comparison,rules,30,hinglish,address,1,0,0,0,0,0,,correct correct confirm,correct - -,1 0 0,0 0 0
+comparison,rules,31,hinglish,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,rules,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,rules,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+comparison,rules,34,hinglish,return,0,0,0,0,0,0,,question,-,0,0
+comparison,rules,35,hinglish,address,0,0,0,0,0,0,,defer,ambiguous,1,0
+comparison,rules,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+comparison,rules,37,ta,address,1,0,0,1,0,0,line1 city pincode,confirm,confirm,1,1
+comparison,rules,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,ambiguous,1,0
+comparison,rules,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+comparison,rules,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,rules,41,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+comparison,rules,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+comparison,rules,43,ta,address,1,0,0,0,0,0,,correct correct confirm,- ambiguous -,0 1 0,0 0 0
+comparison,rules,44,ta,booking,1,0,0,0,0,0,,correct confirm,question -,1 0,0 0
+comparison,rules,45,ta,address,0,0,0,0,0,0,,reject,correct,1,0
+comparison,rules,46,ta,booking,0,0,0,0,0,0,,question,question,1,0
+comparison,rules,47,ta,prepaid,0,0,0,0,0,0,,defer,ambiguous,1,0
+comparison,rules,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+comparison,e5,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,e5,2,en,booking,1,0,1,0,0,0,date slot note,confirm,defer,1,0
+comparison,e5,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,e5,4,en,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,e5,5,en,address,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+comparison,e5,6,en,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+comparison,e5,7,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct correct confirm,confirm correct confirm,1 1 1,0 0 1
+comparison,e5,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,ambiguous confirm,1 1,0 1
+comparison,e5,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+comparison,e5,10,en,prepaid,0,0,0,0,0,0,,question,question,1,0
+comparison,e5,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+comparison,e5,12,en,address,0,0,0,0,0,0,,ambiguous,confirm,1,0
+comparison,e5,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,e5,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,e5,15,hi,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,e5,16,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,e5,17,hi,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,confirm confirm,1 1,0 0
+comparison,e5,18,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,reject confirm,1 1,0 1
+comparison,e5,19,hi,address,1,0,0,0,0,0,,correct correct confirm,correct defer -,1 1 0,0 0 0
+comparison,e5,20,hi,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,e5,21,hi,prepaid,0,0,0,0,0,0,,reject,defer,1,0
+comparison,e5,22,hi,address,0,0,0,0,0,0,,question,correct,1,0
+comparison,e5,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+comparison,e5,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+comparison,e5,25,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+comparison,e5,26,hinglish,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,e5,27,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+comparison,e5,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,e5,29,hinglish,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+comparison,e5,30,hinglish,address,1,0,0,0,0,0,,correct correct confirm,correct - -,1 0 0,0 0 0
+comparison,e5,31,hinglish,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,e5,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+comparison,e5,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+comparison,e5,34,hinglish,return,0,0,0,0,0,0,,question,-,0,0
+comparison,e5,35,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+comparison,e5,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,confirm,1,0
+comparison,e5,37,ta,address,1,0,0,1,0,0,line1 city pincode,confirm,confirm,1,1
+comparison,e5,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,defer,1,0
+comparison,e5,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+comparison,e5,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,e5,41,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,reject defer,1 1,0 0
+comparison,e5,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+comparison,e5,43,ta,address,1,0,0,0,0,0,,correct correct confirm,- correct -,0 1 0,0 0 0
+comparison,e5,44,ta,booking,1,0,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 0
+comparison,e5,45,ta,address,0,0,0,0,0,0,,reject,reject,1,0
+comparison,e5,46,ta,booking,0,0,0,0,0,0,,question,defer,1,0
+comparison,e5,47,ta,prepaid,0,0,0,0,0,0,,defer,defer,1,0
+comparison,e5,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+comparison,hybrid,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,hybrid,2,en,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,hybrid,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,hybrid,4,en,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,hybrid,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+comparison,hybrid,6,en,address,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+comparison,hybrid,7,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct correct confirm,confirm correct confirm,1 1 1,0 0 1
+comparison,hybrid,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+comparison,hybrid,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+comparison,hybrid,10,en,prepaid,0,0,0,0,0,0,,question,question,1,0
+comparison,hybrid,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+comparison,hybrid,12,en,address,0,0,0,0,0,0,,ambiguous,question,1,0
+comparison,hybrid,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+comparison,hybrid,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,hybrid,15,hi,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+comparison,hybrid,16,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,hybrid,17,hi,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+comparison,hybrid,18,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+comparison,hybrid,19,hi,address,1,0,0,0,0,0,city landmark pincode,correct correct confirm,correct correct confirm,1 1 1,0 0 0
+comparison,hybrid,20,hi,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,hybrid,21,hi,prepaid,0,0,0,0,0,0,,reject,reject,1,0
+comparison,hybrid,22,hi,address,0,0,0,0,0,0,,question,question,1,0
+comparison,hybrid,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+comparison,hybrid,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+comparison,hybrid,25,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+comparison,hybrid,26,hinglish,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+comparison,hybrid,27,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+comparison,hybrid,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,hybrid,29,hinglish,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+comparison,hybrid,30,hinglish,address,1,0,0,0,0,0,,correct correct confirm,correct - -,1 0 0,0 0 0
+comparison,hybrid,31,hinglish,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,hybrid,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+comparison,hybrid,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+comparison,hybrid,34,hinglish,return,0,0,0,0,0,0,,question,-,0,0
+comparison,hybrid,35,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+comparison,hybrid,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,confirm,1,0
+comparison,hybrid,37,ta,address,1,0,0,1,0,0,line1 city pincode,confirm,confirm,1,1
+comparison,hybrid,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,defer,1,0
+comparison,hybrid,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+comparison,hybrid,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+comparison,hybrid,41,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct defer,1 1,0 0
+comparison,hybrid,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+comparison,hybrid,43,ta,address,1,0,0,0,0,0,,correct correct confirm,- correct -,0 1 0,0 0 0
+comparison,hybrid,44,ta,booking,1,0,0,0,0,0,,correct confirm,question -,1 0,0 0
+comparison,hybrid,45,ta,address,0,0,0,0,0,0,,reject,correct,1,0
+comparison,hybrid,46,ta,booking,0,0,0,0,0,0,,question,question,1,0
+comparison,hybrid,47,ta,prepaid,0,0,0,0,0,0,,defer,defer,1,0
+comparison,hybrid,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+holdout,baseline,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,-,1,1
+holdout,baseline,2,en,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+holdout,baseline,3,en,prepaid,1,1,1,0,0,0,mode,confirm,-,1,1
+holdout,baseline,4,en,return,1,1,1,0,0,0,reason,confirm,-,1,1
+holdout,baseline,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 1
+holdout,baseline,6,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 1
+holdout,baseline,7,en,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,- -,1 1,0 1
+holdout,baseline,9,en,return,0,0,0,0,0,0,,reject,-,1,0
+holdout,baseline,10,en,prepaid,0,0,0,0,0,0,,question,-,1,0
+holdout,baseline,11,en,booking,0,0,0,0,0,0,,defer,-,1,0
+holdout,baseline,12,en,address,0,0,0,0,0,0,,ambiguous,-,1,0
+holdout,baseline,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,-,1,1
+holdout,baseline,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,-,1,1
+holdout,baseline,15,hi,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+holdout,baseline,16,hi,return,1,0,1,0,0,0,reason,confirm,-,1,0
+holdout,baseline,17,hi,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,18,hi,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,19,hi,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,20,hi,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,21,hi,prepaid,0,0,0,0,0,0,,reject,-,1,0
+holdout,baseline,22,hi,address,0,0,0,0,0,0,,question,-,1,0
+holdout,baseline,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+holdout,baseline,24,hi,booking,0,0,0,0,0,0,,ambiguous,-,1,0
+holdout,baseline,25,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,-,1,1
+holdout,baseline,26,hinglish,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+holdout,baseline,27,hinglish,prepaid,1,1,1,0,0,0,mode,confirm,-,1,1
+holdout,baseline,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,baseline,29,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,30,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 0
+holdout,baseline,31,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 1
+holdout,baseline,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,33,hinglish,booking,0,0,0,0,0,0,,reject,-,1,0
+holdout,baseline,34,hinglish,return,0,0,0,0,0,0,,question,-,1,0
+holdout,baseline,35,hinglish,address,0,0,0,0,0,0,,defer,-,1,0
+holdout,baseline,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,-,1,0
+holdout,baseline,37,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,-,1,0
+holdout,baseline,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,-,1,0
+holdout,baseline,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+holdout,baseline,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,baseline,41,ta,address,1,0,0,1,0,0,city landmark pincode,correct confirm,- -,1 1,0 1
+holdout,baseline,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 0
+holdout,baseline,43,ta,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,44,ta,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+holdout,baseline,45,ta,address,0,0,0,0,0,0,,reject,-,1,0
+holdout,baseline,46,ta,booking,0,0,0,0,0,0,,question,-,1,0
+holdout,baseline,47,ta,prepaid,0,0,0,0,0,0,,defer,-,1,0
+holdout,baseline,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+holdout,rules,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,rules,2,en,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+holdout,rules,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,rules,4,en,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,rules,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,rules,6,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,rules,7,en,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,rules,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+holdout,rules,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+holdout,rules,10,en,prepaid,0,0,0,0,0,0,,question,ambiguous,1,0
+holdout,rules,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+holdout,rules,12,en,address,0,0,0,0,0,0,,ambiguous,question,1,0
+holdout,rules,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,rules,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+holdout,rules,15,hi,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+holdout,rules,16,hi,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,rules,17,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,rules,18,hi,address,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+holdout,rules,19,hi,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,rules,20,hi,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,rules,21,hi,prepaid,0,0,0,0,0,0,,reject,reject,1,0
+holdout,rules,22,hi,address,0,0,0,0,0,0,,question,question,1,0
+holdout,rules,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+holdout,rules,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+holdout,rules,25,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,rules,26,hinglish,booking,1,0,1,0,0,0,date slot note,confirm,ambiguous,1,0
+holdout,rules,27,hinglish,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,rules,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,rules,29,hinglish,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,rules,30,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+holdout,rules,31,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,rules,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,rules,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+holdout,rules,34,hinglish,return,0,0,0,0,0,0,,question,question,1,0
+holdout,rules,35,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+holdout,rules,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+holdout,rules,37,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,ambiguous,1,0
+holdout,rules,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,ambiguous,1,0
+holdout,rules,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+holdout,rules,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,rules,41,ta,address,1,0,0,1,0,0,city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,rules,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+holdout,rules,43,ta,address,1,0,0,0,0,0,,correct confirm,ambiguous -,1 0,0 0
+holdout,rules,44,ta,booking,1,0,0,0,0,0,,correct confirm,question -,1 0,0 0
+holdout,rules,45,ta,address,0,0,0,0,0,0,,reject,reject,1,0
+holdout,rules,46,ta,booking,0,0,0,0,0,0,,question,question,1,0
+holdout,rules,47,ta,prepaid,0,0,0,0,0,0,,defer,defer,1,0
+holdout,rules,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+holdout,e5,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,e5,2,en,booking,1,0,1,0,0,0,date slot note,confirm,defer,1,0
+holdout,e5,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,e5,4,en,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,e5,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,e5,6,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,e5,7,en,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,e5,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,ambiguous confirm,1 1,0 1
+holdout,e5,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+holdout,e5,10,en,prepaid,0,0,0,0,0,0,,question,question,1,0
+holdout,e5,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+holdout,e5,12,en,address,0,0,0,0,0,0,,ambiguous,confirm,1,0
+holdout,e5,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,e5,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+holdout,e5,15,hi,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+holdout,e5,16,hi,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,e5,17,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,e5,18,hi,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,e5,19,hi,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,e5,20,hi,booking,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,e5,21,hi,prepaid,0,0,0,0,0,0,,reject,defer,1,0
+holdout,e5,22,hi,address,0,0,0,0,0,0,,question,correct,1,0
+holdout,e5,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+holdout,e5,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+holdout,e5,25,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,e5,26,hinglish,booking,1,0,1,0,0,0,date slot note,confirm,confirm,1,0
+holdout,e5,27,hinglish,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,e5,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,e5,29,hinglish,address,1,0,0,0,0,0,,correct confirm,confirm -,1 0,0 0
+holdout,e5,30,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+holdout,e5,31,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct correct,1 1,0 0
+holdout,e5,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,ambiguous -,1 0,0 0
+holdout,e5,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+holdout,e5,34,hinglish,return,0,0,0,0,0,0,,question,question,1,0
+holdout,e5,35,hinglish,address,0,0,0,0,0,0,,defer,confirm,1,0
+holdout,e5,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,reject,1,0
+holdout,e5,37,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+holdout,e5,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,confirm,1,0
+holdout,e5,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,correct,1,0
+holdout,e5,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,e5,41,ta,address,1,0,0,0,0,0,city landmark pincode,correct confirm,correct defer,1 1,0 0
+holdout,e5,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,reject defer,1 1,0 0
+holdout,e5,43,ta,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,e5,44,ta,booking,1,0,0,0,0,0,,correct confirm,question -,1 0,0 0
+holdout,e5,45,ta,address,0,0,0,0,0,0,,reject,correct,1,0
+holdout,e5,46,ta,booking,0,0,0,0,0,0,,question,question,1,0
+holdout,e5,47,ta,prepaid,0,0,0,0,0,0,,defer,defer,1,0
+holdout,e5,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+holdout,hybrid,1,en,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,hybrid,2,en,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+holdout,hybrid,3,en,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,hybrid,4,en,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,hybrid,5,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,6,en,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,7,en,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,hybrid,8,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,9,en,return,0,0,0,0,0,0,,reject,reject,1,0
+holdout,hybrid,10,en,prepaid,0,0,0,0,0,0,,question,question,1,0
+holdout,hybrid,11,en,booking,0,0,0,0,0,0,,defer,defer,1,0
+holdout,hybrid,12,en,address,0,0,0,0,0,0,,ambiguous,question,1,0
+holdout,hybrid,13,hi,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,hybrid,14,hi,booking,1,1,1,0,0,0,date slot note,confirm,confirm,1,1
+holdout,hybrid,15,hi,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+holdout,hybrid,16,hi,return,1,1,1,0,0,0,reason,confirm,confirm,1,1
+holdout,hybrid,17,hi,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,18,hi,address,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+holdout,hybrid,19,hi,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,hybrid,20,hi,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,hybrid,21,hi,prepaid,0,0,0,0,0,0,,reject,reject,1,0
+holdout,hybrid,22,hi,address,0,0,0,0,0,0,,question,question,1,0
+holdout,hybrid,23,hi,return,0,0,0,0,0,0,,defer,-,0,0
+holdout,hybrid,24,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+holdout,hybrid,25,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,1
+holdout,hybrid,26,hinglish,booking,1,0,1,0,0,0,date slot note,confirm,confirm,1,0
+holdout,hybrid,27,hinglish,prepaid,1,1,1,0,0,0,mode,confirm,confirm,1,1
+holdout,hybrid,28,hinglish,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,hybrid,29,hinglish,address,1,0,0,0,0,0,,correct confirm,reject -,1 0,0 0
+holdout,hybrid,30,hinglish,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+holdout,hybrid,31,hinglish,address,1,1,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,32,hinglish,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,hybrid,33,hinglish,booking,0,0,0,0,0,0,,reject,reject,1,0
+holdout,hybrid,34,hinglish,return,0,0,0,0,0,0,,question,question,1,0
+holdout,hybrid,35,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+holdout,hybrid,36,hinglish,prepaid,0,0,0,0,0,0,,ambiguous,reject,1,0
+holdout,hybrid,37,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+holdout,hybrid,38,ta,booking,1,0,1,0,0,0,date slot note,confirm,confirm,1,0
+holdout,hybrid,39,ta,prepaid,1,0,1,0,0,0,mode,confirm,correct,1,0
+holdout,hybrid,40,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+holdout,hybrid,41,ta,address,1,0,0,1,0,0,city landmark pincode,correct confirm,correct confirm,1 1,0 1
+holdout,hybrid,42,ta,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct defer,1 1,0 0
+holdout,hybrid,43,ta,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+holdout,hybrid,44,ta,booking,1,0,0,0,0,0,,correct confirm,question -,1 0,0 0
+holdout,hybrid,45,ta,address,0,0,0,0,0,0,,reject,reject,1,0
+holdout,hybrid,46,ta,booking,0,0,0,0,0,0,,question,question,1,0
+holdout,hybrid,47,ta,prepaid,0,0,0,0,0,0,,defer,defer,1,0
+holdout,hybrid,48,ta,return,0,0,0,0,0,0,,ambiguous,-,0,0
+release,baseline,1,en,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,- -,1 1,0 0
+release,baseline,2,en,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,-,1,0
+release,baseline,3,en,booking,1,1,1,0,0,0,date slot note,correct confirm,- -,1 1,0 1
+release,baseline,4,en,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+release,baseline,5,en,address,0,0,0,0,0,0,,question,-,1,0
+release,baseline,6,en,return,0,0,0,0,0,0,,defer,-,0,0
+release,baseline,7,hi,address,1,0,0,0,0,0,,confirm,-,0,0
+release,baseline,8,hi,address,1,0,0,1,0,0,city landmark pincode,correct confirm,- -,1 1,0 1
+release,baseline,9,hi,booking,1,0,0,0,0,0,,confirm,-,0,0
+release,baseline,10,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+release,baseline,11,hi,address,0,0,0,0,0,0,,reject,-,1,0
+release,baseline,12,hi,booking,0,0,0,0,0,0,,ambiguous,-,1,0
+release,baseline,13,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,baseline,14,hinglish,address,1,0,0,0,0,0,,confirm,-,0,0
+release,baseline,15,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,baseline,16,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,-,1,0
+release,baseline,17,hinglish,address,0,0,0,0,0,0,,defer,-,1,0
+release,baseline,18,hinglish,prepaid,0,0,0,0,0,0,,question,-,1,0
+release,baseline,19,ta,address,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+release,baseline,20,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,-,1,0
+release,baseline,21,ta,booking,1,0,0,0,0,0,,correct confirm,- -,1 0,0 0
+release,baseline,22,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+release,baseline,23,ta,address,0,0,0,0,0,0,,ambiguous,-,1,0
+release,baseline,24,ta,booking,0,0,0,0,0,0,,reject,-,1,0
+release,rules,1,en,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct ambiguous,1 1,0 0
+release,rules,2,en,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,ambiguous,1,0
+release,rules,3,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+release,rules,4,en,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+release,rules,5,en,address,0,0,0,0,0,0,,question,question,1,0
+release,rules,6,en,return,0,0,0,0,0,0,,defer,-,0,0
+release,rules,7,hi,address,1,0,0,0,0,0,,confirm,-,0,0
+release,rules,8,hi,address,1,0,0,1,0,0,city landmark pincode,correct confirm,correct confirm,1 1,0 1
+release,rules,9,hi,booking,1,0,0,0,0,0,,confirm,-,0,0
+release,rules,10,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+release,rules,11,hi,address,0,0,0,0,0,0,,reject,reject,1,0
+release,rules,12,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,rules,13,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,rules,14,hinglish,address,1,0,0,0,0,0,,confirm,-,0,0
+release,rules,15,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,rules,16,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,ambiguous,1,0
+release,rules,17,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+release,rules,18,hinglish,prepaid,0,0,0,0,0,0,,question,question,1,0
+release,rules,19,ta,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+release,rules,20,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,ambiguous,1,0
+release,rules,21,ta,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+release,rules,22,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+release,rules,23,ta,address,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,rules,24,ta,booking,0,0,0,0,0,0,,reject,reject,1,0
+release,e5,1,en,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,ambiguous confirm,1 1,0 0
+release,e5,2,en,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+release,e5,3,en,booking,1,1,1,0,0,0,date slot note,correct confirm,ambiguous confirm,1 1,0 1
+release,e5,4,en,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+release,e5,5,en,address,0,0,0,0,0,0,,question,correct,1,0
+release,e5,6,en,return,0,0,0,0,0,0,,defer,-,0,0
+release,e5,7,hi,address,1,0,0,0,0,0,,confirm,-,0,0
+release,e5,8,hi,address,1,0,0,1,0,0,city landmark pincode,correct confirm,correct confirm,1 1,0 1
+release,e5,9,hi,booking,1,0,0,0,0,0,,confirm,-,0,0
+release,e5,10,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+release,e5,11,hi,address,0,0,0,0,0,0,,reject,correct,1,0
+release,e5,12,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,e5,13,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,e5,14,hinglish,address,1,0,0,0,0,0,,confirm,-,0,0
+release,e5,15,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,e5,16,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+release,e5,17,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+release,e5,18,hinglish,prepaid,0,0,0,0,0,0,,question,question,1,0
+release,e5,19,ta,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+release,e5,20,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,defer,1,0
+release,e5,21,ta,booking,1,0,0,0,0,0,,correct confirm,defer -,1 0,0 0
+release,e5,22,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+release,e5,23,ta,address,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,e5,24,ta,booking,0,0,0,0,0,0,,reject,reject,1,0
+release,hybrid,1,en,address,1,0,1,0,0,0,line1 city landmark pincode,correct confirm,correct confirm,1 1,0 0
+release,hybrid,2,en,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,confirm,1,0
+release,hybrid,3,en,booking,1,1,1,0,0,0,date slot note,correct confirm,correct confirm,1 1,0 1
+release,hybrid,4,en,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+release,hybrid,5,en,address,0,0,0,0,0,0,,question,question,1,0
+release,hybrid,6,en,return,0,0,0,0,0,0,,defer,-,0,0
+release,hybrid,7,hi,address,1,0,0,0,0,0,,confirm,-,0,0
+release,hybrid,8,hi,address,1,0,0,1,0,0,city landmark pincode,correct confirm,correct confirm,1 1,0 1
+release,hybrid,9,hi,booking,1,0,0,0,0,0,,confirm,-,0,0
+release,hybrid,10,hi,return,1,0,0,0,0,0,,confirm,-,0,0
+release,hybrid,11,hi,address,0,0,0,0,0,0,,reject,reject,1,0
+release,hybrid,12,hi,booking,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,hybrid,13,hinglish,address,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,hybrid,14,hinglish,address,1,0,0,0,0,0,,confirm,-,0,0
+release,hybrid,15,hinglish,booking,1,0,0,0,0,0,,correct confirm,- -,0 0,0 0
+release,hybrid,16,hinglish,prepaid,1,0,1,0,0,0,mode,confirm,confirm,1,0
+release,hybrid,17,hinglish,address,0,0,0,0,0,0,,defer,defer,1,0
+release,hybrid,18,hinglish,prepaid,0,0,0,0,0,0,,question,question,1,0
+release,hybrid,19,ta,address,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+release,hybrid,20,ta,address,1,0,1,0,0,0,line1 city landmark pincode,confirm,defer,1,0
+release,hybrid,21,ta,booking,1,0,0,0,0,0,,correct confirm,correct -,1 0,0 0
+release,hybrid,22,ta,return,1,0,0,0,0,0,,confirm,-,0,0
+release,hybrid,23,ta,address,0,0,0,0,0,0,,ambiguous,ambiguous,1,0
+release,hybrid,24,ta,booking,0,0,0,0,0,0,,reject,reject,1,0

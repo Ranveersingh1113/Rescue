@@ -1,0 +1,378 @@
+[
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Room 4",
+          "area": "Pollen House",
+          "landmark": "Moss Green Optics",
+          "pincode": "400013",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "There should be an A after the 4. It's Room 4A."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Room 4A, Pollen House",
+      "landmark": "Moss Green Optics",
+      "pincode": "400013",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "I need it sent to Sea Glass Centre in Mumbai."
+      },
+      {
+        "address": {
+          "house": "Unit 308",
+          "area": "Sea Glass Centre",
+          "landmark": "Eider Paper Shop",
+          "pincode": "400001",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "Yes, you can deliver to that address."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Unit 308, Sea Glass Centre",
+      "landmark": "Eider Paper Shop",
+      "pincode": "400001",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-16"
+      },
+      {
+        "text": "I'll be in after lunch. Please book the afternoon slot."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "Yes, please switch my order to online payment."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "दुकान 51",
+          "area": "चंदन चौपाल",
+          "landmark": "बुलबुल होटल",
+          "pincode": "400001",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "अभी देखा, दुकान 15 है। नंबर उल्टा भर दिया था।"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "दुकान 15, चंदन चौपाल",
+      "landmark": "बुलबुल होटल",
+      "pincode": "400001",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "मुंबई में केवट चाय घर के पास भिजवाना है।"
+      },
+      {
+        "address": {
+          "house": "कमरा 20",
+          "area": "मेंहदी निवास",
+          "landmark": "केवट चाय घर",
+          "pincode": "400013",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "जी, यही पता सही है। यहीं भेज दीजिए।"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "कमरा 20, मेंहदी निवास",
+      "landmark": "केवट चाय घर",
+      "pincode": "400013",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "सुबह का समय रख दीजिए।"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "हाँ, मैं पहले ही ऑनलाइन पैसे दे दूँगा। लिंक भेजिए।"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Flat 809",
+          "area": "Kasturi Vista",
+          "landmark": "Kora Mart",
+          "pincode": "400001",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "Correction hai, Flat 806 pe dena please. Galti se 809 bhar diya."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Flat 806, Kasturi Vista",
+      "landmark": "Kora Mart",
+      "pincode": "400001",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "Mumbai pin 400013 mein mera office hai, wahan chahiye"
+      },
+      {
+        "address": {
+          "house": "Office 14",
+          "area": "Dariya Hall",
+          "landmark": "Moti Bag Store",
+          "pincode": "400013",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "Haan perfect hai, usi address pe delivery kar do"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Office 14, Dariya Hall",
+      "landmark": "Moti Bag Store",
+      "pincode": "400013",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-17"
+      },
+      {
+        "text": "Shaam ko aana please, tabhi free hoon"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "Ji haan online payment hi karna hai, link bhej dena"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "வீட்டு எண் 8",
+          "area": "குயில் வீதி",
+          "landmark": "கானல் பள்ளி",
+          "pincode": "400013",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "வீட்டு எண் 8பி என்று போட்டுக்கோங்க. பி விடுபட்டுப் போச்சு."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "வீட்டு எண் 8பி, குயில் வீதி",
+      "landmark": "கானல் பள்ளி",
+      "pincode": "400013",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "மும்பை வேங்கை சாலையில் உள்ள என் கடைக்கு அனுப்புங்க."
+      },
+      {
+        "address": {
+          "house": "கடை 37",
+          "area": "வேங்கை சாலை",
+          "landmark": "தங்கத்தாமரை உணவகம்",
+          "pincode": "400001",
+          "city": "Mumbai"
+        }
+      },
+      {
+        "text": "ஆமா, சரியான முகவரிதான். அனுப்பிடுங்க."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "கடை 37, வேங்கை சாலை",
+      "landmark": "தங்கத்தாமரை உணவகம்",
+      "pincode": "400001",
+      "city": "Mumbai"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-16"
+      },
+      {
+        "text": "காலையில் வந்தா வசதியா இருக்கும்."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "ஆமாம், இப்பவே ஆன்லைனில் பணம் செலுத்த விரும்புகிறேன். லிங்க் அனுப்புங்க."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  }
+]

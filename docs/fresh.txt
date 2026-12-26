@@ -1,0 +1,44 @@
+en
+A Everyone is out of town
+A Can your driver visit later
+B I have no change for cash
+B Would you accept a debit card
+C Please use our side entrance
+C The rider has my old location
+D Wrong recipient, that package is for someone else
+D I have no idea who bought that
+E What's the price of this order
+E Do you deliver to my town
+hinglish
+A abhi kaam par hu baad mein aana
+A ghar abhi band hai
+B khule paise nahi hai
+B credit card chalega kya
+C location galat hai dusri bheju
+C dusri building ke gate se aana
+D ye samaan kisi aur ka hai
+D maine to kuch nahi kharida
+E is parcel me kya hai
+E kitna paisa dena hai
+hi
+A आज घर बंद है
+A अगले दिन भेजना
+B मेरे पास बस कार्ड है
+B नकद पैसे नहीं हैं
+C दूसरी गली में आना
+C गलत जगह गए हैं
+D ये मेरा सामान नहीं है
+D किसी और का सामान है
+E क्या दाम है
+E क्या आप बॉट हैं
+ta
+A இன்று முடியாது பிறகு வரவும்
+A இப்போது வீட்டில் யாரும் இல்லை
+B எனக்கு சில்லறை கிடையாது
+B என்னிடம் பணம் கிடையாது
+C தவறான இடத்திற்கு சென்றீர்கள்
+C வேறு வாசலுக்கு வாருங்கள்
+D என் பார்சல் இல்லை
+D நான் எதுவும் ஆர்டர் செய்யவில்லை
+E பெட்டியில் என்ன
+E இது என்ன விலை

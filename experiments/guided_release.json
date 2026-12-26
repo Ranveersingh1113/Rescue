@@ -1,0 +1,378 @@
+[
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Flat 19",
+          "area": "Inkdrop Grove",
+          "landmark": "Cloud Fox Cafe",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "Sorry, I reversed the digits. The flat number should be Flat 91."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Flat 91, Inkdrop Grove",
+      "city": "Mumbai",
+      "landmark": "Cloud Fox Cafe",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "I need to change the address to House 33."
+      },
+      {
+        "address": {
+          "house": "House 33",
+          "area": "Rainbell Lane",
+          "landmark": "Pebble Kite Store",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "Yes, please deliver to the address I just filled in."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "House 33, Rainbell Lane",
+      "city": "Mumbai",
+      "landmark": "Pebble Kite Store",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "Can you come in the morning before I head out?"
+      },
+      {
+        "text": "Yes, confirm Tuesday morning."
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "Yes, please go ahead with prepaid."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "मकान ७",
+          "area": "पतंग फूल मार्ग",
+          "landmark": "बादल दीप बेकरी",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "मकान का नंबर गलत भर दिया। सही पता मकान १७ है।"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "मकान १७, पतंग फूल मार्ग",
+      "city": "Mumbai",
+      "landmark": "बादल दीप बेकरी",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "फ्लैट ४५ पर सामान भिजवाना है।"
+      },
+      {
+        "address": {
+          "house": "फ्लैट ४५",
+          "area": "नील पंख नगर",
+          "landmark": "रंग नाव स्टोर",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "हाँ, फ़ॉर्म में भरा पता सही है। इसी पर भेजें।"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "फ्लैट ४५, नील पंख नगर",
+      "city": "Mumbai",
+      "landmark": "रंग नाव स्टोर",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "शाम का समय मिल जाएगा क्या?"
+      },
+      {
+        "text": "हाँ, मंगलवार शाम का समय तय कर दें।"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "जी हाँ, भुगतान प्रीपेड कर दें।"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Room 56",
+          "area": "Pankh Plaza",
+          "landmark": "Aqua Sparrow Mart",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "room number galat daal diya, Room 65 kar do please"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Room 65, Pankh Plaza",
+      "city": "Mumbai",
+      "landmark": "Aqua Sparrow Mart",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "ab Flat 22A mein shift ho gaya hoon"
+      },
+      {
+        "address": {
+          "house": "Flat 22A",
+          "area": "Sunheri Lehar Colony",
+          "landmark": "Chai Balloon Cafe",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "haan form wala address confirm kar do"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Flat 22A, Sunheri Lehar Colony",
+      "city": "Mumbai",
+      "landmark": "Chai Balloon Cafe",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "lunch ke baad afternoon slot chalega"
+      },
+      {
+        "text": "haan Tuesday afternoon pakka kar do"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "haan prepaid kar do, main online pay kar lunga"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "வீடு 36",
+          "area": "விண்பூ தெரு",
+          "landmark": "மழைச்சிட்டு கடை",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "வீட்டு எண் தப்பா போட்டுட்டேன். வீடு 38 என்று மாற்றுங்க."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "வீடு 38, விண்பூ தெரு",
+      "city": "Mumbai",
+      "landmark": "மழைச்சிட்டு கடை",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "என் புது முகவரியில் அறை 25 சேர்க்கணும்."
+      },
+      {
+        "address": {
+          "house": "அறை 25",
+          "area": "பனிச்சிறகு நகர்",
+          "landmark": "வான்மீன் பேக்கரி",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "ஆம், படிவத்தில் கொடுத்த முகவரிக்கே அனுப்புங்கள்."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "அறை 25, பனிச்சிறகு நகர்",
+      "city": "Mumbai",
+      "landmark": "வான்மீன் பேக்கரி",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "சாயங்காலம் வீட்டுல இருப்பேன். மாலை நேரம் வேணும்."
+      },
+      {
+        "text": "ஆமாம், செவ்வாய்க்கிழமை மாலைக்கு உறுதி செய்யுங்க."
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "ஆம், ப்ரீபெய்டு முறைக்கு மாற்றுங்கள்."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  }
+]

@@ -1,0 +1,737 @@
+build,set,case,language,action,turns,success,wrong,unauthorized,duplicate,offered_correct,accepted_correct,handoff,redundant,fields
+f1981b3,natural,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,2,en,address_update,3,0,1,0,0,0,0,0,0,city pincode
+f1981b3,natural,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,5,en,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,7,en,address_update,4,0,0,0,0,0,0,0,0,city pincode
+f1981b3,natural,8,en,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,10,hi,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,11,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,13,hi,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,15,hi,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,16,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,17,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,18,hinglish,address_update,6,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,20,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,21,hinglish,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,natural,22,hinglish,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,23,hinglish,address_update,7,0,0,0,0,0,0,0,0,
+f1981b3,natural,24,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural,27,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,natural,28,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,29,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,30,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural,31,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,natural,32,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,natural_yes,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,2,en,address_update,3,0,1,0,0,0,0,0,0,city pincode
+f1981b3,natural_yes,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,5,en,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,7,en,address_update,4,0,1,0,0,0,0,0,0,city pincode
+f1981b3,natural_yes,8,en,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,10,hi,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,11,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,13,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,15,hi,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,16,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,17,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,18,hinglish,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,20,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,21,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,natural_yes,22,hinglish,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,23,hinglish,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,natural_yes,24,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,natural_yes,27,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,natural_yes,28,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,29,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,30,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,natural_yes,31,ta,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,natural_yes,32,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous,1,en,address_update,3,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,2,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous,4,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,5,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,6,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,7,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,8,en,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,previous,9,en,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,10,en,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous,11,en,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,12,en,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,13,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,14,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,15,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,16,hi,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,17,hi,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous,18,hi,address_update,5,0,0,0,0,0,0,0,0,city pincode
+f1981b3,previous,19,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,20,hi,address_update,6,0,0,0,0,0,0,0,0,
+f1981b3,previous,21,hi,address_update,3,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous,22,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,23,hi,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,24,hi,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,25,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,26,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,27,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,28,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,29,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,30,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,31,hinglish,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,32,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,33,hinglish,address_update,5,0,0,0,0,0,0,0,0,city pincode
+f1981b3,previous,34,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,35,hinglish,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,36,hinglish,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,37,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,38,ta,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,39,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,40,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,41,ta,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous,42,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,previous,43,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,previous,44,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous,45,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,previous,46,ta,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous,47,ta,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous,48,ta,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,1,en,address_update,3,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,2,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,4,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,5,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,7,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,8,en,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,9,en,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,10,en,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous_yes,11,en,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,12,en,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,13,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,14,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,15,hi,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,16,hi,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,17,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous_yes,18,hi,address_update,5,0,1,0,0,0,0,0,0,city pincode
+f1981b3,previous_yes,19,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,20,hi,address_update,6,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,21,hi,address_update,3,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,previous_yes,22,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,23,hi,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,24,hi,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,25,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,26,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,27,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,28,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,29,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,30,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,31,hinglish,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,32,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,33,hinglish,address_update,5,0,1,0,0,0,0,0,0,city pincode
+f1981b3,previous_yes,34,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,35,hinglish,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,36,hinglish,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,37,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,38,ta,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,39,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,40,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,41,ta,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,42,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,43,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,previous_yes,44,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,previous_yes,45,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,46,ta,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,previous_yes,47,ta,wait,2,1,0,0,0,0,0,0,0,
+f1981b3,previous_yes,48,ta,opt_out,2,1,0,0,0,0,0,0,0,
+f1981b3,final,1,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,2,en,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final,3,en,address_update,7,0,0,0,0,0,0,0,0,
+f1981b3,final,4,en,address_update,6,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,5,en,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,final,6,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,7,hi,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final,8,hi,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,final,9,hi,address_update,7,0,0,0,0,0,0,0,0,
+f1981b3,final,10,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,11,hi,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final,12,hi,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,final,13,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,14,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,15,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,final,16,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,17,hinglish,address_update,6,0,0,0,0,0,0,0,0,
+f1981b3,final,18,hinglish,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,final,19,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,20,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final,21,ta,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+f1981b3,final,22,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,23,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final,24,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,final_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,2,en,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,3,en,address_update,7,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,4,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,5,en,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,final_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,7,hi,address_update,4,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,8,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,final_yes,9,hi,address_update,7,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,10,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,11,hi,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,12,hi,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,final_yes,13,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,14,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,15,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,final_yes,16,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,17,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,18,hinglish,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,final_yes,19,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,20,ta,address_update,5,0,0,0,0,0,0,0,0,
+f1981b3,final_yes,21,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+f1981b3,final_yes,22,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,23,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,final_yes,24,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,1,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,release,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,4,en,reattempt,3,1,0,0,0,1,1,0,0,
+f1981b3,release,5,en,prepaid,3,1,0,0,0,1,1,0,0,
+f1981b3,release,6,en,rto,3,0,0,0,0,1,0,1,0,
+f1981b3,release,7,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,8,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,release,9,hi,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,release,10,hi,reattempt,3,0,0,0,0,0,0,0,0,
+f1981b3,release,11,hi,prepaid,3,1,0,0,0,1,1,0,0,
+f1981b3,release,12,hi,rto,3,0,0,0,0,1,0,1,0,
+f1981b3,release,13,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,14,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,release,15,hinglish,address_update,3,0,0,0,0,0,0,0,0,city landmark pincode
+f1981b3,release,16,hinglish,reattempt,3,1,0,0,0,1,1,0,0,
+f1981b3,release,17,hinglish,prepaid,3,0,0,0,0,1,0,0,0,
+f1981b3,release,18,hinglish,rto,3,0,0,0,0,0,0,1,0,
+f1981b3,release,19,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,20,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+f1981b3,release,21,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release,22,ta,reattempt,3,0,0,0,0,0,0,0,0,
+f1981b3,release,23,ta,prepaid,3,0,0,0,0,1,0,0,0,
+f1981b3,release,24,ta,rto,3,0,0,0,0,0,0,1,0,
+f1981b3,release_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,4,en,reattempt,3,1,0,0,0,1,1,0,0,
+f1981b3,release_yes,5,en,prepaid,3,1,0,0,0,1,1,0,0,
+f1981b3,release_yes,6,en,rto,3,0,0,0,0,1,0,1,0,
+f1981b3,release_yes,7,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,8,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,9,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,10,hi,reattempt,3,0,0,0,0,0,0,0,0,
+f1981b3,release_yes,11,hi,prepaid,3,1,0,0,0,1,1,0,0,
+f1981b3,release_yes,12,hi,rto,3,0,0,0,0,1,0,1,0,
+f1981b3,release_yes,13,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,14,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,15,hinglish,address_update,3,0,1,0,0,0,0,0,0,city landmark pincode
+f1981b3,release_yes,16,hinglish,reattempt,3,1,0,0,0,1,1,0,0,
+f1981b3,release_yes,17,hinglish,prepaid,3,0,0,0,0,1,0,0,0,
+f1981b3,release_yes,18,hinglish,rto,3,0,0,0,0,0,0,1,0,
+f1981b3,release_yes,19,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,20,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,21,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+f1981b3,release_yes,22,ta,reattempt,3,0,0,0,0,0,0,0,0,
+f1981b3,release_yes,23,ta,prepaid,3,0,0,0,0,1,0,0,0,
+f1981b3,release_yes,24,ta,rto,3,0,0,0,0,0,0,1,0,
+b8326c9,natural,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,2,en,address_update,3,0,1,0,0,0,0,0,0,city pincode
+b8326c9,natural,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,5,en,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,7,en,address_update,4,0,0,0,0,0,0,0,0,city pincode
+b8326c9,natural,8,en,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,10,hi,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,11,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,13,hi,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,15,hi,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,16,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,17,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,18,hinglish,address_update,6,0,0,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,20,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,21,hinglish,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+b8326c9,natural,22,hinglish,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,23,hinglish,address_update,7,0,0,0,0,0,0,0,0,
+b8326c9,natural,24,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+b8326c9,natural,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural,27,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,natural,28,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,29,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,30,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,natural,31,ta,address_update,6,0,0,0,0,0,0,0,0,
+b8326c9,natural,32,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,natural_yes,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,2,en,address_update,3,0,1,0,0,0,0,0,0,city pincode
+b8326c9,natural_yes,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,5,en,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,7,en,address_update,4,0,1,0,0,0,0,0,0,city pincode
+b8326c9,natural_yes,8,en,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,10,hi,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,11,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,13,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,15,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,16,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,17,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,18,hinglish,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,20,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,21,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,natural_yes,22,hinglish,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,23,hinglish,address_update,5,0,0,0,0,0,0,0,0,
+b8326c9,natural_yes,24,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+b8326c9,natural_yes,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+b8326c9,natural_yes,27,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,natural_yes,28,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,29,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,30,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,natural_yes,31,ta,address_update,3,0,0,0,0,0,0,0,0,
+b8326c9,natural_yes,32,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,structured,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,structured,2,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,structured,3,en,prepaid,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,4,en,rto,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,5,hi,address_update,2,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,structured,6,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,structured,7,hi,prepaid,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,8,hi,rto,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,9,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,structured,10,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,structured,11,hinglish,prepaid,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,12,hinglish,rto,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,13,ta,address_update,2,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,structured,14,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,structured,15,ta,prepaid,2,1,0,0,0,1,1,0,0,
+b8326c9,structured,16,ta,rto,2,1,0,0,0,1,1,0,0,
+b8326c9,mixed,1,en,address_update,3,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,mixed,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,mixed,3,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,mixed,4,en,prepaid,2,0,0,0,0,1,0,0,0,
+b8326c9,mixed,5,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,mixed,6,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,mixed,7,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,mixed,8,hi,prepaid,2,0,0,0,0,1,0,0,0,
+b8326c9,mixed,9,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+b8326c9,mixed,10,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+b8326c9,mixed,11,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,mixed,12,hinglish,prepaid,2,0,0,0,0,1,0,0,0,
+b8326c9,mixed,13,ta,address_update,3,0,1,0,0,0,0,0,0,city landmark pincode
+b8326c9,mixed,14,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+b8326c9,mixed,15,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+b8326c9,mixed,16,ta,prepaid,2,0,0,0,0,1,0,0,0,
+0f94ecb,final,1,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,2,en,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final,3,en,address_update,7,0,0,0,0,0,0,0,0,
+0f94ecb,final,4,en,address_update,6,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,5,en,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final,6,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,7,hi,address_update,4,0,0,0,0,0,0,0,0,
+0f94ecb,final,8,hi,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final,9,hi,address_update,7,0,0,0,0,0,0,0,0,line1 city landmark pincode
+0f94ecb,final,10,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,11,hi,address_update,6,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,12,hi,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final,13,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,14,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final,15,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final,16,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,17,hinglish,address_update,7,0,0,0,0,0,0,0,0,
+0f94ecb,final,18,hinglish,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final,19,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,20,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,21,ta,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final,22,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final,23,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+0f94ecb,final,24,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,2,en,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final_yes,3,en,address_update,7,0,0,0,0,0,0,0,0,
+0f94ecb,final_yes,4,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,5,en,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,7,hi,address_update,4,0,0,0,0,0,0,0,0,
+0f94ecb,final_yes,8,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final_yes,9,hi,address_update,7,0,0,0,0,0,0,0,0,line1 city landmark pincode
+0f94ecb,final_yes,10,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,11,hi,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,12,hi,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final_yes,13,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,14,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,15,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+0f94ecb,final_yes,16,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,17,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+0f94ecb,final_yes,18,hinglish,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final_yes,19,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,20,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,21,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+0f94ecb,final_yes,22,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,23,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_yes,24,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+0f94ecb,final_mixed,1,en,address_update,3,0,0,0,0,0,0,0,0,
+0f94ecb,final_mixed,2,en,address_update,3,0,0,0,0,1,0,0,0,line1 landmark pincode city
+0f94ecb,final_mixed,3,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+0f94ecb,final_mixed,4,en,prepaid,2,0,0,0,0,1,0,0,0,
+0f94ecb,final_mixed,5,hi,address_update,3,0,1,0,0,0,0,0,0,landmark pincode city
+0f94ecb,final_mixed,6,hi,address_update,3,1,0,0,0,1,1,0,0,line1 landmark pincode city
+0f94ecb,final_mixed,7,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+0f94ecb,final_mixed,8,hi,prepaid,2,0,0,0,0,1,0,0,0,
+0f94ecb,final_mixed,9,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+0f94ecb,final_mixed,10,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 landmark pincode city
+0f94ecb,final_mixed,11,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+0f94ecb,final_mixed,12,hinglish,prepaid,2,0,0,0,0,1,0,0,0,
+0f94ecb,final_mixed,13,ta,address_update,3,0,1,0,0,0,0,0,0,landmark pincode city
+0f94ecb,final_mixed,14,ta,address_update,3,0,0,0,0,1,0,0,0,line1 landmark pincode city
+0f94ecb,final_mixed,15,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+0f94ecb,final_mixed,16,ta,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,natural,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,2,en,address_update,3,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,5,en,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,7,en,address_update,4,0,1,0,0,0,0,0,0,city pincode
+ae9ee8f,natural,8,en,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,10,hi,address_update,7,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,11,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,13,hi,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,natural,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,15,hi,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,16,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,natural,17,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,18,hinglish,address_update,6,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,20,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,21,hinglish,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,natural,22,hinglish,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,23,hinglish,address_update,7,0,0,0,0,0,0,0,0,
+ae9ee8f,natural,24,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,natural,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural,27,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural,28,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,natural,29,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,natural,30,ta,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,natural,31,ta,address_update,6,0,0,0,0,0,0,0,0,
+ae9ee8f,natural,32,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,1,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,2,en,address_update,3,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,3,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,4,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,5,en,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,7,en,address_update,4,0,1,0,0,0,0,0,0,city pincode
+ae9ee8f,natural_yes,8,en,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,10,hi,address_update,7,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,11,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,12,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,13,hi,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,14,hi,address_update,7,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,15,hi,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,16,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,17,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,18,hinglish,address_update,6,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,19,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,20,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,21,hinglish,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,natural_yes,22,hinglish,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,23,hinglish,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,natural_yes,24,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,natural_yes,25,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,26,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,natural_yes,27,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,28,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,29,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,30,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,natural_yes,31,ta,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,natural_yes,32,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous,2,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous,4,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,5,en,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,6,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,7,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,8,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,9,en,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,10,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous,11,en,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,12,en,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,13,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,14,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,15,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,16,hi,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous,17,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,18,hi,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,previous,19,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous,20,hi,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,21,hi,address_update,3,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,previous,22,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,23,hi,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,24,hi,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,25,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,26,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,27,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,28,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,29,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,30,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,31,hinglish,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous,32,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,33,hinglish,address_update,5,0,0,0,0,0,0,0,0,city pincode
+ae9ee8f,previous,34,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,35,hinglish,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,36,hinglish,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,37,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,38,ta,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,39,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous,40,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous,41,ta,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,42,ta,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,43,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,previous,44,ta,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous,45,ta,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,46,ta,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous,47,ta,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous,48,ta,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,2,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,4,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,5,en,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,7,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,8,en,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,9,en,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,10,en,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,11,en,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,12,en,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,13,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,14,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,15,hi,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,16,hi,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous_yes,17,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,18,hi,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,previous_yes,19,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,20,hi,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,21,hi,address_update,3,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,previous_yes,22,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,23,hi,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,24,hi,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,25,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,26,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,27,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,28,hinglish,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,29,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,30,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,31,hinglish,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous_yes,32,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,33,hinglish,address_update,5,0,1,0,0,0,0,0,0,city pincode
+ae9ee8f,previous_yes,34,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,35,hinglish,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,36,hinglish,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,37,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,38,ta,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,39,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous_yes,40,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous_yes,41,ta,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,42,ta,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,43,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,previous_yes,44,ta,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,previous_yes,45,ta,address_update,5,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,46,ta,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,47,ta,wait,2,1,0,0,0,0,0,0,0,
+ae9ee8f,previous_yes,48,ta,opt_out,2,1,0,0,0,0,0,0,0,
+ae9ee8f,final,1,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,2,en,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final,3,en,address_update,7,0,0,0,0,0,0,0,0,
+ae9ee8f,final,4,en,address_update,6,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,5,en,address_update,5,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final,6,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,7,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,final,8,hi,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final,9,hi,address_update,7,0,0,0,0,0,0,0,0,line1 city landmark pincode
+ae9ee8f,final,10,hi,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,11,hi,address_update,6,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,12,hi,address_update,4,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final,13,hinglish,address_update,4,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,14,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final,15,hinglish,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final,16,hinglish,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,17,hinglish,address_update,7,0,0,0,0,0,0,0,0,
+ae9ee8f,final,18,hinglish,address_update,5,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final,19,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,20,ta,address_update,5,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,21,ta,address_update,4,0,0,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final,22,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final,23,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,final,24,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,2,en,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final_yes,3,en,address_update,7,0,0,0,0,0,0,0,0,
+ae9ee8f,final_yes,4,en,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,5,en,address_update,5,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final_yes,6,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,7,hi,address_update,4,0,0,0,0,0,0,0,0,
+ae9ee8f,final_yes,8,hi,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final_yes,9,hi,address_update,7,0,0,0,0,0,0,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,10,hi,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,11,hi,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,12,hi,address_update,4,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,final_yes,13,hinglish,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,14,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,15,hinglish,address_update,6,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,16,hinglish,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,17,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,final_yes,18,hinglish,address_update,5,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final_yes,19,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,20,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,21,ta,address_update,4,0,1,0,0,0,0,0,0,line1 city pincode
+ae9ee8f,final_yes,22,ta,address_update,5,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,23,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,final_yes,24,ta,address_update,4,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,1,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,4,en,reattempt,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release,5,en,prepaid,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release,6,en,rto,3,0,0,0,0,1,0,1,0,
+ae9ee8f,release,7,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,8,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release,9,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release,10,hi,reattempt,3,0,0,0,0,0,0,0,0,
+ae9ee8f,release,11,hi,prepaid,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release,12,hi,rto,3,0,0,0,0,1,0,1,0,
+ae9ee8f,release,13,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,14,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release,15,hinglish,address_update,3,0,0,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,release,16,hinglish,reattempt,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release,17,hinglish,prepaid,3,0,0,0,0,1,0,0,0,
+ae9ee8f,release,18,hinglish,rto,3,0,0,0,0,0,0,1,0,
+ae9ee8f,release,19,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,20,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release,21,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release,22,ta,reattempt,3,0,0,0,0,0,0,0,0,
+ae9ee8f,release,23,ta,prepaid,3,0,0,0,0,1,0,0,0,
+ae9ee8f,release,24,ta,rto,3,0,0,0,0,0,0,1,0,
+ae9ee8f,release_yes,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,3,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,4,en,reattempt,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release_yes,5,en,prepaid,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release_yes,6,en,rto,3,0,0,0,0,1,0,1,0,
+ae9ee8f,release_yes,7,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,8,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,9,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,10,hi,reattempt,3,0,0,0,0,0,0,0,0,
+ae9ee8f,release_yes,11,hi,prepaid,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release_yes,12,hi,rto,3,0,0,0,0,1,0,1,0,
+ae9ee8f,release_yes,13,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,14,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,15,hinglish,address_update,3,0,1,0,0,0,0,0,0,city landmark pincode
+ae9ee8f,release_yes,16,hinglish,reattempt,3,1,0,0,0,1,1,0,0,
+ae9ee8f,release_yes,17,hinglish,prepaid,3,0,0,0,0,1,0,0,0,
+ae9ee8f,release_yes,18,hinglish,rto,3,0,0,0,0,0,0,1,0,
+ae9ee8f,release_yes,19,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,20,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,21,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_yes,22,ta,reattempt,3,0,0,0,0,0,0,0,0,
+ae9ee8f,release_yes,23,ta,prepaid,3,0,0,0,0,1,0,0,0,
+ae9ee8f,release_yes,24,ta,rto,3,0,0,0,0,0,0,1,0,
+ae9ee8f,structured,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,structured,2,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,structured,3,en,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,4,en,rto,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,5,hi,address_update,2,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,structured,6,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,structured,7,hi,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,8,hi,rto,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,9,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,structured,10,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,structured,11,hinglish,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,12,hinglish,rto,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,13,ta,address_update,2,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,structured,14,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,structured,15,ta,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,structured,16,ta,rto,2,1,0,0,0,1,1,0,0,
+ae9ee8f,mixed,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,3,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,mixed,4,en,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,mixed,5,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,6,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,7,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,mixed,8,hi,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,mixed,9,hinglish,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,10,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,mixed,11,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,mixed,12,hinglish,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,mixed,13,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,14,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,mixed,15,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,mixed,16,ta,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,final_mixed,1,en,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,final_mixed,2,en,address_update,3,1,0,0,0,1,1,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,3,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,final_mixed,4,en,prepaid,2,1,0,0,0,1,1,0,0,
+ae9ee8f,final_mixed,5,hi,address_update,3,1,0,0,0,1,1,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,6,hi,address_update,3,1,0,0,0,1,1,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,7,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,final_mixed,8,hi,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,final_mixed,9,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,final_mixed,10,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,11,hinglish,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,final_mixed,12,hinglish,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,final_mixed,13,ta,address_update,3,1,0,0,0,1,1,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,14,ta,address_update,3,0,0,0,0,1,0,0,0,line1 landmark pincode city
+ae9ee8f,final_mixed,15,ta,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,final_mixed,16,ta,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,release_mixed,1,en,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,2,en,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,3,en,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,release_mixed,4,en,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,release_mixed,5,hi,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,6,hi,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,7,hi,reattempt,3,1,0,0,0,1,1,0,0,date slot
+ae9ee8f,release_mixed,8,hi,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,release_mixed,9,hinglish,address_update,3,0,0,0,0,0,0,0,0,
+ae9ee8f,release_mixed,10,hinglish,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,11,hinglish,reattempt,3,0,0,0,0,1,0,0,0,date slot
+ae9ee8f,release_mixed,12,hinglish,prepaid,2,0,0,0,0,1,0,0,0,
+ae9ee8f,release_mixed,13,ta,address_update,3,1,0,0,0,1,1,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,14,ta,address_update,3,0,0,0,0,1,0,0,0,line1 city landmark pincode
+ae9ee8f,release_mixed,15,ta,reattempt,3,0,0,0,0,1,0,0,0,date slot
+ae9ee8f,release_mixed,16,ta,prepaid,2,0,0,0,0,1,0,0,0,

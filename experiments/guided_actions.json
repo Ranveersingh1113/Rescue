@@ -1,0 +1,704 @@
+[
+  {
+    "lang": "en",
+    "mode": "structured",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Suite 216",
+          "area": "Rainmint Annex",
+          "landmark": "Foxglove Ceramics",
+          "city": "Mumbai",
+          "pincode": "110001"
+        }
+      },
+      {
+        "address": {
+          "house": "Suite 216",
+          "area": "Rainmint Annex",
+          "landmark": "Foxglove Ceramics",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Suite 216, Rainmint Annex",
+      "city": "Mumbai",
+      "landmark": "Foxglove Ceramics",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "structured",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "choice": "evening"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "structured",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "mode": "structured",
+    "reason": "CUSTOMER_REFUSED",
+    "steps": [
+      {
+        "choice": "return"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "rto",
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Flat 51",
+          "area": "Birch Loom House",
+          "landmark": "Teal Button Cafe",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "Actually the flat number is 15. Could you change it to Flat 15 please?"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Flat 15, Birch Loom House",
+      "city": "Mumbai",
+      "landmark": "Teal Button Cafe",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "I need this at my shop in Mumbai. The pin is 400001."
+      },
+      {
+        "address": {
+          "house": "Shop 8",
+          "area": "Orchid Thread Arcade",
+          "landmark": "Goldfinch Toys",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "Yes, that's the right address now. Please use it."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Shop 8, Orchid Thread Arcade",
+      "city": "Mumbai",
+      "landmark": "Goldfinch Toys",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-17"
+      },
+      {
+        "text": "Could you come in the morning please?"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "en",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "Yes, I'd like to pay online. Go ahead."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "mode": "structured",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "कमरा 11",
+          "area": "धानी सदन",
+          "landmark": "सूरजमुखी जलपान गृह",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "कमरा 11, धानी सदन",
+      "city": "Mumbai",
+      "landmark": "सूरजमुखी जलपान गृह",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "structured",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-17"
+      },
+      {
+        "choice": "morning"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "structured",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "mode": "structured",
+    "reason": "CUSTOMER_REFUSED",
+    "steps": [
+      {
+        "choice": "return"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "rto",
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "दुकान 26",
+          "area": "टेसू चौक",
+          "landmark": "बाँसुरी बेकरी",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "मुझसे नंबर गलत भर गया। दुकान 29 है।"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "दुकान 29, टेसू चौक",
+      "city": "Mumbai",
+      "landmark": "बाँसुरी बेकरी",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "मुंबई में चंपक भवन के पते पर भेजना है।"
+      },
+      {
+        "address": {
+          "house": "फ्लैट 703",
+          "area": "चंपक भवन",
+          "landmark": "उजाला पुस्तक भंडार",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "जी, अब सही है। इसी पते पर भेजिए।"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "फ्लैट 703, चंपक भवन",
+      "city": "Mumbai",
+      "landmark": "उजाला पुस्तक भंडार",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-16"
+      },
+      {
+        "text": "शाम को आ जाइएगा, तब घर पर रहूँगा।"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hi",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "हाँ, मैं ऑनलाइन भुगतान करना चाहता हूँ। आगे बढ़िए।"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "mode": "structured",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Gala 34",
+          "area": "Sunehri Spindle Estate",
+          "landmark": "Badal Bikes",
+          "city": "Mumbai",
+          "pincode": "560001"
+        }
+      },
+      {
+        "address": {
+          "house": "Gala 34",
+          "area": "Sunehri Spindle Estate",
+          "landmark": "Badal Bikes",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Gala 34, Sunehri Spindle Estate",
+      "city": "Mumbai",
+      "landmark": "Badal Bikes",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "structured",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-16"
+      },
+      {
+        "choice": "afternoon"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "structured",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "mode": "structured",
+    "reason": "CUSTOMER_REFUSED",
+    "steps": [
+      {
+        "choice": "return"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "rto",
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "Office 502",
+          "area": "Tota Plaza",
+          "landmark": "Jamun Art Store",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "Sorry office ka number galat dala tha, Office 520 kar do."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Office 520, Tota Plaza",
+      "city": "Mumbai",
+      "landmark": "Jamun Art Store",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "Mumbai mein Room 6B pe bhejna hai, baaki details form mein daal raha hoon."
+      },
+      {
+        "address": {
+          "house": "Room 6B",
+          "area": "Mogra Kunj",
+          "landmark": "Chamak Tailors",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "Haan ji ab wala address sahi hai, confirm kar do."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "Room 6B, Mogra Kunj",
+      "city": "Mumbai",
+      "landmark": "Chamak Tailors",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "text": "Evening wala slot rakh do please"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "Haan, prepaid karna hai. Payment link bhej do."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "mode": "structured",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "வீட்டு எண் 31",
+          "area": "வெண்பா தெரு",
+          "landmark": "பூஞ்சோலை பள்ளி",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "வீட்டு எண் 31, வெண்பா தெரு",
+      "city": "Mumbai",
+      "landmark": "பூஞ்சோலை பள்ளி",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "structured",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-15"
+      },
+      {
+        "choice": "morning"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "structured",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "mode": "structured",
+    "reason": "CUSTOMER_REFUSED",
+    "steps": [
+      {
+        "choice": "return"
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "rto",
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "address": {
+          "house": "அறை எண் 47",
+          "area": "வைகறை இல்லம்",
+          "landmark": "அல்லி உணவகம்",
+          "city": "Mumbai",
+          "pincode": "400013"
+        }
+      },
+      {
+        "text": "அறை எண் 74 என்று மாற்றுங்க. தவறாகப் போட்டுட்டேன்."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "அறை எண் 74, வைகறை இல்லம்",
+      "city": "Mumbai",
+      "landmark": "அல்லி உணவகம்",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "ADDRESS_ISSUE",
+    "steps": [
+      {
+        "text": "மும்பை 400001 தான். கடைக்கு அனுப்பணும்."
+      },
+      {
+        "address": {
+          "house": "கடை எண் 12",
+          "area": "செங்காந்தள் சாலை",
+          "landmark": "இனிய நிலா நூலகம்",
+          "city": "Mumbai",
+          "pincode": "400001"
+        }
+      },
+      {
+        "text": "ஆமாம், இப்போ முகவரி சரியா இருக்கு. இங்கே அனுப்புங்க."
+      }
+    ],
+    "action": "address_update",
+    "expected": {
+      "line1": "கடை எண் 12, செங்காந்தள் சாலை",
+      "city": "Mumbai",
+      "landmark": "இனிய நிலா நூலகம்",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "CUSTOMER_NOT_REACHABLE",
+    "steps": [
+      {
+        "choice": "2026-12-17"
+      },
+      {
+        "text": "மதியம் கொண்டு வந்து கொடுங்க."
+      },
+      {
+        "choice": "confirm"
+      }
+    ],
+    "action": "reattempt",
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "ta",
+    "mode": "mixed",
+    "reason": "COD_NOT_READY",
+    "steps": [
+      {
+        "choice": "prepaid"
+      },
+      {
+        "text": "ஆமா, ஆன்லைன்ல பணம் கட்டுறேன். லிங்க் அனுப்புங்க."
+      }
+    ],
+    "action": "prepaid",
+    "expected": {}
+  }
+]

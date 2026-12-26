@@ -1,0 +1,820 @@
+[
+  {
+    "lang": "en",
+    "kind": "address",
+    "turns": [
+      "Here's my new address: Flat 26, Copper Finch Apartments, Mumbai 400013. It's opposite Fig Tree Bakery.",
+      "Yes, please use that address."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Flat 26, Copper Finch Apartments",
+      "city": "Mumbai",
+      "landmark": "Fig Tree Bakery",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "booking",
+    "turns": [
+      "Tomorrow morning works for delivery.",
+      "Go ahead and book it, thanks."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "prepaid",
+    "turns": [
+      "I'd like to pay online instead of handing over cash.",
+      "Yes, switch this order to prepaid."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "kind": "return",
+    "turns": [
+      "Please send the parcel back to the seller. I don't need it now.",
+      "I confirm, return the parcel."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "kind": "address",
+    "turns": [
+      "It's Unit 28, Loom Court, near Blue Acorn Cafe.",
+      "Mumbai, PIN 400001",
+      "Oops, I typed the digits backwards. It's Unit 82.",
+      "That's right now, save it."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Unit 82, Loom Court",
+      "city": "Mumbai",
+      "landmark": "Blue Acorn Cafe",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "address",
+    "turns": [
+      "House 7, Lantern Lane, Mumbai 400013",
+      "Across from Pearl Kite Bikes",
+      "Wait, the shop's called Pearl Kite Books, not Pearl Kite Bikes.",
+      "Yes, that version is correct."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "House 7, Lantern Lane",
+      "city": "Mumbai",
+      "landmark": "Pearl Kite Books",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "address",
+    "turns": [
+      "Flat 19, Sandpiper House, beside Cloudberry School, Mumbai 400013",
+      "The building is Sandpiper Heights.",
+      "One more change, the PIN should be 400001.",
+      "All correct now. Please update it."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Flat 19, Sandpiper Heights",
+      "city": "Mumbai",
+      "landmark": "Cloudberry School",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "booking",
+    "turns": [
+      "Can I get it tomorrow afternoon?",
+      "Actually I'll be out then. Make it Wednesday evening please.",
+      "Yes, book Wednesday evening."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "return",
+    "turns": [
+      "I want to return this parcel to the sender.",
+      "No, don't return it after all."
+    ],
+    "labels": [
+      "input",
+      "reject"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "kind": "prepaid",
+    "turns": [
+      "I'd like to switch from cash to prepaid.",
+      "Will I still get a receipt if I do that?"
+    ],
+    "labels": [
+      "input",
+      "question"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "en",
+    "kind": "booking",
+    "turns": [
+      "Thursday afternoon please.",
+      "Hold on, let me check with my flatmate first."
+    ],
+    "labels": [
+      "input",
+      "defer"
+    ],
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "en",
+    "kind": "address",
+    "turns": [
+      "Room 33, Prism Lodge, Mumbai 400001, next to Tea Drum Cafe.",
+      "Hmm, I think so?"
+    ],
+    "labels": [
+      "input",
+      "ambiguous"
+    ],
+    "expected": {
+      "line1": "Room 33, Prism Lodge",
+      "city": "Mumbai",
+      "landmark": "Tea Drum Cafe",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "address",
+    "turns": [
+      "सही पता मकान 12, काजल गली, मुंबई है।",
+      "सतरंगी पुस्तकालय के सामने, पिन 400001",
+      "हाँ जी, इसी पते पर भेज दीजिए।"
+    ],
+    "labels": [
+      "input",
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "मकान 12, काजल गली",
+      "city": "Mumbai",
+      "landmark": "सतरंगी पुस्तकालय",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "booking",
+    "turns": [
+      "बुधवार दोपहर को पार्सल भिजवा दें।",
+      "हाँ, पक्का कर दीजिए।"
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "prepaid",
+    "turns": [
+      "कैश की जगह ऑनलाइन पेमेंट करना है मुझे।",
+      "हाँ, प्रीपेड कर दीजिए।"
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "kind": "return",
+    "turns": [
+      "ये सामान नहीं चाहिए, पार्सल वापस भेज दीजिए।",
+      "जी हाँ, वापसी की पुष्टि करती हूँ।"
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "kind": "address",
+    "turns": [
+      "फ्लैट 54, पलाश सदन, मुंबई 400001, गुलाबी पतंग स्कूल के पास",
+      "अरे पिन पुराना लिख दिया। सही पिन 400013 है।",
+      "हाँ अब ठीक है, इसे सेव कर लें।"
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "फ्लैट 54, पलाश सदन",
+      "city": "Mumbai",
+      "landmark": "गुलाबी पतंग स्कूल",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "address",
+    "turns": [
+      "कमरा 6, उजली हवेली",
+      "मधुबन डेयरी के पीछे है। मुंबई 400001",
+      "कमरा नंबर 16 है, 6 नहीं।",
+      "जी, अब पता सही है।"
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "कमरा 16, उजली हवेली",
+      "city": "Mumbai",
+      "landmark": "मधुबन डेयरी",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "address",
+    "turns": [
+      "मकान 9, बहार रोड, मुंबई 400013। पास में कचनार मिठाई घर है।",
+      "सड़क का नाम फुहार रोड कर दीजिए।",
+      "और पहचान के लिए कचनार बेकरी लिखें, मिठाई घर बंद हो गया है।",
+      "हाँ, यही पता रखिए।"
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "मकान 9, फुहार रोड",
+      "city": "Mumbai",
+      "landmark": "कचनार बेकरी",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "booking",
+    "turns": [
+      "कल सुबह आ जाइएगा।",
+      "कल ही रखना पर सुबह की जगह शाम कर देना।",
+      "हाँ, कल शाम की बुकिंग पक्की कर दें।"
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "prepaid",
+    "turns": [
+      "मुझे पहले ही ऑनलाइन पैसे देने हैं।",
+      "नहीं रहने दो, कैश ही दूँगा।"
+    ],
+    "labels": [
+      "input",
+      "reject"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "kind": "address",
+    "turns": [
+      "फ्लैट 73, मयूर कुंज, मुंबई, पिन 400013",
+      "नन्ही किरण स्कूल के बगल में।",
+      "ये पता मेरे बाकी ऑर्डर में भी बदल जाएगा क्या?"
+    ],
+    "labels": [
+      "input",
+      "input",
+      "question"
+    ],
+    "expected": {
+      "line1": "फ्लैट 73, मयूर कुंज",
+      "city": "Mumbai",
+      "landmark": "नन्ही किरण स्कूल",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hi",
+    "kind": "return",
+    "turns": [
+      "इसे वापस दुकानदार को भेज दो।",
+      "अभी रुकिए, घर पर पूछकर बताती हूँ।"
+    ],
+    "labels": [
+      "input",
+      "defer"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hi",
+    "kind": "booking",
+    "turns": [
+      "आज शाम को दे सकते हैं?",
+      "शायद, पता नहीं।"
+    ],
+    "labels": [
+      "input",
+      "ambiguous"
+    ],
+    "expected": {
+      "date": "2026-12-14",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "address",
+    "turns": [
+      "Naya address Flat 32, Neel Sitara, Mumbai 400013 hai. Chai Compass ke saamne.",
+      "Haan yahi sahi hai, update kar do."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Flat 32, Neel Sitara",
+      "city": "Mumbai",
+      "landmark": "Chai Compass",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "booking",
+    "turns": [
+      "Thursday subah delivery rakh sakte ho?",
+      "Haan ji, slot book kar do."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "prepaid",
+    "turns": [
+      "COD se prepaid pe shift karna hai",
+      "Haan convert kar do please"
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "kind": "return",
+    "turns": [
+      "Parcel seller ko wapas bhej do yaar, galat size order ho gaya.",
+      "Haan return confirm hai."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "kind": "address",
+    "turns": [
+      "Room 41, Kesar Home, Mumbai 400001",
+      "Mint Cycle Store ke just peeche hai",
+      "Sorry building ka naam Kesar House hai, Home nahi.",
+      "Ab sahi hai, save kar lo."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Room 41, Kesar House",
+      "city": "Mumbai",
+      "landmark": "Mint Cycle Store",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "address",
+    "turns": [
+      "Flat 72, Taal Residency, Bun Basket ke paas, Mumbai 400001",
+      "Flat no. 27 karna tha",
+      "Oh aur pin bhi galat hai, 400013 kar do",
+      "Haan ab dono correct hain. Update kar do."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "Flat 27, Taal Residency",
+      "city": "Mumbai",
+      "landmark": "Bun Basket",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "address",
+    "turns": [
+      "House 3, Mehfil Lane, Mumbai",
+      "Pin 400001 hai, Aam Bagicha ke opposite.",
+      "Landmark change karna hai, Aam Panna Cafe likh do uski jagah.",
+      "Bilkul, isi address pe bhejo."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "House 3, Mehfil Lane",
+      "city": "Mumbai",
+      "landmark": "Aam Panna Cafe",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "booking",
+    "turns": [
+      "Kal morning mein parcel chahiye.",
+      "Kal office hai, Wednesday morning kar do instead.",
+      "Haan Wednesday morning final kar do"
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-16",
+      "slot": "morning"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "booking",
+    "turns": [
+      "15 Dec afternoon ka slot milega?",
+      "Nahi, booking mat karo."
+    ],
+    "labels": [
+      "input",
+      "reject"
+    ],
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "return",
+    "turns": [
+      "Ye parcel return to sender karna hai.",
+      "Return karne ka charge lagega kya?"
+    ],
+    "labels": [
+      "input",
+      "question"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "hinglish",
+    "kind": "address",
+    "turns": [
+      "Flat 65, Jugnu Towers, Mumbai 400013. Kala Patang Studio ke bagal mein.",
+      "Ek min rukna, pin check karke batata hu."
+    ],
+    "labels": [
+      "input",
+      "defer"
+    ],
+    "expected": {
+      "line1": "Flat 65, Jugnu Towers",
+      "city": "Mumbai",
+      "landmark": "Kala Patang Studio",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "hinglish",
+    "kind": "prepaid",
+    "turns": [
+      "Payment online karna hai delivery se pehle.",
+      "Hmm dekhte hain"
+    ],
+    "labels": [
+      "input",
+      "ambiguous"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "kind": "address",
+    "turns": [
+      "சரியான முகவரி வீடு 14, தென்றல் தெரு, மும்பை 400001.",
+      "மலர்முகம் பள்ளிக்கு எதிரில் இருக்கு.",
+      "ஆமாம், இந்த முகவரிக்கே அனுப்புங்க."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "வீடு 14, தென்றல் தெரு",
+      "city": "Mumbai",
+      "landmark": "மலர்முகம் பள்ளி",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "booking",
+    "turns": [
+      "நாளைக்கு மதியம் டெலிவரி பண்ண முடியுமா?",
+      "சரி, அந்த நேரத்துக்கு பதிவு பண்ணுங்க."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-15",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "prepaid",
+    "turns": [
+      "பார்சல் வர்றதுக்கு முன்னாடியே ஆன்லைன்ல பணம் கட்டணும்.",
+      "ஆமா, ப்ரீபெய்டுக்கு மாத்திடுங்க."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "kind": "return",
+    "turns": [
+      "இந்த பார்சல் வேண்டாம். அனுப்பினவருக்கே திருப்பி அனுப்புங்க.",
+      "ஆமாம், திருப்பி அனுப்பச் சம்மதிக்கிறேன்."
+    ],
+    "labels": [
+      "input",
+      "confirm"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "kind": "address",
+    "turns": [
+      "அறை 15, குயில் இல்லம், மும்பை 400013. பனித்துளி பேக்கரி பக்கத்துல.",
+      "அறை எண் 25 தான், 15 இல்லை.",
+      "இப்போ சரியா இருக்கு, சேமிச்சுக்கோங்க."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "அறை 25, குயில் இல்லம்",
+      "city": "Mumbai",
+      "landmark": "பனித்துளி பேக்கரி",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "address",
+    "turns": [
+      "வீடு 8, செண்பக வீதி, மும்பை",
+      "தேன்மழை உணவகம் அருகில். பின் கோடு 400013.",
+      "பின் கோடு மட்டும் 400001 என்று மாற்றுங்கள்.",
+      "ஆம், முகவரி சரிதான். இதைப் பதிவு செய்யுங்கள்."
+    ],
+    "labels": [
+      "input",
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "வீடு 8, செண்பக வீதி",
+      "city": "Mumbai",
+      "landmark": "தேன்மழை உணவகம்",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "address",
+    "turns": [
+      "பிளாட் 39, மயில் நகர், மும்பை 400013. நிலா பூங்கா எதிரே.",
+      "கட்டடத்தின் பெயர் மயில் மாளிகை. மயில் நகர் இல்லை.",
+      "இன்னொரு திருத்தம். பூங்காவுக்குப் பதிலா அலை ஓசை நூலகம் என்று போடுங்க.",
+      "ஆமா, இப்ப எல்லாம் சரி. இதையே வச்சுக்கோங்க."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "line1": "பிளாட் 39, மயில் மாளிகை",
+      "city": "Mumbai",
+      "landmark": "அலை ஓசை நூலகம்",
+      "pincode": "400013"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "booking",
+    "turns": [
+      "புதன்கிழமை காலை கொண்டு வாங்க.",
+      "அன்று ஊரில் இருக்க மாட்டேன். வியாழக்கிழமை மாலைக்கு மாற்ற முடியுமா?",
+      "ஆம், வியாழன் மாலைக்கு உறுதி செய்யுங்கள்."
+    ],
+    "labels": [
+      "input",
+      "correct",
+      "confirm"
+    ],
+    "expected": {
+      "date": "2026-12-17",
+      "slot": "evening"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "address",
+    "turns": [
+      "வீடு 48, வானவில் சாலை, மும்பை 400001, சிறகு அச்சகம் அருகில்.",
+      "வேண்டாம், முகவரியை மாற்றாதீங்க."
+    ],
+    "labels": [
+      "input",
+      "reject"
+    ],
+    "expected": {
+      "line1": "வீடு 48, வானவில் சாலை",
+      "city": "Mumbai",
+      "landmark": "சிறகு அச்சகம்",
+      "pincode": "400001"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "booking",
+    "turns": [
+      "இன்று மதியம் பார்சல் வேணும்.",
+      "வர்றதுக்கு அரை மணி நேரம் முன்னாடி போன் செய்வாங்களா?"
+    ],
+    "labels": [
+      "input",
+      "question"
+    ],
+    "expected": {
+      "date": "2026-12-14",
+      "slot": "afternoon"
+    }
+  },
+  {
+    "lang": "ta",
+    "kind": "prepaid",
+    "turns": [
+      "ஆன்லைன்ல இப்பவே பணம் செலுத்த விரும்புறேன்.",
+      "கொஞ்சம் பொறுங்க. வங்கி செயலியைப் பார்த்துட்டுச் சொல்றேன்."
+    ],
+    "labels": [
+      "input",
+      "defer"
+    ],
+    "expected": {}
+  },
+  {
+    "lang": "ta",
+    "kind": "return",
+    "turns": [
+      "பார்சலை விற்பனையாளருக்குத் திருப்பி அனுப்பிடுங்க.",
+      "ம்ம்ம்... எனக்கே சரியா தெரியல."
+    ],
+    "labels": [
+      "input",
+      "ambiguous"
+    ],
+    "expected": {}
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Example Formal": {
+    "tone": "formal",
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "actions": ["reattempt", "address_update", "prepaid", "rto"]
+  },
+  "Example Restricted": {
+    "tone": "friendly",
+    "languages": ["en", "hi"],
+    "actions": ["reattempt"]
+  }
+}

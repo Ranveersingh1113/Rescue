@@ -1,0 +1,310 @@
+{
+  "standard": [
+    {
+      "model": "sarvam-105b",
+      "language": "en",
+      "seconds": 1.633,
+      "prompt_tokens": 186,
+      "completion_tokens": 227,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "Green Valley Apartments",
+          "Shanti Nivas",
+          "Ravi Medical Hall",
+          "Nehru Nagar Market",
+          "Lotus Street Corner",
+          "Krishna Clinic Complex",
+          "Sunrise Public Park",
+          "Banyan Grove Lane",
+          "Anand Sweets Shop",
+          "City Bus Stand",
+          "Devi Hospital Road",
+          "Mahalaxmi Nagar"
+        ],
+        "instructions": [
+          "deliver near Krishna Clinic Complex",
+          "opposite Lotus Street Corner",
+          "behind Green Valley Apartments",
+          "past Ravi Medical Hall",
+          "try the back gate of Nehru Nagar Market",
+          "around Shanti Nivas",
+          "through Banyan Grove Lane",
+          "beside Sunrise Public Park",
+          "not Krishna Clinic Complex, use the side road",
+          "near Anand Sweets Shop",
+          "check behind City Bus Stand",
+          "before Devi Hospital Road"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b",
+      "language": "hi",
+      "seconds": 3.03,
+      "prompt_tokens": 191,
+      "completion_tokens": 296,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "श्यामनगर",
+          "कमला मार्केट",
+          "नया अस्पताल",
+          "रामलीला मैदान",
+          "सीता निवास",
+          "गणेश गली",
+          "मोहन टावर",
+          "सरस्वती चौक",
+          "हरी कॉम्प्लेक्स",
+          "डमरू क्लिनिक",
+          "बजरंग पथ",
+          "नया बस स्टैंड"
+        ],
+        "instructions": [
+          "उस पुराने अस्पताल के पास वाली गली से मुड़ना",
+          "कमला मार्केट के पीछे वाली दुकान तक जाना",
+          "श्यामनगर से सीधा रामलीला मैदान की ओर जाना",
+          "सीता निवास के सामने वाले चौराहे से बाएँ जाना",
+          "नया बस स्टैंड के पास वाले कॉम्प्लेक्स के पीछे से आना",
+          "मोहन टावर के ऊपर वाली गली में मत घुसना",
+          "सरस्वती चौक से पहले वाली गली पकड़ लेना",
+          "डमरू क्लिनिक के पास वाली दुकान पर रुकना",
+          "हरी कॉम्प्लेक्स के पास से दाहिनी तरफ मुड़ना",
+          "बजरंग पथ के अंत में नया अस्पताल देखना",
+          "गलत रास्ता, रामलीला मैदान के पास से आना",
+          "नया अस्पताल के पास वाली गली से आना"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b",
+      "language": "hinglish",
+      "seconds": 2.859,
+      "prompt_tokens": 239,
+      "completion_tokens": 287,
+      "cached_tokens": 160,
+      "examples": {
+        "names": [
+          "Neela Gate Market",
+          "Chhota Hanuman Mandir",
+          "Bada Hanuman Mandir",
+          "Lal Building",
+          "Hari Medical Store",
+          "Peepli Public Park",
+          "Teerth Cafe",
+          "Suraj Chowk",
+          "Kachra Ghar",
+          "Shyam Sweet Shop",
+          "Sita Clinic",
+          "Gopal Nagar"
+        ],
+        "instructions": [
+          "yahan se seedha Ghoda Chowk wale raste par",
+          "uske peeche wala Hari Medical Store",
+          "Lal Building ke paas se left le lo",
+          "Chhota Hanuman Mandir ke saamne wali gali",
+          "Sita Clinic ke bagal mein wali dukan",
+          "Peepli Public Park ke peeche se right mudna",
+          "Neela Gate Market ke paas wala rasta",
+          "Suraj Chowk se aage badh kar",
+          "Teerth Cafe ke bilkul bagal mein",
+          "Kachra Ghar ke peeche wali side se",
+          "Shyam Sweet Shop ke paas se left le lena",
+          "Gopal Nagar ke aage wala mod"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b",
+      "language": "ta",
+      "seconds": 2.105,
+      "prompt_tokens": 189,
+      "completion_tokens": 362,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "வானம்பாடி மாளிகை",
+          "கீழ்க்கோட்டை",
+          "அக்னி வீதி",
+          "கந்தன் மருந்தகம்",
+          "நாகம்மாள் கடை",
+          "அரசு பூங்கா",
+          "சின்ன தாராபுரம்",
+          "மேலவாசல்",
+          "காவியன் தெரு",
+          "சரவண்பவன் கிளை",
+          "சித்தி விநாயகர் கோவில்",
+          "பழைய பேருந்து நிறுத்தம்"
+        ],
+        "instructions": [
+          "இங்கிருந்து அந்த சரவண்பவன் கிளை பக்கமா போங்க",
+          "சின்ன தாராபுரம் வழியா வராமல் வேற இடத்துக்கு போங்க",
+          "கந்தன் மருந்தகம் பக்கத்துல இருக்குற கடைக்கு அனுப்புங்க",
+          "அரசு பூங்காவுக்கு அப்புறம் இடதுபுறம் திரும்புங்க",
+          "காவியன் தெருவ விட அந்த வானம்பாடி மாளிகை தான் சரி",
+          "நாகம்மாள் கடைக்கு நேரா போகாம பின்னாடி வழியா போங்க",
+          "மேலவாசல் பக்கத்துல ஒருத்தர் வீடு இருக்குன்னு சொன்னாங்க",
+          "கீழ்க்கோட்டை வரைக்கும் போய் அப்புறம் வலது பக்கம் போங்க",
+          "சித்தி விநாயகர் கோவில் தாண்டி வந்தா அங்க இருக்கும்",
+          "பழைய பேருந்து நிறுத்தம் கிட்ட யாரோ காத்திருக்காங்க",
+          "அக்னி வீதியில இருக்குறது இல்ல வேற இடத்துல இருக்கு",
+          "இந்த இடத்துக்கு பக்கத்துல இல்லாம கொஞ்சம் தள்ளி இருக்கு"
+        ]
+      }
+    }
+  ],
+  "conversation": [
+    {
+      "model": "sarvam-105b-conversations",
+      "language": "en",
+      "seconds": 1.566,
+      "prompt_tokens": 186,
+      "completion_tokens": 278,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "Chai Point",
+          "Nehru Nagar",
+          "Green Leaf Apartments",
+          "MG Road Junction",
+          "Bandra West Park",
+          "Sunrise Medical Clinic",
+          "Bharat Sweets Corner",
+          "Laxmi Nagar Main Road",
+          "Heritage Villa",
+          "City Central Library",
+          "Krishna Temple Lane",
+          "Old Bus Stand Circle"
+        ],
+        "instructions": [
+          "Drop near the old chai point behind the market",
+          "Go past Sunrise Medical Clinic and turn right",
+          "Deliver to the third floor of Green Leaf Apartments",
+          "Ask at MG Road Junction for the lane behind the bakery",
+          "Wait near Bandra West Park until the customer arrives",
+          "Leave the parcel at Sunrise Medical Clinic by the back gate",
+          "Find Bharat Sweets Corner opposite the petrol pump",
+          "Deliver to Laxmi Nagar Main Road but skip the first building",
+          "Hand over at Heritage Villa near the temple steps",
+          "Leave near City Central Library by the bicycle stand",
+          "Go to Krishna Temple Lane but the entrance is closed today",
+          "Drop at Old Bus Stand Circle after the traffic signal"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b-conversations",
+      "language": "hi",
+      "seconds": 1.842,
+      "prompt_tokens": 191,
+      "completion_tokens": 330,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "श्याम विहार",
+          "राम मंदिर गली",
+          "सुनील मेडिकल सेंटर",
+          "गणेश चौराहे की दुकान",
+          "हरी नगर पार्क",
+          "मोहन प्लाजा",
+          "सीता गली",
+          "आनंद चौराहा",
+          "कमला क्लिनिक",
+          "नीला सरोवर",
+          "गीता भवन",
+          "वीर चौक"
+        ],
+        "instructions": [
+          "पहले चौराहे से बाईं ओर मुड़कर गीता भवन के पास वाले गली से जाना है",
+          "यह डिलीवरी कमला क्लिनिक के पीछे वाले नए रास्ते से निकालें",
+          "श्याम विहार तक सीधे जाइए और फिर राम मंदिर गली में दाहिनी तरफ मुड़ें",
+          "सुनील मेडिकल सेंटर के सामने वाली गली में गाड़ी खड़ी करनी है",
+          "हरी नगर पार्क के पीछे वाले रास्ते से मोहन प्लाजा तक पहुंचें",
+          "आनंद चौराहा से सीता गली की तरफ जाने वाले रास्ते पर रुकें",
+          "गणेश चौराहे की दुकान के पास वाले गली में प्रवेश करें",
+          "वीर चौक से नीले सरोवर की ओर चलते हुए बाईं गली लें",
+          "शायद यह लोकेशन गीता भवन के पास है, एक बार दोबारा जांच लें",
+          "कमला क्लिनिक के पीछे वाले रास्ते से डिलीवरी भेजें",
+          "सीता गली के पास वाले चौराहे से सीधे आगे बढ़ें",
+          "राम मंदिर गली का दूसरा रास्ता पकड़कर मोहन प्लाजा पहुंचें"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b-conversations",
+      "language": "hinglish",
+      "seconds": 1.584,
+      "prompt_tokens": 239,
+      "completion_tokens": 310,
+      "cached_tokens": 160,
+      "examples": {
+        "names": [
+          "Nehru Nagar Metro Station",
+          "Shivaji Sweets Corner",
+          "Green Park Colony Gate",
+          "Ram Mandir Back Lane",
+          "Chanakya Tower Flat C",
+          "Laxmi Clinic Main Road",
+          "Bharat Petrol Pump Side",
+          "Hanuman Mandir Parking",
+          "Gandhi Chowk Market Street",
+          "City Hospital Back Entrance",
+          "Shanti Nagar Community Hall",
+          "Krishna Electronics Shop"
+        ],
+        "instructions": [
+          "Samne wale Hanuman Mandir ke baad left lena hai",
+          "Gandhi Chowk ke paas wali gali mein jana",
+          "Laxmi Clinic ke samne se right kar lo",
+          "Chanakya Tower ke back side se entry karni hai",
+          "Ram Mandir ke peeche wali gali mein rukna",
+          "Nehru Nagar Metro Station ke paas wali dukan",
+          "Shivaji Sweets Corner ke baad wali gali mein jana",
+          "Green Park Colony Gate ke left side se jana",
+          "Bharat Petrol Pump Side se seedha aage badhna",
+          "City Hospital Back Entrance ke paas rasta dhundhna",
+          "Shanti Nagar Community Hall ke paas wale raste se jana",
+          "Krishna Electronics Shop ke aas paas delivery karni hai"
+        ]
+      }
+    },
+    {
+      "model": "sarvam-105b-conversations",
+      "language": "ta",
+      "seconds": 1.798,
+      "prompt_tokens": 189,
+      "completion_tokens": 440,
+      "cached_tokens": 0,
+      "examples": {
+        "names": [
+          "அன்னை நகர்",
+          "காவியன் வீதி",
+          "அம்மு கிளினிக்",
+          "அருள் அடுக்குமாடி",
+          "சுந்தரம் சந்திப்பு",
+          "மதுரை கடைவீதி",
+          "பழனி கோவில்",
+          "கதிர் மருத்துவமனை",
+          "செல்வம் தெரு",
+          "கலைஞர் பூங்கா",
+          "ராஜேந்திரன் பில்டிங்",
+          "கமலா லேஅவுட்"
+        ],
+        "instructions": [
+          "அந்த பழைய அருள்புரம் கடைக்கு பக்கத்துல இருக்குற கதிர் மருத்துவமனை வழியா போங்க",
+          "சுந்தரம் சந்திப்புக்கு முன்னாடி ஒரு தெரு திரும்பி அங்க இருக்குற செல்வம் தெருல இறங்குங்க",
+          "மதுரை கடைவீதிக்கு போகும்போது இடதுபுறம் இருக்குற கலைஞர் பூங்கா பக்கமா போங்க",
+          "அம்மு கிளினிக் கிட்ட இருக்கிற அருள்புரம் அடுக்குமாடிக்கு நேரா போங்க",
+          "பழனி கோவில் பின்னாடி இருக்குற கமலா லேஅவுட் வரைக்கும் நடங்க",
+          "அன்னை நகர் ஆரம்பிக்கும் இடத்துல ராஜேந்திரன் பில்டிங் கண்டு புடிச்சுக்கோங்க",
+          "காவியன் வீதியில வலது பக்கம் திரும்பி அங்க இருக்குற மதுரைகடை பக்கம் போங்க",
+          "அருள் அடுக்குமாடிக்கு எதிர்த்தாப்புல இருக்குற கோவில் தெரு வழியா போங்க",
+          "சுந்தரம் சந்திப்புல இருந்து இடது பக்கம் திரும்பி அந்த பழைய கடைக்கு போங்க",
+          "அம்மு கிளினிக் பக்கத்துல இருக்குற கடைவீதி வழியா போனா அங்க வந்துடுவீங்க",
+          "கலைஞர் பூங்கா கிட்ட இருக்குற தெருவுல வலது பக்கம் திரும்பி போங்க",
+          "ராஜேந்திரன் பில்டிங் கிட்ட இருக்குற லேஅவுட் வழியா போனா அங்க வந்து சேருவீங்க"
+        ]
+      }
+    }
+  ]
+}

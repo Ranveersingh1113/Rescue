@@ -1,0 +1,24 @@
+services:
+  rescue:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - rescue_data:/data
+    environment:
+      RESCUE_SECRET: ${RESCUE_SECRET:?Set a stable Fernet key}
+      OPS_PASSWORD: ${OPS_PASSWORD:?Set the operator password}
+      ENABLE_EVAL_ROUTES: ${ENABLE_EVAL_ROUTES:-false}
+      INTERPRETER_URL: ${INTERPRETER_URL:-}
+      INTERPRETER_KEY: ${INTERPRETER_KEY:-}
+      INTERPRETER_MODEL: ${INTERPRETER_MODEL:-grok-4.20-0309-non-reasoning}
+      INTERPRETER_REASONING: ${INTERPRETER_REASONING:-}
+      INTERPRETER_PRIVATE: ${INTERPRETER_PRIVATE:-false}
+      BRAND_CONFIG: /app/brands.example.json
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  rescue_data:

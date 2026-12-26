@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/guide.js"></script>
+<script defer src="/static/app.js"></script>
+<title>Delivery support</title>
+</head>
+<body class="chat">
+<main>
+  <header><span class="mark"><i data-icon="parcel"></i></span><div><h1 id="brand">Delivery support</h1><span id="awb"></span></div><span id="sync" role="status">Connecting</span></header>
+  <div id="thread" role="log" aria-label="Conversation"></div>
+  <div id="warning" role="alert" hidden></div>
+<form id="compose" hidden>
+  <textarea rows="1" maxlength="1000" id="text" required placeholder="Write a message…" aria-label="Message"></textarea>
+  <button id="send" class="primary" aria-label="Send message" disabled><i data-icon="send"></i></button>
+</form>
+  <div id="error" role="alert" hidden></div>
+  <footer>
+    <p id="privacy">Never share passwords, payment details or OTPs in chat.</p>
+    <button type="button" id="stop" hidden>Stop messages</button>
+  </footer>
+</main>
+</body>
+</html>

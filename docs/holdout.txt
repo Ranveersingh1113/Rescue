@@ -1,0 +1,24 @@
+en
+A There is nobody around to open the door
+B I have only large notes with me
+C Your rider went to the opposite gate
+D This consignment belongs to another person
+E What colour is the item
+hinglish
+A Abhi out of station hoon
+B Chhutte paise nahi mil rahe
+C Driver galat gali mein gaya
+D Ye kisi aur ka samaan lag raha hai
+E Iska rate kya tha
+hi
+A अभी शहर से बाहर हूँ
+B मेरे पास छुट्टे नहीं हैं
+C दूसरी गली में चले गए थे
+D ये किसी दूसरे आदमी का सामान है
+E इसकी कीमत बताओ
+ta
+A நான் இப்போது வெளியூரில் இருக்கிறேன்
+B என்னிடம் சில்லறை கிடையாது
+C வேறு தெருவுக்கு போய் விட்டீர்கள்
+D இது வேறொருவரின் பொருள்
+E இதன் விலை எவ்வளவு

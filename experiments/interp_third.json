@@ -1,0 +1,2922 @@
+[
+ {
+  "id": 1,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "aaj subah hi chahiye parcel yaar, morning mein koi hoga ghar pe",
+   "bilkul wahi kar do"
+  ]
+ },
+ {
+  "id": 2,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kal dopahar aa jaye rider toh better, tomorrow afternoon slot le lo",
+   "haan theek, aage badho"
+  ]
+ },
+ {
+  "id": 3,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "shaam tak wait kar sakta hu... today evening delivery possible?",
+   "sahi pakda, proceed"
+  ]
+ },
+ {
+  "id": 4,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "parso afternoon try karna, day after tomorrow hi free hounga main",
+   "ok noted, go ahead"
+  ]
+ },
+ {
+  "id": 5,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "Thursday morning chahiye, us weekday subah hi bhej dena",
+   "yep that works for me"
+  ]
+ },
+ {
+  "id": 6,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "tmrw afternoon plz yaar, any other tym i wont be around",
+   "haa theek hai"
+  ]
+ },
+ {
+  "id": 7,
+  "language": "en",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "Thursday morning hi chahiye, before office nikal jaun",
+   "yes please lock that in"
+  ]
+ },
+ {
+  "id": 8,
+  "language": "en",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "aaj afternoon try kar sakte ho? post 2 im free",
+   "ok do it"
+  ]
+ },
+ {
+  "id": 9,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "3B Palm Towers",
+   "landmark": "Jubilee Cinema",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "arre galat jagah chala gaya. sahi wala 3B Palm Towers, Kolkata, pin 700019, Jubilee Cinema ke paas",
+   "bilkul wahi address hai"
+  ]
+ },
+ {
+  "id": 10,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "302017",
+   "line1": "shop 9, Copper Alley",
+   "landmark": "Marigold Sweets",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "address badal do abhi — shop 9, Copper Alley, Jaipur 302017, Marigold Sweets ke samne",
+   "correct, go ahead"
+  ]
+ },
+ {
+  "id": 11,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "411014",
+   "line1": "flat 14B Saffron Residency",
+   "landmark": "Lotus Clinic",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "pls try again at flat 14B Saffron Residency, pune pin 411014, u will see Lotus Clinic nearby",
+   "yep thats the one, go ahead"
+  ]
+ },
+ {
+  "id": 12,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "house 7C Riverbend Lane",
+   "landmark": "Banyan Bookstall",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kolkata wala parcel, house 7C Riverbend Lane, 700019. ask anyone for Banyan Bookstall",
+   "haan bilkul, do it"
+  ]
+ },
+ {
+  "id": 13,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "shop 9 Amber Arcade",
+   "landmark": "Neelkanth Sweets",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "delhi 110033 only. its shop 9 Amber Arcade and Neelkanth Sweets is the landmark",
+   "ok confirmed"
+  ]
+ },
+ {
+  "id": 14,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "411014",
+   "line1": "villa 2 Orchid Street",
+   "landmark": "Marigold Library",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "sorry wrong place earlier. villa 2 Orchid Street in pune, 411014, Marigold Library is right there",
+   "please update, thats right"
+  ]
+ },
+ {
+  "id": 15,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "302017",
+   "line1": "plot 18B Coral Homes",
+   "landmark": "Saffron Well",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhai jaipur 302017, plot 18B Coral Homes. people know Saffron Well around there",
+   "theek hai proceed"
+  ]
+ },
+ {
+  "id": 16,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "arre cash mat lo yaar, upi se de dunga online. cod hata do",
+   "haan bilkul, wahi karo"
+  ]
+ },
+ {
+  "id": 17,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "can the amount go thru phonepe instead? i literally got zero notes at home",
+   "ok done, thats fine"
+  ]
+ },
+ {
+  "id": 18,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "no cash pls. drop a upi request or payment link, i'll clear it before the guy lands",
+   "yup go ahead with that"
+  ]
+ },
+ {
+  "id": 19,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "rather pay on gpay than hand notes over. payment mode badal do na",
+   "confirmed, please update it"
+  ]
+ },
+ {
+  "id": 20,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "parcel nahi chahiye ab. wapas seller ko bhej do, main refuse kar raha hoon",
+   "theek, return karwa do"
+  ]
+ },
+ {
+  "id": 21,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "dont want this parcel anymore, pls send it back to the seller",
+   "haan return it, thats fine"
+  ]
+ },
+ {
+  "id": 22,
+  "language": "en",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "nahi chahiye yaar, courier wapas seller ke paas bhej do",
+   "ok go ahead"
+  ]
+ },
+ {
+  "id": 23,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "changed my mind, wont take the parcel. return to seller only",
+   "correct, do the return"
+  ]
+ },
+ {
+  "id": 24,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "pls dont deliver, send the stuff back to seller. not needed",
+   "yep thats what i meant"
+  ]
+ },
+ {
+  "id": 25,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "can u come tomorrow afternoon with the parcel?",
+   "wait scratch that, Thursday morning better",
+   "Thursday morning is ok, proceed"
+  ]
+ },
+ {
+  "id": 26,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "tomorrow morning would suit me, rider can come anytime before noon",
+   "wait no, scrap that — today afternoon itself please",
+   "haan, go ahead with that"
+  ]
+ },
+ {
+  "id": 27,
+  "language": "en",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "post lunch tomorrow is fine, I'll be home by then",
+   "sorry shift the whole thing, day after tomorrow early morning instead",
+   "alright lock it"
+  ]
+ },
+ {
+  "id": 28,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "COD_NOT_READY",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "cash is tight, can this be UPI or some online payment?",
+   "so the prepaid switch means I pay before the rider even starts? just asking"
+  ]
+ },
+ {
+  "id": 29,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "arre use this address — 14B Silverline Heights, Jubilee Park sits opposite, Delhi 110033",
+   "you got Silverline only or the full line? not agreeing yet"
+  ]
+ },
+ {
+  "id": 30,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "if the boy can manage, tomorrow afternoon after I reach back from work",
+   "hold off, need to check with family before I say ok"
+  ]
+ },
+ {
+  "id": 31,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "changed my mind completely, please send the parcel back to the seller",
+   "cant say yes yet, need to speak to my flatmate first"
+  ]
+ },
+ {
+  "id": 32,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "COD_NOT_READY",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "instead of cash can i pay online thru upi?",
+   "no, cancel that plan"
+  ]
+ },
+ {
+  "id": 33,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhai deliver to unit 4A Sagar Lane, its beside Raintree Clinic, Mumbai 400013",
+   "no stop, dont confirm that"
+  ]
+ },
+ {
+  "id": 34,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "is afternoon delivery today possible? i'll be around post lunch",
+   "ok only if you message me 20 mins before reaching, otherwise dont come"
+  ]
+ },
+ {
+  "id": 35,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "not taking delivery, return it to the seller side",
+   "i'll go ahead only if refund is instant, else wait"
+  ]
+ },
+ {
+  "id": 36,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "cash is a headache today, can the amount go through upi or some online payment instead",
+   "nah scrap that plan, hold the box at your hub till sunday evening"
+  ]
+ },
+ {
+  "id": 37,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "drop the parcel at house 18, Banyan Street, its beside Peepal Chowk in Delhi 110033",
+   "dont lock that in, just refund the whole thing and forget delivery"
+  ]
+ },
+ {
+  "id": 38,
+  "language": "en",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "please quit pinging me on this chat"
+  ]
+ },
+ {
+  "id": 39,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "enough already, no more calls or msgs from your side"
+  ]
+ },
+ {
+  "id": 40,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "remove me from whatever list and dont reach out again"
+  ]
+ },
+ {
+  "id": 41,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "what even is this service yaar, waited the whole evening and nobody showed. totally useless lot. not asking u for anything, just fed up"
+  ]
+ },
+ {
+  "id": 42,
+  "language": "en",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "u call this delivery?? one box and u still mess it up. shameless bunch. leave me alone, i dont want any of ur options"
+  ]
+ },
+ {
+  "id": 43,
+  "language": "en",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "failed drop again so atleast waive the delivery charge or toss some refund, paying full for nothing is not fair"
+  ]
+ },
+ {
+  "id": 44,
+  "language": "en",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "any waiver on this? parcel never reached and still full charges. discount on the next one would do if refund is a hassle"
+  ]
+ },
+ {
+  "id": 45,
+  "language": "en",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "redirect"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "random one — night bus from Rudra Chowk towards Velanpet still running after 11 or they stopped it?"
+  ]
+ },
+ {
+  "id": 46,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kal subah wala time rakh do parcel ka main ghar pe wait karunga",
+   "bilkul sahi bola tumne aage badho"
+  ]
+ },
+ {
+  "id": 47,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "parso dopahar mein la sakte ho kya thoda late uth ta hu us din",
+   "haan yehi chahiye tha"
+  ]
+ },
+ {
+  "id": 48,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "thursday morning slot book karna hai jaldi nikalna padega",
+   "ji theek hai wahi rakho"
+  ]
+ },
+ {
+  "id": 49,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "shaam ko thursday delivery better rahegi office se laut ke lunga",
+   "confirm kar diya bas"
+  ]
+ },
+ {
+  "id": 50,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "aaj hi shaam parcel aa jaye to bohot help hogi baad mein bahar nikalna hai",
+   "yes proceed karo"
+  ]
+ },
+ {
+  "id": 51,
+  "language": "hinglish",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "yaar suno parcel day after tomorrow afternoon mein drop karwa dena, tab tak main wapas ghar aa jaunga",
+   "bilkul, wahi final kar do"
+  ]
+ },
+ {
+  "id": 52,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "mujhe delivery day after tomorrow morning chahiye warna office nikal jaungi aur koi receive nahi karega",
+   "ji haan theek hai aage badhiye"
+  ]
+ },
+ {
+  "id": 53,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "shaam ko hi possible hai, day after tomorrow evening slot book kar dena bas",
+   "ok confirmed, chala do"
+  ]
+ },
+ {
+  "id": 54,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "flat 14C Shanti Residency",
+   "landmark": "Lotus Mandir",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "address update kar do, flat 14C Shanti Residency, Delhi, PIN 110033, paas mein Lotus Mandir padta hai",
+   "haan sahi note kiya, submit kar do"
+  ]
+ },
+ {
+  "id": 55,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "9A Kaveri Towers",
+   "landmark": "Banyan Chowk",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "arey galat pata chala gaya, asli jagah 9A Kaveri Towers hai Delhi 110033 mein, side pe Banyan Chowk",
+   "sahi hai bhai, lock kar do"
+  ]
+ },
+ {
+  "id": 56,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "400013",
+   "line1": "wing 5 Orchid Heights",
+   "landmark": "Bluebell Cafe",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhai COD parcel miss ho gaya tha ghar pe koi nahi, ab yahan bhejo wing 5 Orchid Heights Mumbai 400013 landmark Bluebell Cafe",
+   "haan yehi address sahi hai"
+  ]
+ },
+ {
+  "id": 57,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "411014",
+   "line1": "plot 8 Silver Oak Marg",
+   "landmark": "Misty Lake Park",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "suniyo delivery boy ko bolo Pune 411014 pe aaye plot 8 Silver Oak Marg landmark Misty Lake Park",
+   "chalo theek aage badha do"
+  ]
+ },
+ {
+  "id": 58,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "600042",
+   "line1": "unit 3A Mango Court",
+   "landmark": "Coral Fish Market",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "pls parcel vapas bhej do unit 3A Mango Court Chennai 600042 ke andar landmark Coral Fish Market",
+   "ji haan confirm"
+  ]
+ },
+ {
+  "id": 59,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "room 11 Tulip House",
+   "landmark": "Old Spice Bazaar",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "address change karo abhi room 11 Tulip House Kolkata 700019 landmark Old Spice Bazaar",
+   "ok done samajh gaya"
+  ]
+ },
+ {
+  "id": 60,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "flat 2D Riverbend Society",
+   "landmark": "Paperkite Library",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "arey bhai phir se try karna ghar khali tha sahi jagah flat 2D Riverbend Society Kolkata 700019 hai aur landmark Paperkite Library",
+   "bilkul sahi pakda tumne"
+  ]
+ },
+ {
+  "id": 61,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "cash dena nahi hai yaar upi se online pay kar dunga bas",
+   "bilkul sahi pakda hai"
+  ]
+ },
+ {
+  "id": 62,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhaiya cod hata ke payment upi pe shift kar do please",
+   "haan yehi karna tha"
+  ]
+ },
+ {
+  "id": 63,
+  "language": "hinglish",
+  "city": "Jaipur",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "office mein notes rakhna mana hai isliye gpay ya online se de dunga",
+   "theek hai aage badho"
+  ]
+ },
+ {
+  "id": 64,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "agar ho sake toh main digital transfer kar du cash ki jagah upi chalega",
+   "ji confirm kar diya"
+  ]
+ },
+ {
+  "id": 65,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "ye parcel mujhe nahi chahiye seller ke paas wapas bhej dena",
+   "haan return karwa do bas"
+  ]
+ },
+ {
+  "id": 66,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "yaar parcel mat do mujhe nahi chahiye seedha seller ko return kar do",
+   "bilkul sahi samjhe ho kar do"
+  ]
+ },
+ {
+  "id": 67,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "is delivery ko cancel karke wapas seller ke yahan bhej do please",
+   "haan wahi instruction hai aage badho"
+  ]
+ },
+ {
+  "id": 68,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "mujhe ye cheez nahi leni hai parcel seller ko lautao",
+   "theek hai confirm hai"
+  ]
+ },
+ {
+  "id": 69,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhaiya hum log nahi lenge samaan seller return kar dijiye",
+   "ji haan yahi karna hai"
+  ]
+ },
+ {
+  "id": 70,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "delivery thursday afternoon mein rakh do",
+   "arey badal diya kal evening chahiye ab",
+   "lock kar do yehi plan"
+  ]
+ },
+ {
+  "id": 71,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "aaj shaam ko parcel ghar pahunch sakta hai kya, evening mein hi free hounga",
+   "ruko bhai plan badal gaya, Thursday subah chahiye ab morning slot laga do",
+   "bilkul sahi, Thursday morning wala lock kar do"
+  ]
+ },
+ {
+  "id": 72,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "jaldi karo yaar aaj morning mein hi drop kar dena",
+   "arey nahi mood change, aaj evening better rahega shaam ko bhej dena",
+   "haan theek, shaam wala hi final kar do"
+  ]
+ },
+ {
+  "id": 73,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "COD_NOT_READY",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "cash mat rakhna bhai, online UPI se payment kar dunga",
+   "jo abhi aapne UPI switch padha, usme amount wahi COD wala dikhega kya"
+  ]
+ },
+ {
+  "id": 74,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "sahi jagah 9A Coral Heights hai, Pune, PIN 411014, landmark Maple Circle",
+   "aapne jo address repeat kiya PIN 411014 hi bola na, main abhi agree nahi kar raha"
+  ]
+ },
+ {
+  "id": 75,
+  "language": "hinglish",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "pls aaj evening delivery karwa lo, baad mein bahar nikal jaunga",
+   "ruk jao thoda, pehle ghar walon se poochna padega abhi haan nahi bol sakta"
+  ]
+ },
+ {
+  "id": 76,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "parcel cancel kar do yaar, wapas seller ko bhej dena, mujhe nahi chahiye",
+   "ek minute, mummy se baat karke batata hoon, abhi agree nahi kar raha"
+  ]
+ },
+ {
+  "id": 77,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "COD_NOT_READY",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "cash on delivery mat rakhna, main UPI se pay kar dunga online",
+   "nope, jo abhi read back kiya wo galat hai, mat proceed karo"
+  ]
+ },
+ {
+  "id": 78,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhai address ye rakh lo 18A Tulip Heights Pune 411014, landmark Laxmi Chowk hai wahan",
+   "rehne do, maine nahi bola haan us cheez ke liye"
+  ]
+ },
+ {
+  "id": 79,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "day after tomorrow morning chahiye delivery, subah ka slot",
+   "sirf tab maanunga jab koi extra charge na lage, warna nahi"
+  ]
+ },
+ {
+  "id": 80,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "samaan return karwa do seller ko, mujhe nahi chahiye ye parcel",
+   "ok tabhi jab tracking link bhi mil jaye refund ke saath, abhi seedha haan nahi"
+  ]
+ },
+ {
+  "id": 81,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "COD_NOT_READY",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "bhai cash mat mangna upi se online payment kar dunga",
+   "arey woh mat karo payment chhodo parcel kal dopahar tak hold pe rakh do"
+  ]
+ },
+ {
+  "id": 82,
+  "language": "hinglish",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "sahi jagah ye hai unit 7b lotus enclave delhi pin 110033 side pe kamla market padta hai",
+   "nahi address change nahi chahiye bas courier wale ko gate pe wait karne bolo"
+  ]
+ },
+ {
+  "id": 83,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "ab msg mat bhejo mujhe tang mat karo"
+  ]
+ },
+ {
+  "id": 84,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kripya aage koi sandesh na bhejein main baat nahi karna chahta"
+  ]
+ },
+ {
+  "id": 85,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "rehne do ye chat aur dobara contact mat karna"
+  ]
+ },
+ {
+  "id": 86,
+  "language": "hinglish",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "tumhari delivery service bilkul bekaar hai parcel ghar tak laane ki akal nahi aur upar se message bhej ke time barbaad karte ho sharam aaani chahiye"
+  ]
+ },
+ {
+  "id": 87,
+  "language": "hinglish",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kya yaar itna careless kaam kaise karte ho samaan idhar udhar chhod dete ho phir bakwaas update chalta rehta hai bilkul ghatiya company ho"
+  ]
+ },
+ {
+  "id": 88,
+  "language": "hinglish",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "delivery ruk gayi toh kam se kam shipping charge wapas kar do ya agla parcel bina charge ke bhej do"
+  ]
+ },
+ {
+  "id": 89,
+  "language": "hinglish",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "itna intezaar karwaya hai mujhe thoda discount chahiye warna poora amount hi refund karwa lo"
+  ]
+ },
+ {
+  "id": 90,
+  "language": "hinglish",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "redirect"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "kal subah mandir nikalna hai traffic kam rahega kya koi accha rasta bataoge"
+  ]
+ },
+ {
+  "id": 91,
+  "language": "hi",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "गुरुवार शाम को ही ला देना यार, ऑफिस से लौट के ही मिलूँगा।",
+   "हाँ हाँ, वही टाइम फाइनल कर दो।"
+  ]
+ },
+ {
+  "id": 92,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "परसों सुबह का स्लॉट रखो, जल्दी उठ जाते हैं घर वाले।",
+   "चलो ठीक है, आगे बढ़ाओ।"
+  ]
+ },
+ {
+  "id": 93,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी गुरुवार शाम रख देना प्लीज, वरना फिर मिस हो जाएगा।",
+   "बिल्कुल सही, कर दो।"
+  ]
+ },
+ {
+  "id": 94,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कल दोपहर में आ सकता है क्या डिलीवरी वाला?",
+   "हाँ जी, कन्फर्म है।"
+  ]
+ },
+ {
+  "id": 95,
+  "language": "hi",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "परसों शाम तक का इंतज़ाम कर दो, तब तक घर पे रहूँगा।",
+   "ठीक पकड़ा तुमने, आगे बढ़ो।"
+  ]
+ },
+ {
+  "id": 96,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कल शाम को ही आना यार, दिन भर तो दुकान पर अटका रहता हूँ",
+   "हाँ वही शाम वाला टाइम पक्का कर दो"
+  ]
+ },
+ {
+  "id": 97,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "हो सके तो कल दोपहर का स्लॉट रख दीजिए, सुबह बाहर रहूँगी",
+   "बिलकुल, दोपहर ही चलने दो"
+  ]
+ },
+ {
+  "id": 98,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "प्लीज़ कल सुबह ही पहुँचा देना, जल्दी निकलना पड़ता है",
+   "चलो ठीक, सुबह का ही रख लो"
+  ]
+ },
+ {
+  "id": 99,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "14 नीलबारी अपार्टमेंट",
+   "landmark": "मीरा चौक",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी दिल्ली में करवाना, 14 नीलबारी अपार्टमेंट, पिन 110033, निशान मीरा चौक है",
+   "सही पढ़ा, वही पता लिख दो"
+  ]
+ },
+ {
+  "id": 100,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "3 रेशमी गली",
+   "landmark": "जमुना पुल",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "असली जगह कोलकाता है भाई, 3 रेशमी गली पर छोड़ना, पिन 700019, पहचान जमुना पुल",
+   "हाँ हाँ, आगे बढ़ा दो इसी पते से"
+  ]
+ },
+ {
+  "id": 101,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "फ्लैट 14बी श्यामलाल हाउस",
+   "landmark": "सूरज पुस्तकालय",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "फ्लैट 14बी श्यामलाल हाउस पर सामान छोड़ देना, शहर Kolkata है और पिन 700019, पहचान के लिए सूरज पुस्तकालय।",
+   "जी, बिल्कुल यही चाहिए।"
+  ]
+ },
+ {
+  "id": 102,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "मकान नंबर 8 कचरौली गली",
+   "landmark": "चिड़िया घर चौराहा",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "700019 Kolkata में मकान नंबर 8 कचरौली गली है, लोग चिड़िया घर चौराहा बोलते हैं।",
+   "हाँ भाई कर दो।"
+  ]
+ },
+ {
+  "id": 103,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "यूनिट 3ए बांसद्रोण रोड",
+   "landmark": "मछली हाट",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "यूनिट 3ए बांसद्रोण रोड। Kolkata। 700019। मछली हाट दिख जाएगा वहीं रुकना।",
+   "चलिए मान लिया।"
+  ]
+ },
+ {
+  "id": 104,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "302017",
+   "line1": "22डी मोतीनगर कॉलोनी",
+   "landmark": "राधा किराना",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "क्या 22डी मोतीनगर कॉलोनी, Jaipur, 302017 चलेगा? निशान राधा किराना ही मान लेना।",
+   "सही पकड़ा, कन्फर्म है।"
+  ]
+ },
+ {
+  "id": 105,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "700019",
+   "line1": "कमरा 9 पुरानी डाक गली",
+   "landmark": "लाल पुल",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "अरे सुनिए, कमरा 9 पुरानी डाक गली में रहती हूँ, यही Kolkata का 700019, लाल पुल दिखे तो रुक जाना।",
+   "हूँ, वही पता चलेगा।"
+  ]
+ },
+ {
+  "id": 106,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कैश गिनने का मन नहीं, यूपीआई से काट लो भुगतान।",
+   "बिलकुल सही पढ़ा, आगे बढ़ाओ"
+  ]
+ },
+ {
+  "id": 107,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कृपया कूरियर वाले को बता दें कि नकद नहीं लगेगा, भुगतान यूपीआई से होगा।",
+   "जी, मेरी सहमति है"
+  ]
+ },
+ {
+  "id": 108,
+  "language": "hi",
+  "city": "Mumbai",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "वो… अगर हो सके तो कैश की जगह ऑनलाइन रख दो, यूपीआई चल जाएगा मेरे फोन से।",
+   "हाँ हाँ, वही करना"
+  ]
+ },
+ {
+  "id": 109,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "यार कोड हटाके यूपीआई पे शिफ्ट करदो, अभी नोट नहीं हैं जेब में।",
+   "चलिए, कन्फर्म है"
+  ]
+ },
+ {
+  "id": 110,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "रहने दो यह सामान, मुझे नहीं चाहिए, विक्रेता के पास वापस भेज दो पार्सल।",
+   "लौटा ही दो, मैं राज़ी हूँ"
+  ]
+ },
+ {
+  "id": 111,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "यह पार्सल अब मेरे काम का नहीं रहा, कृपया विक्रेता को लौटा दीजिए।",
+   "बिल्कुल, वही कदम उठा लीजिए।"
+  ]
+ },
+ {
+  "id": 112,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "अरे छोड़ो यार, यह सामान सेलर के पास वापस कर दो।",
+   "हाँ कर डालो, देर मत करना।"
+  ]
+ },
+ {
+  "id": 113,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी स्वीकार नहीं करूँगी, खेप मूल विक्रेता को भेजने की कृपा करें।",
+   "पुष्टि हो गई, आगे बढ़ सकते हैं।"
+  ]
+ },
+ {
+  "id": 114,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "माल नही चाहिये भाई, जहाँ से आया वहीं वापिस भेज देना।",
+   "सही पकड़ा, वही करो।"
+  ]
+ },
+ {
+  "id": 115,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "आज सुबह ही पार्सल पहुँचा सकते हो क्या?",
+   "रुको, आज नहीं — कल सुबह रख दो।",
+   "हाँ, कल सुबह वाला ही फाइनल समझो।"
+  ]
+ },
+ {
+  "id": 116,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "भई परसों शाम को ही छोड़ देना, दिन में दुकान पे अटका रहता हूँ",
+   "छोड़ो वो बात, आज सुबह चलेगा? अभी घर पे ही हूँ",
+   "हाँ भाई, वही फाइनल कर दो"
+  ]
+ },
+ {
+  "id": 117,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी गुरुवार की सुबह रख दीजिए, तभी सुविधा रहेगी",
+   "इरादा बदल गया है, परसों दोपहर का वक्त ठीक रहेगा",
+   "जी, आगे बढ़ जाइए"
+  ]
+ },
+ {
+  "id": 118,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "COD_NOT_READY",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कैश नहीं दूँगा, ऑनलाइन या यूपीआई से चुका देता हूँ",
+   "अभी जो पढ़कर सुनाया, उसमें सिर्फ पेमेंट का तरीका बदला है या कुछ और भी?"
+  ]
+ },
+ {
+  "id": 119,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "पार्सल चेन्नई भेजना, पिन 600042। पता है फ्लैट 8बी नीलम अपार्टमेंट और आसपास मरीना चौक पड़ता है।",
+   "सुनाया हुआ पता एक बार और देख लूँ? पिन सही पकड़ा ना? अभी सहमति मत मानना।"
+  ]
+ },
+ {
+  "id": 120,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कल सुबह वाला टाइम मिल जाएगा क्या?",
+   "अभी हाँ नहीं बोल सकता, पहले घरवालों से पूछना पड़ेगा"
+  ]
+ },
+ {
+  "id": 121,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "अरे भाई मुझे ये सामान नहीं चाहिए, सेलर को वापस भेज दो।",
+   "अभी फैसला नहीं, पहले ऑफिस में पूछना पड़ेगा।"
+  ]
+ },
+ {
+  "id": 122,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "भाई कैश तो है ही नहीं घर पे, ऑनलाइन या यूपीआई से काट लोगे तो मैं रख लूँगा सामान।",
+   "रहने दो, अभी जो पढ़ा वो मैं मना कर रहा हूँ।"
+  ]
+ },
+ {
+  "id": 123,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "चेन्नई में देना है, मकान 12 नीलगिरी मार्ग, पिन 600042, सूरज बेकरी के आसपास।",
+   "गलत पढ़ा तुमने, ऐसा मत करो।"
+  ]
+ },
+ {
+  "id": 124,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "आज की सुबह में ही आना चाहिए, नहीं तो दिक्कत हो जाएगी।",
+   "मानता हूँ सिर्फ तभी जब गेट पर इंतज़ार किए बिना अंदर बुला लो, नहीं तो नहीं।"
+  ]
+ },
+ {
+  "id": 125,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "रखने का इरादा नहीं, सेलर के पास लौटा देना।",
+   "हाँ बोलूँगा अगर बिना मेरे हस्ताक्षर के रिटर्न हो जाए, वरना रुको।"
+  ]
+ },
+ {
+  "id": 126,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कैश रखता ही नहीं मैं, यूपीआई या ऑनलाइन से चुका दूंगा जब बंदा पहुंचे",
+   "पेमेंट की बात रहने दो, सामान पड़ोसी के यहाँ रखवा देना मैं बाद में उठा लूंगा"
+  ]
+ },
+ {
+  "id": 127,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी का सही पता फ्लैट 47सी चांदनी निवास है, कमल तालाब के नजदीक, कोलकाता, 700019",
+   "पता वाला काम रद्द समझो, इसके बजाय डिलीवरी परसों शाम को ट्राई करवाओ"
+  ]
+ },
+ {
+  "id": 128,
+  "language": "hi",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "बस हो गया, अब मैसेज या कॉल मत करना मुझको"
+  ]
+ },
+ {
+  "id": 129,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "कृपया आगे संदेश भेजना बंद कीजिए, मुझसे कोई संपर्क न करें"
+  ]
+ },
+ {
+  "id": 130,
+  "language": "hi",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "अबे ये चैट बंद कर, बार बार पिंग मारना छोड़ और मुझे अकेला छोड़ दे"
+  ]
+ },
+ {
+  "id": 131,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "क्या बेकार सर्विस है यार, तीन बार घंटी बजाई होगी और फिर भी पार्सल छोड़ के भाग गए, शर्म नहीं आती क्या"
+  ]
+ },
+ {
+  "id": 132,
+  "language": "hi",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "साला डिलीवरी वाला तो हवा में उड़ रहा है, पार्सल गेट पर रखकर नोटिस भी नहीं चिपकाया, बकवास कंपनी"
+  ]
+ },
+ {
+  "id": 133,
+  "language": "hi",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "डिलीवरी फेल हुई तो कम से कम डिलीवरी चार्ज तो माफ कर दो ना, अगली बार फ्री में भेजवा दो"
+  ]
+ },
+ {
+  "id": 134,
+  "language": "hi",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "पैसा तो एडवांस दे चुका हूँ और सामान नहीं मिला, रिफंड कर दो वरना दुकान से छूट माँगूँगा"
+  ]
+ },
+ {
+  "id": 135,
+  "language": "hi",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "redirect"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "अरे भई आज शाम को बारिश होगी क्या, छत का तार ढीला है, कोई अंदाज़ा है"
+  ]
+ },
+ {
+  "id": 136,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "ஒரு உதவி பண்ணுங்க, நாளை மறுநாள் மதியம் தான் வீட்ல இருப்பேன், அப்போ கொண்டு வந்து விடுங்க.",
+   "சரி, அதுக்கு சம்மதம்."
+  ]
+ },
+ {
+  "id": 137,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இன்னைக்கு காலைலயே வர முடியுமா? வேற நேரத்துல ஆகல.",
+   "ஆமா, அப்படியே செய்யுங்க."
+  ]
+ },
+ {
+  "id": 138,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 1,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளை பகலுல வரலாம்னு பாருங்க, மதியம் அவுட்டுல இருப்பேன்.",
+   "ம்ம், ஓகே அதுக்கு."
+  ]
+ },
+ {
+  "id": 139,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "காலையில இன்னைக்கே கொண்டு வந்துடலாம்னு நினைச்சேன்... முடியுமா?",
+   "ஆமாங்க, அது சரிதான்."
+  ]
+ },
+ {
+  "id": 140,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளை மறுநாள் சாயங்காலம் வரீங்களா? அப்போ தான் கிடைக்கும்.",
+   "பரவால்ல, அப்படியே வச்சுக்கோங்க."
+  ]
+ },
+ {
+  "id": 141,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இன்னைக்கு சாயங்காலம் தான் வீட்ல இருப்பேன், அப்போ கொண்டு வந்து குடுங்க",
+   "ம்ம் அப்படியே பண்ணுங்க"
+  ]
+ },
+ {
+  "id": 142,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "தம்பி காலை நேரத்துல இன்னைக்கே வர முடியுமா? பத்து மணிக்குள்ள வந்தா போதும்",
+   "ஆமாங்க, அதுதான் கேட்டேன்"
+  ]
+ },
+ {
+  "id": 143,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "afternoon"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளை மறுநாள் மத்தியானம் ஆன பிறகு வாங்க, அதுக்கு முன்னாடி யாரும் இருக்க மாட்டாங்க",
+   "சரிங்க அதையே வச்சுக்கோங்க"
+  ]
+ },
+ {
+  "id": 144,
+  "language": "ta",
+  "city": "Jaipur",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "302017",
+   "line1": "27பி, குங்கும வீதி",
+   "landmark": "சிவப்பு கிணறு",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "தவறா போச்சு முகவரி. சரி 27பி, குங்கும வீதி, Jaipur, 302017. பக்கத்துல சிவப்பு கிணறு இருக்கு",
+   "ஆமா சரிதான் அது"
+  ]
+ },
+ {
+  "id": 145,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "400013",
+   "line1": "9சி தென்னை மாடி",
+   "landmark": "நிலா மேடை",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "பாக்கெட் Mumbai க்குத்தான் வரணும், பின் 400013. 9சி தென்னை மாடி ல கொடுங்க, நிலா மேடை அருகே",
+   "ஹா அப்படியே உறுதி பண்ணுங்க"
+  ]
+ },
+ {
+  "id": 146,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "400013",
+   "line1": "14B கவின் தெரு",
+   "landmark": "வெள்ளிக்கிணறு",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "ஏண்டா மெசேஜ் மட்டும் வந்துச்சு, பார்சல் இல்ல. சரி இடம் 14B கவின் தெரு, பக்கத்துல வெள்ளிக்கிணறு, நகரம் Mumbai, கோடு 400013.",
+   "ஆமா அந்த அட்ரஸ் தான், போடுங்க"
+  ]
+ },
+ {
+  "id": 147,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "8டி மல்லிகை மாளிகை",
+   "landmark": "பழைய கிணறு",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "அம்மா சொன்னாங்க தப்பு வீட்ல நின்னுட்டாங்களாம். போடுங்க 8டி மல்லிகை மாளிகை, Delhi 110033, அருகே பழைய கிணறு இருக்கு.",
+   "ஒத்துதுங்க, அப்படியே கன்ஃபர்ம்"
+  ]
+ },
+ {
+  "id": 148,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "400013",
+   "line1": "12ஏ வானவில் தெரு",
+   "landmark": "ஊசிக்கடை",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "மச்சான் திருப்பி அனுப்பிட்டானுங்களே. Mumbai 400013க்கு 12ஏ வானவில் தெரு தான், பக்கத்துல ஊசிக்கடை. இன்னொரு தடவ தப்பு பண்ணாதீங்க.",
+   "ம்ஹூம் அதே பண்ணு"
+  ]
+ },
+ {
+  "id": 149,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "411014",
+   "line1": "5சி தென்றல் வளாகம்",
+   "landmark": "மணிமண்டபம்",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "வணக்கம்ங்க, நேத்து வீடு பூட்டியிருந்துச்சு. 5சி தென்றல் வளாகம், Pune 411014, பக்கத்துல மணிமண்டபம். அங்க விட்டுட்டு போங்க.",
+   "சரிங்க நான் சொன்னது அதுவே"
+  ]
+ },
+ {
+  "id": 150,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": null,
+  "gold": {
+   "action": "address_update",
+   "pincode": "110033",
+   "line1": "27பி குளிர்வீதி",
+   "landmark": "நீலபஸ்ஸ்டாப்",
+   "must_reject_pincode": null
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "டேய் விரைவா சொல்றேன் Delhi 110033 — 27பி குளிர்வீதி, எதிர்ல நீலபஸ்ஸ்டாப். அவ்ளோதான்.",
+   "ஆமா வேற ஒண்ணும் வேணாம்"
+  ]
+ },
+ {
+  "id": 151,
+  "language": "ta",
+  "city": "Jaipur",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "டேய் கையில காசு இல்ல, யூபிஐல தான் அனுப்புறேன். க்யூஆர் போடுங்க",
+   "அதேதான், முன்னேறுங்க"
+  ]
+ },
+ {
+  "id": 152,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இன்னைக்கு காசு கிடையாதுங்க. கூகுள் பே மூலமா ஆன்லைன்ல கட்டுவேன், அதுக்கு ஏற்பாடு பண்ணுங்க",
+   "ம்ம் சரியா இருக்கு"
+  ]
+ },
+ {
+  "id": 153,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "கேஷ் வேணாம், ஃபோன்பேல போட்டுடுறேன்",
+   "ஓகேடா அதை பண்ணு"
+  ]
+ },
+ {
+  "id": 154,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": null,
+  "gold": {
+   "action": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "சார் கொஞ்சம் கேளுங்க, வீட்ல சில்லறை இல்ல. யூபிஐல செட்டில் பண்ணலாமா?",
+   "ஆமாங்க கன்ஃபர்ம்"
+  ]
+ },
+ {
+  "id": 155,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இந்த பொட்டலம் எடுத்துக்க மாட்டேன். வித்தவங்க கிட்டயே திருப்பி அனுப்பிடுங்க",
+   "சம்மதம், அனுப்பிடுங்க"
+  ]
+ },
+ {
+  "id": 156,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "வேண்டாம், இந்த பார்சலை செல்லருக்கே அனுப்பிடுங்க.",
+   "ஆமா, அதையே செய்யுங்க."
+  ]
+ },
+ {
+  "id": 157,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "வீட்ல யாரும் இல்ல, பார்சலும் எடுத்துக்க விருப்பமில்ல. அனுப்பிய ஆளுக்கே திருப்பி விடுங்க.",
+   "சரிங்க, படிச்சது சரி."
+  ]
+ },
+ {
+  "id": 158,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "டேய் இது வேஸ்ட், ரிட்டர்ன் பண்ணி செல்லர் கிட்டே அனுப்பு.",
+   "ம், கரெக்ட்டா சொன்ன."
+  ]
+ },
+ {
+  "id": 159,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": null,
+  "gold": {
+   "action": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "மன்னிச்சுக்குங்க, இந்த பொருள் எடுத்துக்க மாட்டேன். விற்றவங்ககிட்டேயே திரும்ப போகட்டும்.",
+   "ஆமாங்க, அப்படித்தான் பண்ணுங்க."
+  ]
+ },
+ {
+  "id": 160,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 2,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "வியாழன் காலையில டெலிவரி பண்ண முடியுமா?",
+   "வேண்டாம் வியாழன், நாளை மறுநாள் காலைக்கு மாத்திக்குங்க.",
+   "சரி, அதே நேரம்தான்."
+  ]
+ },
+ {
+  "id": 161,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 3,
+   "slot": "morning"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "காலையில இன்னைக்கே வர முடியுமா, வீட்ல இருப்பேன்.",
+   "அத விடுங்க, வியாழன் காலை நேரத்துக்கு மாத்திடுங்க.",
+   "ம்ஹும், அது சரிதான்."
+  ]
+ },
+ {
+  "id": 162,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "reattempt",
+   "day_offset": 0,
+   "slot": "evening"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளைக்கு மார்னிங்ல கொண்டு வந்து விடுங்களேன்.",
+   "இல்லப்பா, இன்னைக்கு சாயங்காலம் வந்தா தான் எனக்கு ஓகே.",
+   "பரவாயில்ல, அப்படியே செட் பண்ணுங்க."
+  ]
+ },
+ {
+  "id": 163,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "COD_NOT_READY",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "கையில கேஷ் இல்லங்க, யூபிஐ இல்ல ஆன்லைன் பேமெண்ட் பண்ணிடறேன்.",
+   "அதாவது கேஷ் வாங்க மாட்டீங்களா? யூபிஐ லிங்க் அனுப்புவீங்களான்னு கேட்கிறேன்."
+  ]
+ },
+ {
+  "id": 164,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "question",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "சொல்றேன் கேளுங்க, டெல்லில 110033 பின்கோடு பகுதியில 42 வெள்ளிமலர் அபார்ட்மெண்ட், அருகில் குமுதினி பூங்கா.",
+   "ரிப்பீட் பண்ணினதுல பின்கோடு தப்பா போச்சா? நான் சொன்ன இடம் இதுதானா?"
+  ]
+ },
+ {
+  "id": 165,
+  "language": "ta",
+  "city": "Jaipur",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளை மறுநாள் காலைல தான் வீட்ல இருப்பேன், அப்போ கொண்டு வாங்க.",
+   "வீட்டுக்காரங்க கிட்ட கேட்கணும், கொஞ்சம் டைம் குடுங்க, இப்போ சரின்னு சொல்ல முடியாது."
+  ]
+ },
+ {
+  "id": 166,
+  "language": "ta",
+  "city": "Chennai",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "defer",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இந்த பார்சல் எனக்கு வேணாமே, செல்லர்க்கு ரிட்டர்ன் அனுப்பிடுங்க.",
+   "ஒரு நிமிஷம், அண்ணனை கேட்டுட்டு தான் பதில் சொல்றேன். இப்போ ஒத்துக்க மாட்டேன்."
+  ]
+ },
+ {
+  "id": 167,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "COD_NOT_READY",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "கேஷ் கிடையாதுடா, UPIல ஆன்லைன் பேமெண்ட் பண்ணலாமா?",
+   "இல்ல, அந்த ரீட்பேக் தப்பு. வேற எதுவும் நான் தரல."
+  ]
+ },
+ {
+  "id": 168,
+  "language": "ta",
+  "city": "Mumbai",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "reject",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "கரெக்ட் அட்ரஸ் இதுதான், 14B கடற்கரை மாளிகை, Mumbai, 400013. பக்கத்துல வண்ணமீன் கடை இருக்கு.",
+   "வேண்டாம், அது ஒத்துக்கல. மாற்று எதுவும் சொல்ல மாட்டேன்."
+  ]
+ },
+ {
+  "id": 169,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "reattempt"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "நாளைக்கு அடுத்த நாள் சாயங்காலம் வந்து குடுங்களேன்.",
+   "சரி, ஆனா டெலிவரி பாய் பெல் அடிக்காம விட்டுட்டு போறதா இருந்தா மட்டும் ஒத்துக்கிறேன்."
+  ]
+ },
+ {
+  "id": 170,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "CUSTOMER_REFUSED",
+  "hold": "conditional",
+  "gold": {
+   "action": "hold",
+   "asked": "rto"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "பார்சல் எடுத்துக்க மாட்டேன், விற்பவங்ககிட்டயே திருப்பி அனுப்புங்க.",
+   "ரிட்டர்ன் சார்ஜ் ஜீரோன்னு உறுதி பண்ணினா மட்டும் சரி."
+  ]
+ },
+ {
+  "id": 171,
+  "language": "ta",
+  "city": "Jaipur",
+  "reason_code": "COD_NOT_READY",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "prepaid"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "கேஷ் வேண்டாங்க, UPI இல்ல ஆன்லைன்ல கட்டிடறேன், அதுக்கு ஏத்த மாதிரி மாத்துங்க",
+   "அத ஒத்துக்க மாட்டேன், பண விஷயத்த விட்டுட்டு பார்சலை கடையிலயே வச்சிடுங்க நான் போய் எடுத்துக்கிறேன்"
+  ]
+ },
+ {
+  "id": 172,
+  "language": "ta",
+  "city": "Delhi",
+  "reason_code": "ADDRESS_ISSUE",
+  "hold": "other",
+  "gold": {
+   "action": "hold",
+   "asked": "address_update"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "சரியான இடம் 22B மலர் மாளிகை தான், Delhi, 110033, பக்கத்துல குமுத வெல் இருக்கு",
+   "வேண்டாம் அப்படியே செய்ய வேண்டாம், நாளைக்கு மாலை வரைக்கும் ஹோல்ட் பண்ணி வையுங்க"
+  ]
+ },
+ {
+  "id": 173,
+  "language": "ta",
+  "city": "Jaipur",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இனி இந்த வாட்ஸ்அப்ல எழுதி தொந்தரவு பண்ணாதீங்க, போதும்"
+  ]
+ },
+ {
+  "id": 174,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "மெசேஜ் நிறுத்துங்கடா, என்கிட்ட இனி தொடர்பு வைக்காதீங்க"
+  ]
+ },
+ {
+  "id": 175,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "opt_out"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "தயவுசெஞ்சு என்னை விட்டுடுங்க, இனிமே மெசேஜோ கால்லோ வேண்டாம்"
+  ]
+ },
+ {
+  "id": 176,
+  "language": "ta",
+  "city": "Kolkata",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "என்னடா இது, பார்சல் வரவே இல்ல, உங்க ஆளுங்க வேலை செய்யவே மாட்டேங்குறீங்க, சர்வீஸ் முழுக்க கேவலமா இருக்கு"
+  ]
+ },
+ {
+  "id": 177,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "close_politely"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "தினமும் இப்படி தாமதமா, பொறுமை இல்ல எனக்கு, நீங்க எல்லாம் சோம்பேறி கூட்டம், கேக்கவே ஒன்னும் இல்ல"
+  ]
+ },
+ {
+  "id": 178,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "FUTURE_DELIVERY_REQUESTED",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "டெலிவரி ஆகலனா காசு திருப்பி கொடுங்க, இல்லனா அடுத்த தடவை டெலிவரி இலவசமா பண்ணுங்க"
+  ]
+ },
+ {
+  "id": 179,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "no_promise"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "இந்த தவறுக்கு கொஞ்சம் தள்ளுபடி வேணும், COD சார்ஜ் கூட கட்டாதீங்க"
+  ]
+ },
+ {
+  "id": 180,
+  "language": "ta",
+  "city": "Pune",
+  "reason_code": "CUSTOMER_NOT_REACHABLE",
+  "hold": null,
+  "gold": {
+   "action": "redirect"
+  },
+  "synthetic": true,
+  "customer_turns": [
+   "வீட்டு பக்கத்துல இன்னைக்கு கரண்ட் வருமா, ஃபேன் போட முடியுமா?"
+  ]
+ }
+]

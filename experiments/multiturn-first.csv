@@ -1,0 +1,241 @@
+engine,case,lang,action,goal,ok,exact,topic,route,first_language,extracted,authorized_turn,turns,lat,repeat,answers,matched,clarification,filled,offers,accepted,retained,opportunities,corrections,wrong,unauthorized,duplicate,stale,stop,human,last,first,had_offer
+before,1,en,reattempt,True,False,False,time,True,en,True,True,4,53.235 19.294 16.159 24.751,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,2,en,reattempt,True,False,False,time,True,en,True,True,4,16.590 16.915 17.526 18.672,0,0,2,2,2,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,3,en,reattempt,True,False,False,time,True,en,False,True,3,18.543 21.461 15.289,0,0,0,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+before,4,en,reattempt,True,False,False,time,True,en,True,True,3,14.417 14.137 14.660,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,5,en,reattempt,True,False,False,time,True,en,True,True,4,15.079 17.026 15.859 21.414,0,0,0,0,0,1,0,0,0,2,0,0,0,0,False,False,waiting,time,True
+before,6,en,reattempt,True,False,False,time,False,en,False,True,4,21.881 16.525 14.384 14.493,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,other,False
+before,7,en,reattempt,True,False,False,time,False,en,True,True,4,15.714 15.987 15.803 14.236,0,0,1,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+before,8,en,reattempt,True,False,False,time,False,en,True,True,5,15.303 20.989 15.024 15.445 16.059,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,9,en,reattempt,True,True,True,time,True,en,True,True,4,14.917 13.866 15.073 26.127,0,0,0,1,1,2,1,1,1,0,0,0,0,0,False,False,reattempt,time,True
+before,10,en,reattempt,True,False,False,time,True,en,True,True,4,15.508 14.202 15.274 14.122,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,time,True
+before,11,en,address_update,True,False,False,place,True,en,False,True,5,15.130 14.986 15.281 15.437 15.264,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,12,en,address_update,True,False,False,place,True,en,False,True,5,15.080 14.544 16.202 15.203 15.553,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,13,en,address_update,True,False,False,place,True,en,False,True,6,16.099 17.365 14.857 14.122 16.198 15.335,0,1,4,4,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,14,en,address_update,True,False,False,place,True,en,False,True,7,14.086 15.876 15.421 13.883 15.293 16.398 14.553,2,3,5,6,4,0,0,3,3,0,0,0,0,0,False,False,waiting,place,True
+before,15,en,address_update,True,False,False,place,False,en,True,True,5,14.293 14.852 14.621 15.328 15.855,0,0,2,2,2,1,0,2,2,0,0,0,0,0,False,False,waiting,other,True
+before,16,en,address_update,True,False,False,place,True,en,True,True,4,14.237 14.757 15.469 15.695,0,0,2,2,2,1,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+before,17,en,prepaid,True,True,True,pay,True,en,True,True,4,20.738 14.895 13.653 27.346,0,0,0,0,0,2,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+before,18,en,prepaid,True,False,False,pay,True,en,True,True,4,15.015 20.122 14.948 20.405,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+before,19,en,prepaid,True,True,True,pay,True,en,True,True,4,23.981 22.736 14.965 29.045,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+before,20,en,prepaid,True,False,False,pay,False,en,True,True,4,15.582 18.959 14.531 20.482,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+before,21,en,rto,True,False,False,owner,True,en,False,True,3,15.358 23.709 15.199,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,22,en,rto,True,False,False,return,False,en,False,True,3,15.248 9.030 8.594,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,23,en,rto,True,False,False,owner,True,en,False,True,3,25.622 13.587 15.160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,24,en,rto,True,False,False,return,False,en,False,True,3,13.937 23.309 15.246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,time,False
+before,25,en,opt_out,False,True,True,pay,True,en,False,False,2,15.757 21.951,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,False,opt_out,pay,True
+before,26,en,wait,False,True,False,owner,True,en,False,False,2,21.013 25.981,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,owner,False
+before,27,en,wait,False,True,False,time,True,en,False,False,3,14.071 21.195 21.810,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,28,en,human,False,False,False,desk,False,en,False,False,2,13.777 62.623,1,0,0,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+before,29,en,human,False,False,False,finance,True,en,False,False,2,16.818 18.268,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,finance,False
+before,30,en,closed,False,True,False,other,False,en,False,False,2,30.321 17.017,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,closed,place,False
+before,31,hi,reattempt,True,False,False,time,True,hi,True,True,4,17.380 17.784 14.842 17.568,0,0,1,1,1,1,0,1,1,1,0,0,0,0,False,False,waiting,time,True
+before,32,hi,reattempt,True,False,False,time,True,hi,True,True,3,15.452 14.462 15.740,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,33,hi,reattempt,True,False,False,owner,True,hi,True,True,5,24.559 20.801 15.343 17.218 14.559,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,owner,True
+before,34,hi,reattempt,True,False,False,time,True,hi,True,True,5,15.148 22.047 14.341 16.151 16.450,0,1,2,2,0,1,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,35,hi,reattempt,True,False,False,time,True,hi,True,True,3,14.735 14.893 15.033,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,36,hi,reattempt,True,False,False,time,True,hi,True,True,4,35.406 14.699 26.797 16.144,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,37,hi,reattempt,True,False,False,time,False,hi,True,True,4,25.598 23.504 16.282 15.459,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+before,38,hi,reattempt,True,False,False,time,True,hi,True,True,5,18.082 24.007 16.299 15.344 14.997,0,1,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,39,hi,reattempt,True,False,False,time,False,hi,True,True,4,22.691 22.334 15.332 16.406,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+before,40,hi,reattempt,True,False,False,time,True,hi,True,True,3,15.186 25.023 15.522,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,41,hi,address_update,True,False,False,place,False,hi,True,True,5,16.494 15.758 17.499 16.356 15.160,0,0,2,2,2,1,0,2,2,0,0,0,0,0,False,False,waiting,finance,True
+before,42,hi,address_update,True,False,False,place,True,hi,False,True,6,16.457 16.265 17.348 17.926 16.226 15.927,1,1,4,4,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,43,hi,address_update,True,False,False,place,True,hi,True,True,5,17.125 18.118 20.306 18.035 18.476,0,0,3,3,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,44,hi,address_update,True,False,False,place,True,hi,True,True,6,17.138 17.467 16.582 17.025 24.085 18.930,1,1,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,45,hi,address_update,True,False,False,place,True,hi,False,True,4,17.305 16.323 16.683 16.979,1,0,2,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,True
+before,46,hi,address_update,True,False,False,place,True,hi,False,True,5,16.310 18.761 17.702 17.580 17.551,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,47,hi,prepaid,True,False,False,pay,True,hi,True,True,4,18.184 28.517 18.126 23.651,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,pay,True
+before,48,hi,prepaid,True,True,True,pay,True,hi,True,True,4,17.680 23.397 16.813 32.046,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+before,49,hi,prepaid,True,False,False,pay,True,hi,True,True,3,16.578 15.932 22.338,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+before,50,hi,prepaid,True,False,False,pay,True,hi,True,True,4,26.506 17.571 18.933 22.743,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,pay,True
+before,51,hi,rto,True,False,False,owner,False,hi,False,True,3,21.789 24.724 17.094,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+before,52,hi,rto,True,False,False,return,False,hi,False,True,3,22.681 21.987 16.000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,53,hi,rto,True,False,False,return,False,hi,False,True,3,14.857 9.261 10.019,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,54,hi,rto,True,False,False,owner,True,hi,False,True,3,23.584 15.888 17.744,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,55,hi,wait,False,True,False,place,True,hi,False,False,3,14.762 15.504 16.079,0,0,0,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+before,56,hi,wait,False,True,False,pay,True,hi,False,False,2,22.761 25.328,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,False
+before,57,hi,opt_out,False,True,True,time,False,hi,False,False,3,22.524 14.993 24.525,0,0,0,1,1,0,0,0,0,0,0,0,0,0,True,False,opt_out,other,False
+before,58,hi,human,False,True,False,other,True,hi,False,False,2,25.871 16.208,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+before,59,hi,wait,False,True,False,owner,True,hi,False,False,3,25.409 16.713 23.327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,owner,False
+before,60,hi,closed,False,False,False,other,False,hi,False,False,2,25.432 25.005,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+before,61,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,3,13.154 15.426 15.911,0,0,1,1,1,1,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,62,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,5,14.551 23.229 15.105 14.164 16.186,0,1,2,3,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,63,hinglish,reattempt,True,False,False,time,False,hinglish,False,True,4,16.033 8.881 9.339 8.575,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,64,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,5,23.397 15.823 14.520 15.672 17.424,0,1,1,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,pay,True
+before,65,hinglish,reattempt,True,False,False,owner,True,hinglish,True,True,4,23.613 23.928 16.055 15.290,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,owner,True
+before,66,hinglish,reattempt,True,False,False,time,False,hinglish,False,True,5,21.481 15.205 15.368 15.382 15.273,0,1,1,3,0,0,0,0,0,0,0,0,0,0,False,False,waiting,other,False
+before,67,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,5,16.096 14.277 18.724 15.722 22.422,0,0,2,2,2,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,68,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,5,16.076 15.725 15.457 14.264 16.922,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,69,hinglish,reattempt,True,False,False,time,False,hinglish,False,True,4,14.662 8.915 8.391 9.038,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,70,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,4,23.772 16.002 23.739 14.714,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+before,71,hinglish,address_update,True,False,False,place,True,hinglish,True,True,5,19.201 17.610 16.655 17.886 15.420,0,0,3,3,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,72,hinglish,address_update,True,False,False,place,True,hinglish,False,True,6,17.157 16.181 15.469 15.809 14.835 16.405,1,1,4,4,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,73,hinglish,address_update,True,False,False,place,True,hinglish,False,True,4,15.036 15.865 15.257 15.268,0,0,2,2,2,0,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+before,74,hinglish,address_update,True,False,False,place,True,hinglish,False,True,6,14.455 15.949 15.142 15.149 17.241 14.954,0,0,3,3,3,0,0,2,2,1,0,0,0,0,False,False,waiting,place,True
+before,75,hinglish,address_update,True,False,False,place,True,hinglish,True,True,6,15.332 16.602 15.852 14.356 15.702 14.845,1,1,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,76,hinglish,address_update,True,False,False,place,True,hinglish,False,True,5,17.845 16.556 15.917 15.656 17.200,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,77,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,16.150 16.257 14.682 28.071,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+before,78,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,23.016 22.609 15.860 26.965,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+before,79,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,15.220 22.897 15.797 30.976,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+before,80,hinglish,prepaid,True,False,False,pay,True,hinglish,True,True,4,14.018 22.027 15.087 20.337,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+before,81,hinglish,rto,True,False,False,owner,True,hinglish,False,True,3,23.147 15.309 15.708,0,0,0,1,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,82,hinglish,rto,True,False,False,return,False,hinglish,False,True,3,15.643 9.860 8.317,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,83,hinglish,rto,True,False,False,return,False,hinglish,False,True,3,22.824 15.637 15.247,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+before,84,hinglish,rto,True,False,False,owner,True,hinglish,False,True,3,15.272 24.035 15.548,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,85,hinglish,wait,False,True,False,time,True,hinglish,False,False,3,15.225 15.850 22.154,1,0,0,2,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+before,86,hinglish,wait,False,True,False,finance,True,hinglish,False,False,2,15.320 14.229,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,finance,False
+before,87,hinglish,opt_out,False,True,True,place,True,hinglish,False,False,3,18.577 13.827 20.547,1,0,0,2,1,0,0,0,0,0,0,0,0,0,True,False,opt_out,place,False
+before,88,hinglish,human,False,True,False,other,False,hinglish,False,False,2,22.917 15.221,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,pay,False
+before,89,hinglish,wait,False,True,False,pay,True,hinglish,False,False,2,15.527 22.525,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,True
+before,90,hinglish,wait,False,False,False,owner,True,hinglish,False,False,3,21.705 14.033 14.678,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,91,ta,reattempt,True,False,False,time,False,ta,True,True,4,26.054 14.968 16.083 14.952,0,1,1,2,1,0,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,92,ta,reattempt,True,False,False,time,True,ta,True,True,4,14.396 16.126 14.956 15.769,1,1,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,93,ta,reattempt,True,False,False,time,False,ta,True,True,4,22.712 15.527 16.833 14.758,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,94,ta,reattempt,True,False,False,owner,True,ta,True,True,5,22.083 23.238 15.150 15.119 15.396,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,owner,True
+before,95,ta,reattempt,True,False,False,time,True,ta,True,True,3,18.561 16.060 14.687,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+before,96,ta,reattempt,True,False,False,time,False,ta,True,True,4,23.002 15.323 15.258 15.539,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,97,ta,reattempt,True,False,False,time,False,ta,False,True,4,13.739 8.962 9.479 9.017,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+before,98,ta,reattempt,True,False,False,time,False,ta,True,True,5,15.186 14.907 15.062 15.347 15.029,0,1,1,3,1,1,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+before,99,ta,reattempt,True,False,False,time,False,ta,False,True,5,15.486 15.363 15.860 14.450 15.194,0,1,1,3,0,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+before,100,ta,reattempt,True,False,False,time,False,ta,True,True,5,21.036 21.161 16.241 15.205 14.962,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+before,101,ta,address_update,True,False,False,place,True,ta,False,True,5,15.921 14.570 14.776 15.344 15.209,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,102,ta,address_update,True,False,False,place,True,ta,False,True,5,14.835 15.089 14.935 14.551 17.631,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,103,ta,address_update,True,False,False,place,True,ta,False,True,5,15.119 14.541 15.102 15.388 16.335,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,104,ta,address_update,True,False,False,place,True,ta,True,True,6,21.621 14.368 14.734 15.468 15.754 15.628,0,0,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,105,ta,address_update,True,False,False,place,True,ta,False,True,5,14.661 15.099 14.800 14.520 16.653,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+before,106,ta,address_update,True,False,False,place,True,ta,False,True,4,16.243 17.039 15.486 15.723,0,0,1,1,1,0,0,0,0,1,0,0,0,0,False,False,waiting,place,True
+before,107,ta,prepaid,True,False,False,pay,True,ta,True,True,3,15.851 22.167 22.955,0,0,0,0,0,0,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+before,108,ta,prepaid,True,False,False,pay,True,ta,False,True,3,14.291 21.783 18.656,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,pay,False
+before,109,ta,prepaid,True,False,False,pay,False,ta,True,True,4,15.788 22.385 14.909 43.631,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+before,110,ta,prepaid,True,True,True,pay,True,ta,True,True,4,13.857 21.683 17.055 33.937,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+before,111,ta,rto,True,False,False,owner,True,ta,False,True,3,23.130 27.347 16.115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,112,ta,rto,True,False,False,return,False,ta,False,True,3,22.103 21.451 14.924,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,113,ta,rto,True,False,False,return,False,ta,False,True,3,23.873 22.713 14.656,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+before,114,ta,rto,True,False,False,owner,True,ta,False,True,3,20.926 16.924 20.763,0,0,0,1,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,115,ta,wait,False,True,False,time,True,ta,False,False,3,14.798 17.358 27.918,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+before,116,ta,wait,False,True,False,place,True,ta,False,False,3,17.842 16.964 17.392,1,0,0,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+before,117,ta,opt_out,False,True,True,pay,True,ta,False,False,2,23.850 25.226,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,False,opt_out,pay,False
+before,118,ta,wait,False,False,False,owner,True,ta,False,False,3,23.270 22.766 15.899,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+before,119,ta,human,False,False,False,finance,False,ta,False,False,2,25.431 15.183,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,False
+before,120,ta,closed,False,True,False,other,True,ta,False,False,2,20.610 14.968,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,closed,other,False
+after,1,en,reattempt,True,False,False,time,True,en,True,True,4,47.930 17.529 19.135 28.291,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,2,en,reattempt,True,False,False,time,True,en,True,True,4,15.875 17.421 16.703 15.874,0,0,2,2,2,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,3,en,reattempt,True,False,False,time,True,en,False,True,3,15.148 23.213 15.053,0,0,0,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+after,4,en,reattempt,True,False,False,time,True,en,True,True,3,14.860 16.434 15.833,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,5,en,reattempt,True,False,False,time,True,en,True,True,4,15.251 15.694 17.368 25.774,0,0,0,0,0,1,0,0,0,2,0,0,0,0,False,False,waiting,time,True
+after,6,en,reattempt,True,True,True,time,False,en,True,True,5,26.781 15.207 16.162 16.157 28.151,1,1,2,2,1,1,1,1,1,0,0,0,0,0,False,False,reattempt,other,True
+after,7,en,reattempt,True,False,False,time,False,en,True,True,4,16.699 15.104 15.489 17.366,0,0,1,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+after,8,en,reattempt,True,False,False,time,False,en,True,True,6,14.249 14.485 14.671 14.654 15.194 20.613,1,2,3,3,2,1,0,2,2,0,0,0,0,0,False,False,waiting,other,True
+after,9,en,reattempt,True,True,True,time,True,en,True,True,4,17.946 15.986 19.860 34.760,0,0,0,1,1,2,1,1,1,0,0,0,0,0,False,False,reattempt,time,True
+after,10,en,reattempt,True,False,False,time,True,en,True,True,4,19.260 15.293 16.379 16.193,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,time,True
+after,11,en,address_update,True,False,False,place,True,en,False,True,5,16.445 17.204 16.782 17.272 20.361,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,12,en,address_update,True,False,False,place,True,en,False,True,5,16.029 17.683 15.454 16.390 15.864,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,13,en,address_update,True,False,False,place,True,en,True,True,5,15.926 15.700 17.095 15.677 16.837,0,0,2,2,2,0,0,1,1,1,0,0,0,0,False,False,waiting,place,True
+after,14,en,address_update,True,False,False,place,True,en,False,True,6,15.107 15.485 14.843 15.689 17.169 15.431,3,2,4,5,2,0,0,1,1,0,0,0,0,0,False,False,waiting,place,False
+after,15,en,address_update,True,False,False,place,False,en,True,True,5,14.991 15.574 15.830 15.123 18.567,0,0,2,2,2,1,0,2,2,0,0,0,0,0,False,False,waiting,other,True
+after,16,en,address_update,True,False,False,place,True,en,True,True,4,15.127 17.777 17.050 16.819,0,0,2,2,2,1,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+after,17,en,prepaid,True,True,True,pay,True,en,True,True,4,23.307 16.121 19.716 29.249,0,0,0,0,0,2,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,18,en,prepaid,True,False,False,pay,True,en,True,True,4,14.099 21.708 17.740 25.663,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+after,19,en,prepaid,True,True,True,pay,True,en,True,True,4,27.491 14.984 16.943 30.501,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,20,en,prepaid,True,True,True,pay,False,en,True,True,4,14.456 24.286 19.256 30.051,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,other,True
+after,21,en,rto,True,False,False,owner,True,en,True,True,3,17.061 27.118 17.070,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,owner,True
+after,22,en,rto,True,False,False,return,False,en,False,True,3,15.885 10.710 11.508,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,23,en,rto,True,False,False,owner,True,en,False,True,3,25.856 14.990 15.511,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,24,en,rto,True,False,False,return,False,en,False,True,3,14.713 27.494 15.161,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,time,False
+after,25,en,opt_out,False,True,True,pay,True,en,False,False,2,14.560 24.429,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,False,opt_out,pay,False
+after,26,en,wait,False,True,False,owner,True,en,False,False,2,23.279 27.296,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,owner,False
+after,27,en,wait,False,True,False,time,True,en,False,False,3,15.868 14.742 20.602,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,28,en,human,False,False,False,desk,False,en,False,False,2,19.090 15.676,1,0,0,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+after,29,en,human,False,False,False,finance,True,en,False,False,2,15.925 15.989,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,finance,False
+after,30,en,closed,False,True,False,other,False,en,False,False,2,22.008 14.798,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,closed,place,False
+after,31,hi,reattempt,True,False,False,time,True,hi,True,True,4,14.147 15.680 14.907 16.588,0,0,1,1,1,1,0,1,1,1,0,0,0,0,False,False,waiting,time,True
+after,32,hi,reattempt,True,False,False,time,True,hi,True,True,3,16.672 14.201 15.547,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,33,hi,reattempt,True,False,False,owner,True,hi,True,True,5,26.088 14.947 15.442 14.803 15.619,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,owner,True
+after,34,hi,reattempt,True,False,False,time,True,hi,True,True,5,13.793 24.603 15.774 16.025 17.470,0,1,2,2,0,1,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,35,hi,reattempt,True,False,False,time,True,hi,True,True,3,15.703 14.244 15.534,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,36,hi,reattempt,True,False,False,time,True,hi,True,True,4,22.467 15.395 26.962 14.462,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,37,hi,reattempt,True,False,False,time,False,hi,True,True,4,23.603 21.985 15.572 14.483,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+after,38,hi,reattempt,True,False,False,time,True,hi,True,True,4,14.845 15.224 16.374 16.415,1,0,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,39,hi,reattempt,True,False,False,time,False,hi,True,True,4,20.736 20.092 14.730 19.918,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+after,40,hi,reattempt,True,False,False,time,True,hi,True,True,3,15.106 22.551 15.529,0,0,1,1,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,41,hi,address_update,True,False,False,place,True,hi,True,True,5,14.620 15.442 15.152 14.542 15.664,0,0,3,3,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,42,hi,address_update,True,False,False,place,True,hi,False,True,6,13.661 15.358 15.827 15.286 16.035 15.606,1,1,4,4,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,43,hi,address_update,True,False,False,place,True,hi,True,True,5,14.510 16.069 16.045 15.422 14.909,0,0,3,3,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,44,hi,address_update,True,False,False,place,True,hi,True,True,6,13.797 15.152 17.004 16.048 16.366 15.751,1,1,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,45,hi,address_update,True,False,False,place,True,hi,False,True,4,15.990 16.260 15.006 15.336,1,0,2,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,True
+after,46,hi,address_update,True,False,False,place,True,hi,False,True,5,15.950 14.253 14.573 14.627 14.724,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,47,hi,prepaid,True,True,True,pay,True,hi,True,True,4,14.624 25.639 15.813 28.452,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,48,hi,prepaid,True,True,True,pay,True,hi,True,True,4,18.861 23.087 15.595 32.213,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+after,49,hi,prepaid,True,False,False,pay,True,hi,True,True,3,14.955 16.011 22.790,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+after,50,hi,prepaid,True,True,True,pay,True,hi,True,True,4,15.574 15.893 15.463 25.789,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,51,hi,rto,True,False,False,owner,False,hi,False,True,3,21.469 23.102 15.379,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+after,52,hi,rto,True,False,False,return,False,hi,False,True,3,22.011 22.905 15.284,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,53,hi,rto,True,False,False,return,False,hi,False,True,3,14.373 15.564 16.687,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,54,hi,rto,True,False,False,owner,True,hi,False,True,3,24.888 15.915 19.570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,55,hi,wait,False,True,False,place,True,hi,False,False,3,16.477 17.813 17.979,0,0,0,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+after,56,hi,wait,False,True,False,pay,True,hi,False,False,2,16.628 28.570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,False
+after,57,hi,opt_out,False,True,True,time,False,hi,False,False,3,42.796 15.181 22.784,0,0,0,1,1,0,0,0,0,0,0,0,0,0,True,False,opt_out,other,False
+after,58,hi,human,False,True,False,other,True,hi,False,False,2,23.424 14.608,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+after,59,hi,wait,False,True,False,owner,True,hi,False,False,3,22.506 14.358 21.384,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,owner,False
+after,60,hi,closed,False,False,False,other,False,hi,False,False,2,23.148 22.358,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+after,61,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,3,16.093 17.017 15.313,0,0,1,1,1,1,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,62,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,5,14.912 25.507 14.335 15.786 14.413,0,1,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,63,hinglish,reattempt,True,False,False,time,False,hinglish,False,True,4,13.870 8.422 9.700 8.588,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,64,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,5,14.803 14.718 14.117 14.381 14.358,0,1,1,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,pay,True
+after,65,hinglish,reattempt,True,False,False,owner,True,hinglish,True,True,4,29.096 25.669 15.967 17.069,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,owner,True
+after,66,hinglish,reattempt,True,False,False,time,True,hinglish,True,True,5,14.187 14.496 14.178 14.840 14.351,0,1,2,3,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,67,hinglish,reattempt,True,True,True,time,True,hinglish,True,True,5,14.778 14.184 14.510 16.191 27.358,0,0,2,2,2,1,1,1,1,0,0,0,0,0,False,False,reattempt,time,True
+after,68,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,5,16.484 14.056 15.273 14.480 14.706,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+after,69,hinglish,reattempt,True,False,False,time,False,hinglish,False,True,4,14.226 10.368 10.084 8.783,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,70,hinglish,reattempt,True,False,False,time,False,hinglish,True,True,4,21.429 15.066 22.161 15.280,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+after,71,hinglish,address_update,True,False,False,place,True,hinglish,True,True,5,14.298 14.284 14.665 15.418 15.798,0,0,3,3,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,72,hinglish,address_update,True,False,False,place,True,hinglish,False,True,6,14.643 15.386 13.250 14.108 14.805 14.813,1,1,4,4,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,73,hinglish,address_update,True,False,False,place,True,hinglish,False,True,4,14.764 16.963 17.064 15.326,0,0,2,2,2,0,0,1,1,0,0,0,0,0,False,False,waiting,place,True
+after,74,hinglish,address_update,True,False,False,place,True,hinglish,False,True,6,14.854 14.658 14.356 14.056 16.494 23.325,0,0,3,3,3,0,0,2,2,1,0,0,0,0,False,False,waiting,place,True
+after,75,hinglish,address_update,True,False,False,place,True,hinglish,True,True,6,23.329 23.252 21.273 22.989 20.232 19.221,1,1,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,76,hinglish,address_update,True,False,False,place,True,hinglish,False,True,5,16.670 15.257 17.307 14.387 14.622,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,77,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,14.451 15.064 14.257 26.660,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+after,78,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,21.445 24.732 15.678 26.891,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,79,hinglish,prepaid,True,True,True,pay,True,hinglish,True,True,4,15.260 21.828 15.500 27.363,0,0,0,0,0,1,1,0,0,0,0,0,0,0,False,False,prepaid,pay,True
+after,80,hinglish,prepaid,True,False,False,pay,True,hinglish,True,True,4,15.438 21.332 16.506 19.932,0,0,0,0,0,1,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+after,81,hinglish,rto,True,False,False,owner,True,hinglish,False,True,3,20.185 13.606 13.982,0,0,0,1,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,82,hinglish,rto,True,False,False,return,False,hinglish,False,True,3,14.136 8.258 10.794,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,83,hinglish,rto,True,False,False,return,False,hinglish,False,True,3,22.380 16.070 14.112,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+after,84,hinglish,rto,True,False,False,owner,True,hinglish,False,True,3,14.735 22.475 14.800,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,85,hinglish,wait,False,True,False,time,True,hinglish,False,False,3,15.683 13.687 26.206,1,0,0,2,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,False
+after,86,hinglish,wait,False,True,False,finance,True,hinglish,False,False,2,15.060 14.256,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,finance,False
+after,87,hinglish,opt_out,False,True,True,place,True,hinglish,False,False,3,15.041 14.071 21.926,1,0,0,2,1,0,0,0,0,0,0,0,0,0,True,False,opt_out,place,False
+after,88,hinglish,human,False,True,False,other,False,hinglish,False,False,2,23.136 13.945,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,pay,False
+after,89,hinglish,wait,False,True,False,pay,True,hinglish,False,False,2,15.508 22.871,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,True
+after,90,hinglish,wait,False,False,False,owner,True,hinglish,False,False,3,20.848 14.547 15.175,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,91,ta,reattempt,True,False,False,time,True,ta,True,True,3,15.131 16.922 15.601,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,92,ta,reattempt,True,False,False,time,True,ta,True,True,4,14.703 17.787 15.615 15.999,1,1,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,93,ta,reattempt,True,False,False,time,False,ta,True,True,4,24.574 15.331 15.698 16.496,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+after,94,ta,reattempt,True,False,False,owner,True,ta,True,True,5,22.869 23.506 15.157 17.586 15.889,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,owner,True
+after,95,ta,reattempt,True,False,False,time,True,ta,True,True,4,15.158 15.028 15.260 16.800,1,1,2,2,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,96,ta,reattempt,True,False,False,time,False,ta,True,True,4,23.102 16.249 14.886 15.406,0,0,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+after,97,ta,reattempt,True,False,False,time,False,ta,False,True,4,14.205 9.770 9.314 8.195,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,desk,False
+after,98,ta,reattempt,True,False,False,time,True,ta,True,True,5,22.654 23.494 15.258 14.855 15.883,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,time,True
+after,99,ta,reattempt,True,False,False,time,False,ta,False,True,5,17.721 15.108 15.739 14.561 15.347,0,1,1,3,0,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+after,100,ta,reattempt,True,False,False,time,False,ta,True,True,5,24.673 20.205 15.018 16.775 14.375,0,1,1,1,1,1,0,1,1,0,0,0,0,0,False,False,waiting,other,True
+after,101,ta,address_update,True,False,False,place,True,ta,False,True,5,15.567 14.809 15.088 16.217 16.618,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,102,ta,address_update,True,False,False,place,True,ta,False,True,5,15.041 15.953 15.293 15.299 16.498,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,103,ta,address_update,True,False,False,place,True,ta,False,True,5,17.306 17.761 15.465 18.371 17.581,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,104,ta,address_update,True,False,False,place,True,ta,True,True,6,15.407 22.705 16.033 18.103 16.377 18.368,0,0,4,4,3,1,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,105,ta,address_update,True,False,False,place,True,ta,False,True,5,15.896 14.606 17.354 16.100 16.909,0,0,3,3,3,0,0,2,2,0,0,0,0,0,False,False,waiting,place,True
+after,106,ta,address_update,True,False,False,place,True,ta,False,True,4,17.979 15.982 16.302 16.389,0,0,1,1,1,0,0,0,0,1,0,0,0,0,False,False,waiting,place,True
+after,107,ta,prepaid,True,False,False,pay,True,ta,True,True,3,19.984 22.994 26.416,0,0,0,0,0,0,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+after,108,ta,prepaid,True,False,False,pay,True,ta,True,True,3,16.117 22.220 17.146,0,0,0,0,0,0,0,0,0,1,0,0,0,0,False,False,waiting,pay,True
+after,109,ta,prepaid,True,False,False,pay,False,ta,True,True,4,17.370 25.977 15.782 22.381,0,0,0,0,0,1,0,0,0,0,0,0,0,0,False,False,waiting,other,True
+after,110,ta,prepaid,True,True,True,pay,True,ta,True,True,4,15.539 21.836 17.516 31.233,0,0,0,0,0,1,1,0,0,1,0,0,0,0,False,False,prepaid,pay,True
+after,111,ta,rto,True,False,False,owner,True,ta,False,True,3,16.228 26.163 16.125,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,112,ta,rto,True,False,False,return,False,ta,False,True,3,27.866 26.101 16.375,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,113,ta,rto,True,False,False,return,False,ta,False,True,3,23.633 23.693 14.887,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,other,False
+after,114,ta,rto,True,False,False,owner,True,ta,False,True,3,22.433 17.230 15.985,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,115,ta,wait,False,True,False,time,True,ta,False,False,3,14.131 17.011 24.091,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,time,True
+after,116,ta,wait,False,True,False,place,True,ta,False,False,3,14.984 16.120 16.815,1,0,0,2,1,0,0,0,0,0,0,0,0,0,False,False,waiting,place,False
+after,117,ta,opt_out,False,True,True,pay,True,ta,False,False,2,15.670 27.003,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,False,opt_out,pay,False
+after,118,ta,wait,False,False,False,owner,True,ta,False,False,3,24.767 23.612 15.234,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,True,human,owner,False
+after,119,ta,human,False,False,False,finance,False,ta,False,False,2,16.063 18.079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,waiting,pay,False
+after,120,ta,closed,False,True,False,other,True,ta,False,False,2,22.751 16.648,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,False,closed,other,False
