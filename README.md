@@ -43,6 +43,19 @@ Set a stable Fernet key in `RESCUE_SECRET`, a strong `OPS_PASSWORD` and `ENABLE_
 
 Compose loads [two brand examples](brands.example.json). Example Formal supports all actions and four languages. Example Restricted supports English and Hindi reattempts only. Unsupported initial language preferences fall back to the first allowed language. Unsupported changes go to the desk. Other brands use the defaults.
 
+### Fly.io
+
+[fly.toml](fly.toml) runs one always-on 256 MB machine in Singapore with a 1 GB volume. Put RESCUE_SECRET, OPS_PASSWORD and INTERPRETER_KEY in a git-ignored `.env.fly`, then
+
+```sh
+fly auth login
+fly apps create rescue-ndr-pilot
+fly secrets import --stage < .env.fly
+fly deploy --ha=false
+```
+
+Keep exactly one machine. The reminder timers and SQLite are not shared between machines.
+
 **Bonus evidence.** Hindi and Tamil script replies work in chat. The live sandbox checks PIN serviceability. No outbound voice calls are implemented. See [synthetic cost and ₹10 threshold](docs/impact.md#synthetic-cost-example).
 
 ## Architecture and safety
