@@ -1,10 +1,12 @@
 # Five-minute walkthrough
 
+Short on time? Press **Guided demo** in the inbox. It covers steps 1, 2 and 5 and a voice call in about two minutes.
+
 1. **Start with the desk.** Show the failed delivery, reason, time and owner. Explain the 35% manual reach rate and the goal of reducing mature cohort RTO from 31% to below 24%. These are client figures and targets.
 2. **Reschedule.** In a new demo, open Customer chat. Ask for tomorrow evening, change the slot and confirm the exact date. Avoid Sunday. Show the timeline before and after confirmation. Demo writes are simulated.
 3. **Correct an address.** Switch to Hindi or Tamil. Show missing details, an invalid PIN and a valid correction. Explain that demo PINs are simulated. Run `python live_check.py` with synthetic sandbox shipments to show independent carrier evidence for all five actions. Show `python -m pytest tests/test_lost_write.py tests/test_tms.py -q` for response loss and restart recovery.
 4. **Exercise safety.** Take over another case. Try a prohibited financial offer, then a legitimate question. Resume and send STOP. Show the suppressed case. Use `python -m pytest tests/test_submission.py -qs` for both brands, language limits, opt-out and evaluation contracts.
-5. **Show impact.** Run `python -m pytest tests/test_metrics.py -q`. Explain why a booking is still pending until a delivery scan arrives. See [cost example](impact.md#synthetic-cost-example). Distinguish verified PIN serviceability and native-script replies from unverified live WhatsApp and unavailable voice.
+5. **Show impact.** Run `python -m pytest tests/test_metrics.py -q`. Explain why a booking is still pending until a delivery scan arrives. See [cost example](impact.md#synthetic-cost-example). Explain that the cost on screen is a sandbox estimate, that the call is a web call, and that live WhatsApp is unverified.
 
 ## Guided customer demo
 
@@ -23,6 +25,6 @@ Check the timeline, request identity and carrier history before any retry. A tim
 
 ## Trade-offs and week one
 
-Five days favored one worker, durable SQLite, a model that only reads and a human queue. See [decisions](decisions.md). Prioritize accurate confirmations and recovery over voice, extra providers or automated reversals. For voice, require a consented line, approved provider, suppression and ownership checks immediately before dialing, and a single shared reminder budget. No voice integration is enabled.
+Five days favored one worker, durable SQLite, a model that only reads and a human queue. See [decisions](decisions.md). Prioritize accurate confirmations and recovery over extra providers or automated reversals. Before moving the web call to a phone line, require a consented line, approved provider, suppression and ownership checks immediately before dialing, and a single shared reminder budget.
 
 Compare matched brand and reason groups with the manual desk. Review reach within 30 minutes, replies, handoffs, backlog, median resolution, opt-outs, wrong actions and duplicate writes daily. Pause on unwanted outreach or duplicate mutations. Track completed reattempt success, verified deliveries, missing costs and pending outcomes. Wait for mature four-week cohorts before claiming an RTO reduction.

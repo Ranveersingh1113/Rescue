@@ -6,13 +6,15 @@
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="/static/style.css">
 <script defer src="/static/app.js"></script>
+<script defer src="/static/tour.js"></script>
 <title>Rescue · Delivery operations</title>
 </head>
 <body>
 <header>
   <span class="mark"><i data-icon="parcel"></i></span><strong>Rescue</strong><span class="product">Delivery operations</span>
   <span id="sync" role="status">Connecting</span>
-  <button id="demo" hidden class="primary"><i data-icon="plus"></i>New demo</button>
+  <button id="demo" hidden><i data-icon="plus"></i>New demo</button>
+  <button id="guided" hidden class="primary"><i data-icon="route"></i>Guided demo</button>
 </header>
 <main>
   <section id="metrics" aria-label="All cases">
@@ -20,6 +22,7 @@
     <div><i data-icon="check"></i><span>Resolved<b id="resolved">—</b></span></div>
     <div title="Reattempts, address updates and prepaid switches. Delivery is unverified."><i data-icon="route"></i><span>Recovery actions<b id="recovery_rate">—</b></span></div>
     <div><i data-icon="clock"></i><span>Median resolution<b id="median_minutes">—</b></span></div>
+    <div id="costTile"><i data-icon="coin"></i><span id="costLabel">Cost per rescue<b id="cost">—</b></span></div>
   </section>
   <div class="desk">
     <aside>
@@ -38,6 +41,7 @@
       <div class="heading">
         <button id="back" aria-label="Back to inbox"><i data-icon="back"></i></button>
         <div><h2 id="brand"></h2><span id="awb"></span></div>
+        <button id="ring" hidden>Call customer</button>
         <button class="primary" id="takeover">Take over</button>
       </div>
       <div class="threadarea">
@@ -76,6 +80,7 @@
     <div><button id="cancel" type="button">Cancel</button><button id="confirm" class="primary">Create case</button></div>
   </form>
 </dialog>
+<section id="tour" aria-label="Guided demo" hidden></section>
 <div id="error" role="alert" hidden></div>
 </body>
 </html>

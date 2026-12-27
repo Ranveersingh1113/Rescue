@@ -4,8 +4,9 @@ What was tested, how to repeat it, and what it does not prove. Last run on 27 De
 
 | Check | How to run it | Result |
 |---|---|---|
-| Automated tests | `python -m pytest -q` | 1,017 passed |
+| Automated tests | `python -m pytest -q` | 1,026 passed |
 | Browser, desktop and mobile | `python browser_check.py` and `python guided_browser.py` | Both passed |
+| Guided demo and web call | Run in a browser with a recorded voice as the microphone, and again without a key | Both finished, with the right booking at the carrier |
 | Supplied conversations | `python evaluate.py` | 300 of 300, rules only, simulated carrier |
 | Supplied incidents | `python pack_check.py` | 2,000 incidents, one opening message each after two passes |
 | Unread exam | `python -m experiments.interp_check third` | 166 of 180 on the first attempt |
@@ -20,5 +21,6 @@ The browser checks need `python -m pip install playwright` and `python -m playwr
 
 - Real deliveries, savings or return rates. The sandbox has no delivery results.
 - How the model reads the supplied conversations. They were never sent to it.
+- Voice calls with real people, accents or background noise. Hindi and Tamil speech was only checked on computer-made voices.
 - Live WhatsApp delivery. Only simulated provider replies were tested.
 - Hindi and Tamil wording has not been reviewed by an independent native speaker.

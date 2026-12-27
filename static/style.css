@@ -24,16 +24,19 @@ header strong{font-size:22px;letter-spacing:-.8px}
 #sync{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600}
 #sync:before,.badge:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 #sync.live:before{background:#91f4bb;box-shadow:0 0 0 4px #a2f2be15}
-#demo{margin-left:14px;background:#a2ebcd;color:var(--ink)}
-#demo:hover{background:#c2f8e2}
+#demo{margin-left:14px;background:transparent;color:white;border-color:#496165}
+#demo:hover{background:#23464a}
+#guided{background:#a2ebcd;color:var(--ink)}
+#guided:hover{background:#c2f8e2}
 main{margin:auto;width:93.2%;max-width:1600px;display:flex;flex-direction:column;height:calc(100dvh - 68px);min-height:570px}
-#metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:23px 0}
+#metrics{display:grid;grid-template-columns:repeat(5,auto);padding:23px 0}
 #metrics>div{display:flex;align-items:center;gap:14px;padding-left:12%;border-left:1px solid #d8dfd9;font-size:13px;font-weight:500;color:var(--muted)}
 #metrics>div:first-child{border:0;padding:0}
 #metrics i{width:45px;height:45px;border-radius:14px;padding:11px;background:#e0e8f5;color:#3d5d83}
 #metrics>div:nth-child(2) i{background:#d8ecdf;color:#266849}
 #metrics>div:nth-child(3) i{background:#f8eacb;color:#8b580a}
 #metrics>div:nth-child(4) i{background:#e9e3f4;color:#665591}
+#metrics>div:nth-child(5) i{background:#d9eeee;color:#1d6470}
 #metrics b{display:block;font-size:28px;line-height:1.2;letter-spacing:-.8px;color:var(--ink);font-variant-numeric:tabular-nums}
 .desk,#detail,.threadarea{display:flex;min-height:0;min-width:0;flex:1}
 .desk{border-radius:17px;border:1px solid var(--edge);background:white;overflow:hidden;box-shadow:0 5px 18px #14323506}
@@ -42,7 +45,8 @@ aside{width:clamp(290px,25%,380px);border-right:1px solid var(--edge)}
 aside h1,.heading,.bar{display:flex;align-items:center;gap:10px;padding:18px 20px}
 #count{font-size:12px;background:var(--wash);color:var(--teal);padding:3px 8px;border-radius:6px}
 #toggle,#back{padding:8px}
-#toggle,#takeover,#customer,h3 small{margin-left:auto}
+#toggle,#customer,h3 small{margin-left:auto}
+.heading>div{margin-right:auto}
 #back{display:none}
 .search{display:flex;align-items:center;gap:9px;margin:0 18px 16px;background:#f9faf8;color:var(--muted)}
 input,textarea{background:transparent;border:0;flex:1}
@@ -135,6 +139,21 @@ dialog div{display:flex;justify-content:flex-end;gap:8px}
 #address input{flex:none;border:1px solid #bdceca;border-radius:8px;padding:8px 10px;background:#fcfdfb;color:var(--ink);font-size:16px;font-weight:400;width:100%}
 #address input[aria-invalid]{border-color:#a74223;background:#fff4ef}
 #address button{margin-top:3px}
+.spot{outline:3px solid #e39430;outline-offset:2px;border-radius:10px}
+#thread.spot,#timeline.spot{outline-offset:-3px}
+#tour{position:fixed;left:12px;bottom:12px;width:min(340px,calc(100vw - 16px));background:white;border:1px solid var(--edge);border-top:4px solid #e39430;border-radius:14px;padding:14px 18px 18px;box-shadow:0 12px 40px #132f3140;z-index:5}
+#tour form{display:grid;gap:11px}
+.tourhead{display:flex;align-items:center;justify-content:space-between}
+.tourhead button{border:0;font-size:21px;width:40px;min-height:40px;padding:0;margin:-4px -8px -4px 0}
+#tour textarea{border:1px solid #bdceca;border-radius:9px;padding:9px;background:#fcfdfb;resize:vertical}
+#tour .call{border:1px solid var(--teal);border-radius:9px;padding:9px}
+#call{position:fixed;inset:0;display:grid;place-items:center;background:#142f31e6;padding:16px;z-index:5}
+.phone{width:min(360px,100%);max-height:100%;overflow:auto;background:white;border-radius:22px;padding:26px 22px;display:grid;gap:12px;text-align:center}
+.phone strong{font-size:19px}
+.phone p{font-size:17px;margin-bottom:6px}
+.phone button{min-height:48px;font-size:16px}
+.phone .end{color:#983e25;border-color:#e6c1b4}
+.keypad{display:grid;gap:7px}
 @media(max-width:1060px){
   #metrics>div{padding-left:7%;gap:8px}
   .threadarea{flex-direction:column;overflow-y:auto}
@@ -147,7 +166,9 @@ dialog div{display:flex;justify-content:flex-end;gap:8px}
   main{min-height:0;width:100%;height:calc(100dvh - 60px)}
   header{height:60px;gap:8px}
   header strong{font-size:18px}
-  #demo{font-size:13px;padding:8px;margin-left:6px}
+  #demo{display:none!important}
+  #guided{font-size:13px;padding:8px;margin-left:6px}
+  #tour{left:8px;right:8px;bottom:8px;width:auto}
   #metrics{grid-template-columns:1fr 1fr;gap:14px 0;padding:15px 0}
   #metrics>div,#metrics>div:first-child{padding-left:12px;font-size:12px;border:none}
   #metrics b{font-size:20px}

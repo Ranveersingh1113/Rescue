@@ -10,11 +10,14 @@ When a cash-on-delivery parcel cannot be delivered, Rescue messages the customer
 
 ## Try it
 
-1. Open the live app and press **New demo**.
-2. Choose **Customer chat** and reply as the customer. Try "kal shaam ko bhej do", then "haan".
-3. Go back to the inbox to see what happened, or press **Take over** to reply yourself.
+Open the live app and press **Guided demo**. In about two minutes it takes you through a real case in the carrier's sandbox:
 
-Demo cases are simulated. Please use made-up details, because the inbox is open to every visitor.
+1. A delivery fails, and the app notices by itself.
+2. You reply as the customer and confirm the new time.
+3. The carrier is updated, and the timeline shows each step.
+4. Another customer stays silent, so the app calls them. You answer, by voice or by button.
+
+To explore freely, press **New demo**. Those cases are simulated. Please use made-up details, because the inbox is open to every visitor.
 
 ## What it does
 
@@ -22,6 +25,7 @@ Demo cases are simulated. Please use made-up details, because the inbox is open 
 - **Corrects an address** and checks the PIN is serviceable
 - **Switches cash to online payment** using the carrier's own link
 - **Arranges a return**, only after the customer clearly confirms
+- **Calls once** if the customer ignores the reminder, using a web call in their browser
 - **Never promises** discounts or refunds, and stops for good on STOP
 - **Never changes anything without a yes** to the exact details shown
 
@@ -64,7 +68,8 @@ docker compose run --rm --build -v "./:/app" rescue python -m pytest -q -p no:ca
 ## Limits
 
 - Tested with fictional customers and the sandbox only, so real deliveries and savings are not measured.
-- No voice calls. WhatsApp invitations are built but switched off.
+- The voice call rings in the customer's browser, not on a phone line. WhatsApp invitations are built but switched off.
+- Cost per rescue is an [estimate](docs/impact.md#sandbox-estimate), because the sandbox has no bills or delivery results.
 - Runs on one server. Hindi and Tamil replies still need a native speaker's review.
 
 ## Read more

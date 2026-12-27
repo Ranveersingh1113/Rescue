@@ -52,10 +52,11 @@ def setup():
             cipher().decrypt(row[0])
         # Repair missing silence deadlines on upgrade without initiating historical WhatsApp.
         for row in con.execute(
-            "SELECT id FROM cases WHERE json_type(summary,'$.outreach') IS NULL"
+            "SELECT id FROM cases WHERE json_type(summary,'$.outreach') IS NULL "
+            "OR json_type(summary,'$.estimate_paise') IS NULL"
         ).fetchall():
             c = get(con, row[0])
-            if c["mode"] == "pilot":
+            if c["mode"] == "pilot" and not c.get("outreach"):
                 c["outreach"] = "unconfigured"
             if (
                 c["status"] == "waiting"
@@ -70,6 +71,20 @@ def setup():
 def get(con, ident):
     row = con.execute("SELECT body FROM cases WHERE id=?", (ident,)).fetchone()
     return json.loads(cipher().decrypt(row[0])) if row else None
+
+
+# Assumed prices in paise, for sandbox estimates only. See docs/impact.md.
+INVITE, MODEL_READ, CALL = 58, 10, 50
+
+
+def estimate(c):
+    done = [t["text"] for t in c["timeline"]]
+    invites = any(m["role"] == "bot" for m in c["messages"]) + bool(c.get("reminded"))
+    return (
+        INVITE * invites
+        + MODEL_READ * done.count("Read by model")
+        + CALL * done.count("Customer answered the call")
+    )
 
 
 def summary(c):
@@ -96,6 +111,7 @@ def summary(c):
         outreach=c.get("outreach"),
         outreach_late=c.get("outreach_late", False),
         resolved_at=c.get("resolved_at"),
+        estimate_paise=estimate(c),
     )
 
 

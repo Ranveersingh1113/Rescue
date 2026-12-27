@@ -1,5 +1,17 @@
 # Pilot delivery and cost events
 
+## Sandbox estimate
+
+The sandbox has no bills and no delivery results. So the inbox shows an estimate, marked **est.**, which adds up every sandbox chat, rescued or not, and divides by confirmed recovery actions.
+
+| Item | Assumed price | Source |
+|---|---|---|
+| Invitation or reminder | ₹0.58 | [Twilio's $0.005 fee](https://www.twilio.com/en-us/whatsapp/pricing) and a reported Meta utility rate of ₹0.115 |
+| Message read by the model | ₹0.10 | Average of 12 real Grok calls |
+| Web call | ₹0.50 | [xAI's speech prices](https://docs.x.ai/developers/model-capabilities/audio/voice), about three spoken messages |
+
+Prices use ₹93 to the dollar, on 27 December 2026. Staff time, hosting, tax and phone line charges are not included, so a real figure will be higher. The client's limit is ₹10.
+
 ## Synthetic cost example
 
 Run `python -m pytest tests/test_metrics.py::test_metrics -q`. Ten synthetic cases each incur an assumed ₹3.60 outreach cost. Six recovery actions yield four verified deliveries. ₹36 divided by six gives ₹6 per action. ₹36 divided by four gives ₹9 per rescue. An assumed ₹4 labour charge raises the latter to ₹10. A further ₹2 raises it to ₹10.50, above the review threshold. These amounts illustrate the calculation. Real reporting requires complete costs and carrier evidence.

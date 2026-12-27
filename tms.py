@@ -175,8 +175,7 @@ class TMS:
         result = self._request("/ndr", params={"awb": awb, "status": "open"})
         return next((row for row in _events(result) if row.get("awb") == awb), None)
 
-    def pages(self) -> Iterator[list[dict]]:
-        page = 1
+    def pages(self, page=1) -> Iterator[list[dict]]:
         while page is not None:
             result = self._request(
                 "/ndr",

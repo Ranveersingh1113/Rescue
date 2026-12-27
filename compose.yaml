@@ -28,6 +28,8 @@ services:
       INTERPRETER_MODEL: ${INTERPRETER_MODEL:-grok-4.20-0309-non-reasoning}
       INTERPRETER_REASONING: ${INTERPRETER_REASONING:-}
       INTERPRETER_PRIVATE: ${INTERPRETER_PRIVATE:-false}
+      ENABLE_VOICE: ${ENABLE_VOICE:-true}
+      VOICE_URL: ${VOICE_URL:-}
       BRAND_CONFIG: /app/brands.example.json
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)"]

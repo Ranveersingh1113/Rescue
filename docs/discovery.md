@@ -10,7 +10,7 @@ About 18% of COD shipments fail on the first attempt. This differs from the 31% 
 
 Poll open incidents, deduplicate and contact eligible customers within 30 minutes of failure. Use an English, Hindi, Hinglish or Tamil web chat. Ask for missing information and confirm the exact proposed change. Reattempts run today through three days ahead in IST, excluding Sundays. Verify an address with house number, landmark, city and serviceable PIN. Allow a customer to switch COD to prepaid, with the link issued by the TMS. Confirm explicit refusal before RTO. Close abuse politely. Silence triggers one reminder after 30 minutes and a human queue after another 30, pending Fatima's timing approval. Human takeover suspends the bot. STOP immediately suppresses the contact and queues TMS opt-out.
 
-Exclude discounts, free delivery, refund decisions, payment collection and route planning. Use synthetic data for demos. Voice needs a consented test line and approved provider.
+Exclude discounts, free delivery, refund decisions, payment collection and route planning. Use synthetic data for demos. Phone calls need a consented test line and approved provider.
 
 ## Measurement and rollout
 

@@ -9,6 +9,7 @@ const paths = {
   search:"M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0 M16 16l6 6",
   open:"M14 3h7v7m0-7L10 14 M10 5H4v15h15v-6",
   clock:"M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M12 6v6l4 2",
+  coin:"M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M8 7h8M8 10h8M8 7h2a3 3 0 0 1 0 6H8l6 5",
   chat:"M3 4h18v13H9l-6 4z M8 9h8M8 13h4",
   check:"M21 10a9 9 0 1 1-6-7 M8 11l4 4L22 4",
   route:"M8 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0 M8 6h8a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h14m-4-4 4 4-4 4"
@@ -82,7 +83,7 @@ function controls() {
   }
   else {
     $("quick").disabled=busy;
-    for(const key of ["takeover","confirm","demo","start"]) $(key).disabled=busy || !online;
+    for(const key of ["takeover","confirm","demo","start","ring","guided"]) $(key).disabled=busy || !online;
     $("cases").inert=busy;
   }
 }
@@ -138,6 +139,8 @@ function detail(c) {
   $("takeover").hidden=!["waiting","human"].includes(c.status);
   $("takeover").textContent=c.owner==="human"?"Resume bot":"Take over";
   $("takeover").onclick=()=>post(endpoint()+(c.owner==="human"?"/resume":"/takeover"),{revision});
+  $("ring").hidden=!c.can_call;
+  $("ring").onclick=()=>post(endpoint()+"/call",{revision});
   $("customer").hidden=!c.customer_id;
   if(!$("customer").hidden) $("customer").href="/chat/"+encodeURIComponent(c.customer_id);
   else $("customer").removeAttribute("href");
@@ -223,7 +226,7 @@ function select(next) {
   if(!id) document.body.classList.remove("viewing");
 }
 function overview() {
-  $("demo").hidden=!model.demo;
+  $("demo").hidden=$("guided").hidden=!model.demo;
   const m=model.metrics;
   $("cohort").textContent=({demo:"Simulated cases only.",pilot:"Pilot metrics only.",eval:"Sandbox metrics only."})[m.cohort]||"";
   $("impact").textContent=m.cohort==="pilot" ?
@@ -233,7 +236,12 @@ function overview() {
     " · Delivered rescues "+m.delivered_rescues+" · Pending outcomes "+m.delivery_pending+
     " · Rescued "+(m.rescued_pct==null?"—":m.rescued_pct+"%")+
     " · Cost per rescue "+(m.cost_per_rescue==null?"—":"₹"+m.cost_per_rescue.toLocaleString("en-IN")+(m.cost_per_rescue>10?" (above ₹10)":"")) :
-    "Recovery actions include reattempts, address updates and prepaid switches. Delivery is unverified.";
+    "Recovery actions include reattempts, address updates and prepaid switches. Delivery is unverified."+
+    (m.estimated_cost_per_rescue==null?"":" Cost is an estimate of messages, AI and calls for every case, without staff time.");
+  const cost=m.cohort==="pilot" ? m.cost_per_rescue : m.estimated_cost_per_rescue;
+  $("cost").textContent=cost==null ? "—" : "₹"+cost.toFixed(2);
+  $("costLabel").firstChild.textContent=m.cohort==="pilot" ? "Cost per rescue" : "Cost per rescue (est.)";
+  $("costTile").title="Client limit: ₹10 per rescue";
   for(const k of ["contacted","resolved","recovery_rate","median_minutes"]) {
     const n=model.metrics[k];
     $(k).textContent=n==null?"—":n.toLocaleString("en-IN",{maximumFractionDigits:1})+
@@ -258,7 +266,7 @@ async function refresh() {
     if(id) {
       const c=await request(endpoint());
       if(run!==generation) return;
-      if(customer) renderThread(c); else detail(c);
+      if(customer) {renderThread(c); renderCall(c);} else detail(c);
     }
     if(!online) showError(operationError);
     connection(true);

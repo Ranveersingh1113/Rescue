@@ -2,7 +2,7 @@
 
 from contextlib import asynccontextmanager
 from datetime import datetime, timedelta, timezone
-from functools import lru_cache
+from functools import lru_cache, partial
 from pathlib import Path
 import json
 import os
@@ -11,6 +11,7 @@ import secrets
 import statistics
 import threading
 import logging
+from typing import Literal
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi import Request, Response
 from starlette.concurrency import run_in_threadpool
@@ -27,6 +28,8 @@ import policy
 import interpret
 import impact
 import outreach
+import sandbox
+import voice
 
 IST = timezone(timedelta(hours=5, minutes=30))
 ROOT = Path(__file__).parent
@@ -302,6 +305,9 @@ def turn(ident, text, channel, revision=None, interaction=None):
             c["revision"] += 1
             outreach.cancel(c, stamp())
             chat(c, "customer", text)
+            if c.get("call") == "ringing":
+                c["call"] = "missed"
+                log(c, "Call cancelled · customer replied in chat")
             if stop:
                 goodbye = confirm_stop(con, c)
             else:
@@ -438,8 +444,23 @@ def tick(at):
                         or c["status"] != "waiting"
                     ):
                         c["due"] = None
-                    elif c.get("reminded"):
-                        handoff(c, "No response after one reminder")
+                    elif (
+                        c.get("reminded")
+                        and not c.get("call")
+                        and voice.callable_now(c, now())
+                    ):
+                        voice.ring(c, at)
+                        log(c, "Voice call placed", at)
+                    elif c.get("reminded") or c.get("call") == "ringing":
+                        missed = c.get("call") == "ringing"
+                        if missed:
+                            c["call"] = "missed"
+                        handoff(
+                            c,
+                            "No answer to the voice call"
+                            if missed
+                            else "No response after one reminder",
+                        )
                     else:
                         missed_handoff = at >= c["due"] + 1800
                         c.update(reminded=True, due=at + 1800)
@@ -493,6 +514,8 @@ async def lifespan(app):
         tasks.append(outreach.worker)
     if enabled("ENABLE_POLLING") and os.getenv("TMS_PILOT_KEY"):
         tasks.append(poll)
+    if enabled("ENABLE_DEMO"):
+        tasks.append(partial(sandbox.poll, create))
     for target in tasks:
         threading.Thread(target=target, args=(stop,), daemon=True).start()
     yield
@@ -651,18 +674,39 @@ def demo(body: Demo):
     return {"id": create("demo", e, "demo")["id"]}
 
 
+class Failure(BaseModel):
+    reason: Literal[tuple(REASONS)]
+    language: Literal["en", "hi", "hinglish", "ta"]
+
+
+@app.post("/api/ops/failure", dependencies=[Depends(ops)])
+def failure(body: Failure):
+    """Record a made-up failure at the carrier. The pickup has to find it."""
+    if not enabled("ENABLE_DEMO"):
+        raise HTTPException(404)
+    try:
+        return {"awb": sandbox.fail_delivery(body.reason, body.language)}
+    except TmsError:
+        raise HTTPException(503, "Carrier sandbox unavailable")
+
+
 def metrics(rows):
     # A pilot cohort must never include judge traffic or simulated outcomes.
-    cohort = next(
-        (k for k in ("pilot", "eval", "demo") if any(r["channel"] == k for r in rows)),
-        None,
-    )
-    rows = [r for r in rows if r["channel"] == cohort]
+    group = {"sandbox": "eval"}
+    channels = {group.get(r["channel"], r["channel"]) for r in rows}
+    cohort = next((k for k in ("pilot", "eval", "demo") if k in channels), None)
+    rows = [r for r in rows if group.get(r["channel"], r["channel"]) == cohort]
     actions = sum((r.get("outcome") or r["status"]) in RECOVERIES for r in rows)
     resolved = [r for r in rows if r["resolved_at"]]
     return dict(
         cohort=cohort,
         **impact.metrics(rows),
+        # Every sandbox case counts, including the ones that were not rescued.
+        estimated_cost_per_rescue=round(
+            sum(r["estimate_paise"] for r in rows) / actions / 100, 2
+        )
+        if actions and cohort != "pilot"
+        else None,
         contacted=sum(r["contacted"] for r in rows),
         resolved=len(resolved),
         recovery_actions=actions,
@@ -736,6 +780,11 @@ def detail(ident: str):
         **check_deadline(summary(c), stamp()),
         revision=c["revision"],
         customer_id=link,
+        can_call=voice.enabled()
+        and c["mode"] in ("sandbox", "demo")
+        and c["status"] == "waiting"
+        and c["owner"] == "bot"
+        and c.get("call") not in ("ringing", "live"),
         templates=operator_templates(c),
         messages=items,
         timeline=c["timeline"],
@@ -791,6 +840,17 @@ def operator(ident: str, operation: str, body: OperatorInput | None = None):
             handoff(c, "Operator took over")
             if c.get("pending"):
                 c["status"] = "uncertain"
+        elif operation == "call":
+            if (
+                not voice.enabled()
+                or c["mode"] not in ("sandbox", "demo")
+                or c["status"] != "waiting"
+                or c["owner"] != "bot"
+                or c.get("call") in ("ringing", "live")
+            ):
+                raise HTTPException(409, "This customer cannot be called now")
+            voice.ring(c, stamp())
+            log(c, "Voice call placed by operator")
         elif c["owner"] != "human" or c.get("pending"):
             raise HTTPException(409, "Take over a writable conversation first")
         elif operation == "resume":
@@ -828,6 +888,7 @@ def customer(ident: str):
         messages=c["messages"],
         lang=guided.language(c),
         guide=guided.guide(c, now()),
+        call=voice.view(c, now()),
         status=c["status"],
         revision=c["revision"],
     )
@@ -850,6 +911,62 @@ def customer_send(ident: str, body: ChatMessage | guided.Form | guided.Tap):
             None if typed else body,
         )
     )
+
+
+class Answer(BaseModel):
+    answer: bool
+
+
+@app.post("/api/chat/{ident}/call")
+def answer_call(ident: str, body: Answer):
+    customer(ident)
+    with db() as con:
+        c = require(get(con, chat_id(ident)))
+        if not voice.view(c, now()) or (body.answer and c["call"] != "ringing"):
+            raise HTTPException(409, "The call has ended")
+        if body.answer:
+            c.update(call="live", due=stamp() + 1800)
+            log(c, "Customer answered the call")
+        elif c["call"] == "live":
+            c["call"] = "ended"
+            log(c, "Call ended")
+        else:
+            c["call"] = "missed"
+            handoff(c, "Customer declined the call")
+        save(con, c)
+    return {"ok": True}
+
+
+def on_call(ident):
+    customer(ident)
+    with db() as con:
+        c = require(get(con, chat_id(ident)))
+    call = voice.view(c, now())
+    if not call or call["state"] != "live":
+        raise HTTPException(404)
+    return c, call
+
+
+@app.get("/api/chat/{ident}/speech")
+def hear(ident: str):
+    _, call = on_call(ident)
+    return Response(voice.speak(call["say"], call["lang"]), media_type="audio/mpeg")
+
+
+@app.post("/api/chat/{ident}/speech")
+async def spoken(ident: str, revision: int, request: Request):
+    _, call = await run_in_threadpool(on_call, ident)
+    kind = request.headers.get("content-type", "")
+    if not call["listen"] or kind not in ("audio/webm", "audio/mp4", "audio/ogg"):
+        raise HTTPException(409, "Not listening")
+    audio = bytearray()
+    async for part in request.stream():
+        audio += part
+        if len(audio) > 1_000_000:
+            raise HTTPException(413)
+    text = await run_in_threadpool(voice.listen, bytes(audio), kind, call["lang"])
+    await run_in_threadpool(turn, chat_id(ident), text, "chat", revision)
+    return {"heard": text}
 
 
 @app.get("/", dependencies=[Depends(ops)])

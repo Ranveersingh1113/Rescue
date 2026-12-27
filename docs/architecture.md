@@ -1,6 +1,6 @@
 # Architecture
 
-Rescue is one small web server with a database file. It talks to two outside services: the carrier system (TMS) and a language model that helps read messages.
+Rescue is one small web server with a database file. It talks to two outside services: the carrier system (TMS), and xAI for reading unclear messages and for the voice call.
 
 **The main idea: the model reads, the code decides, the customer confirms.** The model never contacts the carrier and never writes a booking.
 
@@ -31,6 +31,8 @@ flowchart LR
 | `policy.py` | What each brand allows |
 | `storage.py` | Encrypted cases and the block list |
 | `tms.py` | Carrier calls, rate limit, retries and double-booking protection |
+| `sandbox.py` | Creates made-up failures for the guided demo and picks them up from the carrier's list |
+| `voice.py` | The web call: rings, speaks and listens |
 | `outreach.py`, `impact.py` | Optional WhatsApp invitations, and delivery and cost figures |
 
 ## What happens to one message
@@ -71,8 +73,21 @@ sequenceDiagram
 | The carrier times out after a booking | We check the shipment record before trying again, so it is not booked twice |
 | The server restarts mid-booking | The saved command is picked up and checked first |
 | The carrier's limit of 30 calls a minute is reached | Requests wait up to 70 seconds, so clients need a longer timeout |
-| The customer goes quiet | One reminder after 30 minutes, then the team queue after another 30 |
+| The customer goes quiet | One reminder after 30 minutes. In demos, one web call after another 30, between 9 am and 9 pm. Then the team queue |
 | The bot cannot help | A person takes over and the bot stays silent |
+
+## Finding failed deliveries
+
+The app checks the carrier's list of open failures. It opens one chat per failure, however often it sees it.
+
+- **Real account:** every two minutes, when a pilot key is set.
+- **Guided demo:** every two seconds. Each demo gets its own sandbox account, so one visitor's STOP cannot silence another's demo. Sandbox accounts start with 2,000 old failures, so the app reads only what was added after them.
+
+## The voice call
+
+The customer's web page rings. The call speaks the bot's message and sends the answer into the same chat, so the same rules and the same yes apply. Customers can talk or press buttons. Without a voice key, the browser speaks and the buttons still work.
+
+**Addresses are never taken by voice.** Numbers cannot be swapped inside a recording, so the call asks the customer to type the address instead. xAI's speech service does not confirm zero retention on each response as its chat service does, so calls are limited to made-up customers.
 
 ## Deployment
 
@@ -95,7 +110,8 @@ fly deploy --ha=false
 | `INTERPRETER_URL`, `INTERPRETER_KEY`, `INTERPRETER_MODEL` | The model. Without a URL only the rules run |
 | `INTERPRETER_PRIVATE` | `true` lets address messages reach the model. Use only with a host that keeps nothing |
 | `ENABLE_EVAL_ROUTES` | Turns on the judge endpoints |
-| `ENABLE_DEMO` | Turns on **New demo** in the inbox |
+| `ENABLE_DEMO` | Turns on **Guided demo** and **New demo** in the inbox |
+| `ENABLE_VOICE`, `VOICE_URL` | Turns on the web call, and the hosted voice that uses `INTERPRETER_KEY` |
 | `OPS_PASSWORD` | Adds a login to the inbox, username `ops`. Without it the inbox is open |
 | `TMS_PILOT_KEY`, `ENABLE_POLLING` | Pick up real incidents every two minutes. The inbox then refuses to open without a password |
 | `BRAND_CONFIG` | Brand rules, see [examples](../brands.example.json) |

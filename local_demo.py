@@ -1,4 +1,4 @@
-"""Ephemeral localhost-only demo. Never connects to the carrier."""
+"""Ephemeral localhost-only demo. Only the Guided demo button contacts the carrier sandbox."""
 
 import os
 from pathlib import Path

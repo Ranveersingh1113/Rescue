@@ -50,6 +50,10 @@ Reminders and the database need a server that is always on. Vercel runs code onl
 Judges can open the team inbox directly. It holds made-up test data only. If real customers are ever connected, the app refuses to open the inbox without a password.
 **Cost:** any visitor can read or take over a test chat.
 
-### 13. Web chat first, no voice
+### 13. Web chat first
 Web chat needs no provider approval, so all the effort went into getting changes right. WhatsApp invitations are built but switched off, because they need an approved sender and customer consent.
-**Cost:** no voice call bonus.
+**Cost:** customers have to open a link.
+
+### 14. The voice call rings in the browser
+A phone line needs a paid provider, and trial accounts can only call numbers verified in advance, so judges could not try it. A web call works for everyone and uses the same chat rules. It never takes an address, because a recording cannot have its numbers hidden.
+**Cost:** it only reaches a customer who has the chat page open. A phone provider would be the next step.
