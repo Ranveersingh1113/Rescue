@@ -4,7 +4,7 @@ The repository is a local pilot. This report distinguishes completed checks from
 
 | Scope | Evidence | Result |
 |---|---|---|
-| Offline suite | python -m pytest -q | 1,048 passed on 2026-12-27. These are regression tests, not an independent blind benchmark. |
+| Offline suite | python -m pytest -q | 1,050 passed on 2026-12-27. These are regression tests, not an independent blind benchmark. |
 | Data ingest | python pack_check.py | Two ingestion passes over 2,000 records. Exactly 2,000 incidents with one opening each. First pass took about 19 seconds locally, excluding network. |
 | Supplied conversations | [With preference](replay.json) and [without preference](replay-unknown.json) | 300/300 strict in each run. 130 unique turn sequences. Fixed Monday in IST, local carrier and PIN stub. No claim about hidden-set performance. |
 | Live sandbox | python live_check.py | Both hooks exercised through in-process HTTP. Reattempt, prepaid, RTO, address and STOP each produced exactly one expected timeline event after an additional yes. |

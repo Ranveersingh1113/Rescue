@@ -14,7 +14,7 @@ Install Docker, then from this directory run
 docker compose up --build
 ```
 
-Open http://localhost:8000 and sign in as `ops` with password `local-only`. Choose **New demo** for a synthetic case. The evaluation endpoints are at http://localhost:8000/api/eval/conversations and use the live sandbox. No keys or settings are needed. Cases survive a restart. `docker compose down -v` deletes them.
+Open http://localhost:8000. There is no login. Choose **New demo** for a synthetic case. The evaluation endpoints are at http://localhost:8000/api/eval/conversations and use the live sandbox. No keys or settings are needed. Cases survive a restart. `docker compose down -v` deletes them.
 
 Without a model key only the local rules answer. They are much weaker on free-form messages, 61 of 180 on the latest exam against 166 with the model. To turn the model on, copy `.env.example` to `.env`, paste an xAI key and start again. The live app already has the model on.
 
@@ -51,7 +51,7 @@ $env:RESCUE_DB = "sandbox.db"
 python -m uvicorn app:app --workers 1 --no-access-log --port 8000
 ```
 
-Keep the same RESCUE_SECRET across restarts. Losing it makes existing cases unreadable. Sign into / as ops with OPS_PASSWORD. Keep access logging off at any reverse proxy too. GET /health checks database access. For hosting use TLS, one process and one instance, secure secrets, no request body capture, rate-limited public ingress and a persistent writable disk. Dockerfile expects /data writable by the rescue user. Never expose the local demo launcher publicly.
+Keep the same RESCUE_SECRET across restarts. Losing it makes existing cases unreadable. Set OPS_PASSWORD to require a login as ops on the operator inbox. Without it the inbox is open, which suits sandbox data only. With TMS_PILOT_KEY set, the inbox refuses everyone until a password exists. Keep access logging off at any reverse proxy too. GET /health checks database access. For hosting use TLS, one process and one instance, secure secrets, no request body capture, rate-limited public ingress and a persistent writable disk. Dockerfile expects /data writable by the rescue user. Never expose the local demo launcher publicly.
 
 - ENABLE_EVAL_ROUTES defaults off. When enabled, POST /api/eval/conversations with {"awb":"...","tms_api_key":"..."} returns conversation_id and messages. POST /api/eval/conversations/{id}/messages with {"text":"..."} returns messages after acting. Hold the opaque ID privately. STOP returns one confirmation, then every later turn returns an empty list. A 503 for an uncertain action is not permission to book again. Requests wait up to TMS_DEADLINE_SECONDS (70) for the carrier's 30-per-minute limit, so allow judges' clients a timeout above that.
 - ENABLE_POLLING=true and TMS_PILOT_KEY enable paginated scans of the configured sandbox tenant. Use a different key from judging. Each scan starts at page one, then sleeps two minutes after completion. Chat links expire after seven days. [Optional pilot WhatsApp](docs/outreach.md) requires a provider, public HTTPS, approved senders and an explicit allowlist. Keep it disabled for sandbox data.
@@ -61,7 +61,7 @@ Keep the same RESCUE_SECRET across restarts. Losing it makes existing cases unre
 
 ## Deployment and judging
 
-Compose is for a local run. Its default password and generated key are not safe for a public host. If you do host it, set a stable Fernet key in `RESCUE_SECRET`, a strong `OPS_PASSWORD` and `ENABLE_EVAL_ROUTES=true` from a secret manager. The service binds to loopback port 8000 with a persistent named volume at /data. Use a TLS reverse proxy with rate limits and access logging disabled. Keep the volume and key across restarts. Check /health, verify unauthenticated /api/ops returns 401 and test both evaluation routes with a disposable sandbox incident. Disable evaluation after judging. Never use local_demo.py as the public service.
+Compose is for a local run. Its open inbox and generated key are not safe for a public host. If you do host it, set a stable Fernet key in `RESCUE_SECRET`, a strong `OPS_PASSWORD` and `ENABLE_EVAL_ROUTES=true` from a secret manager. The service binds to loopback port 8000 with a persistent named volume at /data. Use a TLS reverse proxy with rate limits and access logging disabled. Keep the volume and key across restarts. Check /health, verify unauthenticated /api/ops returns 401 and test both evaluation routes with a disposable sandbox incident. Disable evaluation after judging. Never use local_demo.py as the public service.
 
 Compose loads [two brand examples](brands.example.json). Example Formal supports all actions and four languages. Example Restricted supports English and Hindi reattempts only. Unsupported initial language preferences fall back to the first allowed language. Unsupported changes go to the desk. Other brands use the defaults.
 

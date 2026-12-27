@@ -278,7 +278,8 @@ def agreed(raw, offer, now, ask):
 
 def ask(body):
     """One bounded call. Message text never enters the application log."""
-    if not CAPACITY.acquire(blocking=False):
+    # A short queue beats dropping a busy moment to the weaker rules.
+    if not CAPACITY.acquire(timeout=15):
         return None
     try:
         response = httpx.post(

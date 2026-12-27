@@ -2,7 +2,9 @@
 
 from datetime import datetime
 import json
+import threading
 
+import httpx
 import pytest
 
 import address_fields
@@ -363,3 +365,18 @@ def test_a_return_request_with_a_full_address_is_not_a_return():
     state = {}
     run("parcel vapas bhej do", state, intent="return_parcel")
     assert state["proposal"]["action"] == "rto"
+
+
+def test_a_busy_model_is_waited_for(monkeypatch):
+    slot = threading.BoundedSemaphore(1)
+    monkeypatch.setattr(interpret, "CAPACITY", slot)
+    monkeypatch.setenv("INTERPRETER_URL", "http://model.test")
+    reply = httpx.Response(
+        200,
+        json={"choices": [{"message": {"content": '{"ok": 1}'}}]},
+        request=httpx.Request("POST", "http://model.test"),
+    )
+    monkeypatch.setattr(interpret.httpx, "post", lambda *a, **k: reply)
+    slot.acquire()
+    threading.Timer(0.2, slot.release).start()
+    assert interpret.ask({}) == {"ok": 1}

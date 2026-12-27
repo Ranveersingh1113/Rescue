@@ -51,3 +51,13 @@ def test_operator(client, lang, text):
         "https://example.org",
     ]:
         assert client.post(url + "/messages", json={"text": unsafe}).status_code == 422
+
+
+def test_no_password_means_no_login_except_for_real_customers(client, monkeypatch):
+    monkeypatch.delenv("OPS_PASSWORD")
+    for path in ("/", "/api/ops"):
+        assert client.get(path, auth=None).status_code == 200
+    monkeypatch.setenv("TMS_PILOT_KEY", "pilot")
+    for path in ("/", "/api/ops"):
+        assert client.get(path, auth=None).status_code == 401
+        assert client.get(path, auth=("ops", "")).status_code == 401
