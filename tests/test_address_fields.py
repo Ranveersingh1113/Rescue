@@ -4,8 +4,8 @@ import itertools
 
 import pytest
 
-from test_app import send, Sandbox
-from test_flow import play, state
+from tests.test_app import send, Sandbox
+from tests.test_flow import play, state
 
 
 def assert_address(line, landmark, pin="400013"):

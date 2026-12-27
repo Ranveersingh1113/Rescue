@@ -2,7 +2,7 @@
 
 ## Synthetic cost example
 
-Run `python -m pytest test_metrics.py::test_metrics -q`. Ten synthetic cases each incur an assumed ₹3.60 outreach cost. Six recovery actions yield four verified deliveries. ₹36 divided by six gives ₹6 per action. ₹36 divided by four gives ₹9 per rescue. An assumed ₹4 labour charge raises the latter to ₹10. A further ₹2 raises it to ₹10.50, above the review threshold. These amounts illustrate the calculation. Real reporting requires complete costs and carrier evidence.
+Run `python -m pytest tests/test_metrics.py::test_metrics -q`. Ten synthetic cases each incur an assumed ₹3.60 outreach cost. Six recovery actions yield four verified deliveries. ₹36 divided by six gives ₹6 per action. ₹36 divided by four gives ₹9 per rescue. An assumed ₹4 labour charge raises the latter to ₹10. A further ₹2 raises it to ₹10.50, above the review threshold. These amounts illustrate the calculation. Real reporting requires complete costs and carrier evidence.
 
 The desk shows the delivered count immediately alongside pending outcomes. Final percentages and price per rescue wait for complete delivery evidence. Missing outreach prices also delay cost reporting.
 

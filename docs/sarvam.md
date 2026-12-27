@@ -52,7 +52,7 @@ $env:BRAND_CONFIG = "brands.example.json"
 python -m experiments.multiturn --audit --teacher-validation
 python -m experiments.multiturn --audit --teacher-validation --sarvam-standard
 python -m experiments.multiturn --audit --teacher-validation --sarvam-conversation
-python -m pytest -q test_sarvam.py
+python -m pytest -q tests/test_sarvam.py
 ```
 
 For development replays, replace `--teacher-validation` with `--verification`, `--unseen`, `--addresses` or `--destinations`. The runner writes JSON under `work`. Only [the manual generator](../experiments/sarvam_generator.py) reads `SARVAM_API_KEY` from the ignored local `.env` file. It requires an explicit `--generate` switch and a closed language and model choice. Generation consumes credits and never overwrites the retained evaluation bank.

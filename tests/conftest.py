@@ -4,7 +4,7 @@ from fastapi.testclient import TestClient
 from cryptography.fernet import Fernet
 from datetime import datetime
 import app
-from test_app import Sandbox
+from tests.test_app import Sandbox
 
 
 @pytest.fixture

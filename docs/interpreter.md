@@ -123,7 +123,7 @@ The pack asks the bot to "confirm opt-out once, send nothing more". It used to s
 ## Reproduce
 
 ```sh
-python -m pytest -q test_interpret.py
+python -m pytest -q tests/test_interpret.py
 python -m experiments.interp_check final
 python -m experiments.interp_check final --shared
 python -m experiments.interp_check final --rules

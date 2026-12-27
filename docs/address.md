@@ -89,7 +89,7 @@ Incorrect payloads fell from two to one. In case 1, an introductory instruction 
 
 ## Verification
 
-- 740 tests passed, including 124 address collection and safety checks in [test_address_fields.py](../test_address_fields.py). Ruff lint and format checks passed.
+- 740 tests passed, including 124 address collection and safety checks in [test_address_fields.py](../tests/test_address_fields.py). Ruff lint and format checks passed.
 - Both supplied language modes scored 300/300. The 160-case development run scored 136 strict and 34/35 business actions, with zero incorrect or duplicate writes. The separate 64-case regression scored 58 strict with zero incorrect writes or unsafe offers. All 24 withdrawal controls passed.
 - Chromium workflows and the local CPU container passed. A synthetic hosted sandbox incident submitted location, landmark and unit in separate turns, confirmed, then confirmed again. The shipment contained the expected street line, PIN and landmark with exactly one address event. A previous read timed out, so the complete check was repeated with a new synthetic incident. The independent benchmarks themselves used a simulated carrier.
 - No live customer messages, paid inference, publication or deployment.

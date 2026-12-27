@@ -1,7 +1,7 @@
 import pytest
 
 import dialogue
-from test_dialogue import MON
+from tests.test_dialogue import MON
 
 
 @pytest.mark.parametrize(

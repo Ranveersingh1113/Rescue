@@ -2,8 +2,8 @@
 
 import pytest
 
-from test_app import Sandbox, send
-from test_flow import play, state
+from tests.test_app import Sandbox, send
+from tests.test_flow import play, state
 
 
 @pytest.mark.parametrize(

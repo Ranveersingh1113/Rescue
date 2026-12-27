@@ -16,7 +16,7 @@ from fastapi.testclient import TestClient
 import app
 import semantic
 import policy
-from test_app import start, send
+from tests.test_app import start, send
 from generalization import Carrier, LABELS, identify, expected, WRITES
 
 REASONS = dict(

@@ -81,7 +81,7 @@ git archive --format=zip --output=work/guided-base.zip f1981b3
 Expand-Archive -LiteralPath work/guided-base.zip -DestinationPath work/.guided-base
 python -m experiments.guided_check --before
 python -m experiments.guided_check
-python -m pytest -q test_guided.py test_guided_fields.py
+python -m pytest -q tests/test_guided.py tests/test_guided_fields.py
 python browser_check.py
 python guided_browser.py --screens
 ```

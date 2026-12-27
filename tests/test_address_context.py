@@ -1,8 +1,8 @@
 """Independent unit and API safety probes. No holdout imports."""
 
 import pytest
-from test_app import Sandbox, send
-from test_flow import play, state
+from tests.test_app import Sandbox, send
+from tests.test_flow import play, state
 
 DEST = "Room 42, Iris Court, Aspen Road, near Fern Clinic, 400013"
 

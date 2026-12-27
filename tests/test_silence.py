@@ -1,7 +1,7 @@
 from datetime import timedelta
 import pytest
 import app
-from test_app import start, send, Sandbox
+from tests.test_app import start, send, Sandbox
 
 
 def test_missed_deadlines(client, monkeypatch):

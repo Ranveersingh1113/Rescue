@@ -4,11 +4,11 @@ import pytest
 import app
 import dialogue
 import policy
-from test_app import Sandbox, goodbye, start, send
+from tests.test_app import Sandbox, goodbye, start, send
 
 
 def test_formal_profile_and_contract(client, monkeypatch):
-    from test_app import base
+    from tests.test_app import base
     from storage import setup
 
     profiles = json.loads(Path("brands.example.json").read_text())

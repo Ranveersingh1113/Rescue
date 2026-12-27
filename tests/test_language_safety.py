@@ -3,8 +3,8 @@
 import pytest
 
 import dialogue
-from test_app import Sandbox, goodbye, send, start
-from test_dialogue import MON
+from tests.test_app import Sandbox, goodbye, send, start
+from tests.test_dialogue import MON
 
 
 @pytest.mark.parametrize(

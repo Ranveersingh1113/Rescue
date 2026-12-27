@@ -1,4 +1,4 @@
-from test_app import goodbye, start, send, Sandbox
+from tests.test_app import goodbye, start, send, Sandbox
 import app
 
 

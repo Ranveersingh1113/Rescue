@@ -6,7 +6,7 @@ import httpx
 import pytest
 import app
 import storage
-from test_app import Sandbox
+from tests.test_app import Sandbox
 
 SID = "SM" + "b" * 32
 

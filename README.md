@@ -1,8 +1,30 @@
 # Rescue — Dellivery NDR pilot
 
+**Live app:** https://rescue-ndr-pilot.fly.dev (evaluation endpoints are on, the operator inbox needs a password)
+
+> **Testing STOP:** STOP blocks the customer's phone number, as the brief requires. All sandbox shipments share one number, so later chats in the same sandbox tenant stay silent. Test STOP last, or create a new tenant afterwards.
+
 Rescue offers a multilingual delivery chat, an operator inbox and two judge endpoints backed by the Dellivery sandbox. The pilot runs in one FastAPI process with a durable SQLite database. Read the [model interpreter results](docs/interpreter.md), [contextual confirmation benchmark](docs/context.md), [guided chat results and screenshots](docs/guided.md), [discovery](docs/discovery.md), [verification](docs/verification.md), [address comparison](docs/address-context.md), [direct Sarvam street comparison](docs/direct-street.md), [Sarvam offline trial](docs/sarvam.md), [earlier transaction audit](docs/resolution.md) and the [demo walkthrough](docs/walkthrough.md).
 
-## Try locally
+## Run locally with Docker
+
+Install Docker, then from this directory run
+
+```sh
+docker compose up --build
+```
+
+Open http://localhost:8000 and sign in as `ops` with password `local-only`. Choose **New demo** for a synthetic case. The evaluation endpoints are at http://localhost:8000/api/eval/conversations and use the live sandbox. No keys or settings are needed. Cases survive a restart. `docker compose down -v` deletes them.
+
+Without a model key only the local rules answer. They are much weaker on free-form messages, 61 of 180 on the latest exam against 166 with the model. To turn the model on, copy `.env.example` to `.env`, paste an xAI key and start again. The live app already has the model on.
+
+Run the tests in the same image
+
+```sh
+docker compose run --rm --build -v "./:/app" rescue python -m pytest -q -p no:cacheprovider
+```
+
+## Run locally with Python
 
 Use Python 3.13 in a virtual environment. From this directory run
 
@@ -39,7 +61,7 @@ Keep the same RESCUE_SECRET across restarts. Losing it makes existing cases unre
 
 ## Deployment and judging
 
-Set a stable Fernet key in `RESCUE_SECRET`, a strong `OPS_PASSWORD` and `ENABLE_EVAL_ROUTES=true` for judging. Use a secret manager. Run `docker compose up --build -d`. The service binds to loopback port 8000 with a persistent named volume at /data. Use a TLS reverse proxy with rate limits and access logging disabled. Keep the volume and key across restarts. Check /health, verify unauthenticated /api/ops returns 401 and test both evaluation routes with a disposable sandbox incident. Disable evaluation after judging. Never use local_demo.py as the public service.
+Compose is for a local run. Its default password and generated key are not safe for a public host. If you do host it, set a stable Fernet key in `RESCUE_SECRET`, a strong `OPS_PASSWORD` and `ENABLE_EVAL_ROUTES=true` from a secret manager. The service binds to loopback port 8000 with a persistent named volume at /data. Use a TLS reverse proxy with rate limits and access logging disabled. Keep the volume and key across restarts. Check /health, verify unauthenticated /api/ops returns 401 and test both evaluation routes with a disposable sandbox incident. Disable evaluation after judging. Never use local_demo.py as the public service.
 
 Compose loads [two brand examples](brands.example.json). Example Formal supports all actions and four languages. Example Restricted supports English and Hindi reattempts only. Unsupported initial language preferences fall back to the first allowed language. Unsupported changes go to the desk. Other brands use the defaults.
 

@@ -4,7 +4,7 @@ from unittest.mock import Mock
 import pytest
 import app
 import semantic
-from test_app import Sandbox, goodbye, start, send
+from tests.test_app import Sandbox, goodbye, start, send
 
 
 def test_missing_encoder(monkeypatch, tmp_path):

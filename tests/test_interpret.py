@@ -295,7 +295,7 @@ def test_unsure_rules_leave_the_state_for_the_model(text):
 
 
 def test_plain_messages_are_never_sent(client, monkeypatch):
-    from test_app import Sandbox, send, start
+    from tests.test_app import Sandbox, send, start
 
     monkeypatch.setenv("INTERPRETER_URL", "https://model.invalid")
     monkeypatch.setenv("INTERPRETER_PRIVATE", "true")

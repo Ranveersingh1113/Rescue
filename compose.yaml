@@ -1,14 +1,28 @@
+# Runs the whole app on this computer only. For a public host use fly.toml.
 services:
   rescue:
     build: .
+    user: rescue
+    # Without RESCUE_SECRET, make a key once and keep it beside the database.
+    command:
+      - sh
+      - -c
+      - |
+        umask 077
+        if [ -z "$$RESCUE_SECRET" ]; then
+          [ -s /data/local.key ] || python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())" > /data/local.key
+          export RESCUE_SECRET="$$(cat /data/local.key)"
+        fi
+        exec python -m uvicorn app:app --host 0.0.0.0 --port 8000 --workers 1 --no-access-log
     ports:
       - "127.0.0.1:8000:8000"
     volumes:
       - rescue_data:/data
     environment:
-      RESCUE_SECRET: ${RESCUE_SECRET:?Set a stable Fernet key}
-      OPS_PASSWORD: ${OPS_PASSWORD:?Set the operator password}
-      ENABLE_EVAL_ROUTES: ${ENABLE_EVAL_ROUTES:-false}
+      RESCUE_SECRET: ${RESCUE_SECRET:-}
+      OPS_PASSWORD: ${OPS_PASSWORD:-local-only}
+      ENABLE_EVAL_ROUTES: ${ENABLE_EVAL_ROUTES:-true}
+      ENABLE_DEMO: ${ENABLE_DEMO:-true}
       INTERPRETER_URL: ${INTERPRETER_URL:-}
       INTERPRETER_KEY: ${INTERPRETER_KEY:-}
       INTERPRETER_MODEL: ${INTERPRETER_MODEL:-grok-4.20-0309-non-reasoning}

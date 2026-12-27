@@ -1,6 +1,6 @@
 import pytest
 import app
-from test_app import Sandbox, start, send
+from tests.test_app import Sandbox, start, send
 
 
 def test_address_detail(client):

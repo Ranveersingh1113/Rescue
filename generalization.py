@@ -19,7 +19,7 @@ if __name__ == "__main__" and len(sys.argv) > 1:
     sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
 import app
 from language import COPY, LANG
-from test_app import Sandbox, start, send
+from tests.test_app import Sandbox, start, send
 
 FAMILIES = {
     "time": "FUTURE_DELIVERY_REQUESTED CUSTOMER_NOT_REACHABLE confirm_reattempt slot day late",

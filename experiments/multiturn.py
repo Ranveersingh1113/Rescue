@@ -24,7 +24,7 @@ import storage
 from language import COPY
 from generalization import identify, LABELS, WRITES
 from experiments.compare import Pilot, target
-from test_app import start, send
+from tests.test_app import start, send
 
 
 ROOT = Path.cwd()

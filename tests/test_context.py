@@ -5,8 +5,8 @@ import pytest
 
 import app
 import dialogue
-from test_app import start, send, Sandbox
-from test_guided import create, post, text, FORM, data, body
+from tests.test_app import start, send, Sandbox
+from tests.test_guided import create, post, text, FORM, data, body
 
 DEST = "Flat 78, Sycamore Place, near Library, 400013"
 

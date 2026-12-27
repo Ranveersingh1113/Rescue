@@ -4,7 +4,7 @@ import pytest
 
 import app
 from storage import db, save, setup
-from test_app import Sandbox
+from tests.test_app import Sandbox
 
 
 @pytest.fixture

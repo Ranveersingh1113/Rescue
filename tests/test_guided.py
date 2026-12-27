@@ -2,7 +2,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 import pytest
 import app
-from test_app import Sandbox, goodbye, start, send
+from tests.test_app import Sandbox, goodbye, start, send
 
 FORM = dict(
     house="Flat 204B",

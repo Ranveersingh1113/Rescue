@@ -1,5 +1,5 @@
 import pytest
-from test_app import start, send, Sandbox
+from tests.test_app import start, send, Sandbox
 
 
 @pytest.mark.parametrize(

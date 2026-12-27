@@ -23,7 +23,7 @@ if __name__ == "__main__" and "--before" in sys.argv:
     sys.path.insert(0, str(BASE))
 
 from experiments import multiturn as mt  # noqa: E402
-from test_app import Sandbox, start, send  # noqa: E402
+from tests.test_app import Sandbox, start, send  # noqa: E402
 
 app = mt.app
 D = app.dialogue
