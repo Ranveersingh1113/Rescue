@@ -4,7 +4,7 @@ When a cash-on-delivery parcel cannot be delivered, Rescue messages the customer
 
 **Live app:** https://rescue-ndr-pilot.fly.dev (no login needed)
 
-> **Testing STOP?** STOP blocks the customer's phone number, as the brief requires. All sandbox shipments share one number, so later chats in the same sandbox tenant stay silent. Test STOP last, or create a new tenant afterwards.
+> **Testing STOP?** STOP blocks the customer's phone number, as the brief requires. Shipments you create with `POST /v1/sandbox/ndr` all share one number, so after a STOP, later ones in that sandbox account stay silent. Test STOP last, or use a new account. The 2,000 shipments already in each account have their own numbers and are not affected.
 
 ![Team inbox](docs/screens/ops-desktop.png)
 
@@ -17,7 +17,7 @@ Open the live app and press **Guided demo**. In about two minutes it takes you t
 3. The carrier is updated, and the timeline shows each step.
 4. Another customer stays silent, so the app calls them. You answer, by voice or by button.
 
-To explore freely, press **New demo**. Those cases are simulated. Please use made-up details, because the inbox is open to every visitor.
+To explore freely, press **New demo**. Those cases are simulated. Please use made-up details, because the inbox is open to every visitor. New sandbox failures are always Wakefit orders. The judge endpoints work with all ten brands in the sandbox.
 
 ## What it does
 
@@ -46,6 +46,7 @@ Both return `messages`. The first also returns `conversation_id`. These act on t
 | Same exam with rules only, no model | 61 of 180 |
 | Supplied conversations, rules only | 300 of 300 |
 | 28 live chats at the same moment | 28 of 28 |
+| Judge endpoints on the sandbox's own shipments, 9 brands, checked in the carrier's records | 20 of 20 |
 
 The model was not run on the supplied conversations, because client data is never sent to an outside model. The exams are fictional and were written by another AI model. Details are in [how messages are read](docs/interpreter.md).
 
