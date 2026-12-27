@@ -50,6 +50,17 @@ Both return `messages`. The first also returns `conversation_id`. These act on t
 
 The model was not run on the supplied conversations, because client data is never sent to an outside model. The exams are fictional and were written by another AI model. Details are in [how messages are read](docs/interpreter.md).
 
+## Customer data and AI
+
+**Chat messages are not stored by the AI provider.** Our xAI account has zero data retention switched on, and xAI confirms it on every chat response.
+
+- PINs, phone numbers and house numbers typed as digits are swapped for fake ones before a message leaves our server.
+- Street and landmark names are sent, because the model needs them to read an address. They are not kept.
+- The voice call never asks for an address. xAI does not confirm zero retention on speech responses, so calls are limited to made-up customers.
+- Our own copy of each chat is encrypted, and message text is kept out of our logs.
+
+More in [how messages are read](docs/interpreter.md#privacy).
+
 ## Run it locally
 
 You need Docker. No keys or settings are required.
