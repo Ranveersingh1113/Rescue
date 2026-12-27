@@ -76,6 +76,54 @@ sequenceDiagram
 | The customer goes quiet | One reminder after 30 minutes. In demos, one web call after another 30, between 9 am and 9 pm. Then the team queue |
 | The bot cannot help | A person takes over and the bot stays silent |
 
+## Data model
+
+Everything is in one SQLite file. A case is one failed delivery and its whole conversation.
+
+```mermaid
+erDiagram
+    cases ||--o{ whatsapp_jobs : "invitations to send"
+    cases ||--o{ impact_events : "delivery results and costs"
+    suppressed ||--o{ cases : "blocks by contact"
+    cases {
+        text id PK "random"
+        text incident UK "keyed hash, stops duplicate chats"
+        text contact "keyed hash of the phone number"
+        text status "waiting, human, reattempt, rto..."
+        real updated
+        real due "next reminder, call or retry"
+        text summary "list view: AWB, brand, reason, result"
+        blob body "encrypted: customer, chat, timeline, pending command"
+    }
+    suppressed {
+        text contact PK "keyed hash, set by STOP"
+    }
+    whatsapp_jobs {
+        text id FK
+        text kind "opening or reminder"
+        real due
+    }
+    impact_events {
+        text event_key PK "keyed hash, stops double counting"
+        text case_id FK
+        text kind "delivered, rto, cost, outreach_cost"
+        int amount_paise
+    }
+    cohort_shipments {
+        text awb_tag PK "keyed hash"
+        text status "delivered, rto, pending"
+    }
+    tms_requests {
+        blob bucket "hash of the carrier key"
+        real expires "rate limit window"
+        int scan "background or customer request"
+    }
+```
+
+- **Names, phone numbers, addresses and messages** are only in the encrypted `body`.
+- **A booking waiting to be sent** is saved in `body` with its unique key first, so a restart can finish it safely.
+- **Unique `incident`** means the same failure never opens two chats.
+
 ## Finding failed deliveries
 
 The app checks the carrier's list of open failures. It opens one chat per failure, however often it sees it.
@@ -89,9 +137,22 @@ The customer's web page rings. The call speaks the bot's message and sends the a
 
 **Addresses are never taken by voice.** Numbers cannot be swapped inside a recording, so the call asks the customer to type the address instead. xAI's speech service does not confirm zero retention on each response as its chat service does, so calls are limited to made-up customers.
 
+## Trade-offs
+
+| We chose | Instead of | What we gave up |
+|---|---|---|
+| One server and SQLite | Several servers and PostgreSQL | Growth past one machine |
+| Model reads, code decides | An AI agent that calls the carrier itself | Some flexibility in odd conversations |
+| A yes to every change | Acting on the first message | Speed, since each change takes two messages |
+| Checking the carrier for new failures | A webhook | A delay of up to two minutes, but no missed events |
+| STOP blocks the phone number | Blocking one parcel | Later chats to that number, even when helpful |
+| A web chat and web call | WhatsApp and phone lines | Reaching customers who do not open the link |
+
+The full list, with reasons, is in [decisions](docs/decisions.md).
+
 ## Deployment
 
-The live app is one always-on machine on Fly.io with a 1 GB encrypted disk. See [fly.toml](../fly.toml). **Run exactly one machine**, because the timers and SQLite are not shared.
+The live app is one always-on machine on Fly.io with a 1 GB encrypted disk. See [fly.toml](fly.toml). **Run exactly one machine**, because the timers and SQLite are not shared.
 
 ```sh
 fly auth login
@@ -114,4 +175,4 @@ fly deploy --ha=false
 | `ENABLE_VOICE`, `VOICE_URL` | Turns on the web call, and the hosted voice that uses `INTERPRETER_KEY` |
 | `OPS_PASSWORD` | Adds a login to the inbox, username `ops`. Without it the inbox is open |
 | `TMS_PILOT_KEY`, `ENABLE_POLLING` | Pick up real incidents every two minutes. The inbox then refuses to open without a password |
-| `BRAND_CONFIG` | Brand rules, see [examples](../brands.example.json) |
+| `BRAND_CONFIG` | Brand rules, see [examples](brands.example.json) |
