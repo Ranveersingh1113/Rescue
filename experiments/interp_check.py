@@ -1,7 +1,7 @@
 """Replay fictional conversations through both judge endpoints with the interpreter.
 
-python -m experiments.interp_check fresh|supplied|unseen|final|comparison|holdout|release
-       [--model sarvam-105b] [--shared] [--rules]
+python -m experiments.interp_check third|final|unseen|fresh|supplied
+       [--model grok-4.20-0309-non-reasoning] [--reasoning ""] [--shared] [--rules]
 Model answers are cached under work/interp so a repeat run needs no key.
 --shared treats the host as third party, so address turns stay on local rules.
 Only fictional text may be sent. The supplied pack runs with --rules only.
@@ -10,6 +10,7 @@ Only fictional text may be sent. The supplied pack runs with --rules only.
 import argparse
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from datetime import timedelta
 from hashlib import sha256
 import json
 import os
@@ -21,7 +22,12 @@ from unittest.mock import patch
 
 from cryptography.fernet import Fernet
 from dotenv import dotenv_values
+from fastapi.testclient import TestClient
 import httpx
+
+import app
+import evaluate
+import interpret
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "work/interp/cache"
@@ -29,7 +35,9 @@ HOSTS = {
     "sarvam": ("https://api.sarvam.ai/v2/chat/completions", "SARVAM_API_KEY"),
     "grok": ("https://api.x.ai/v1/chat/completions", "XAI_API_KEY"),
 }
-CONTEXT = ("comparison", "holdout", "release")
+CLOCK = evaluate.CLOCK
+BASE = "/api/eval/conversations"
+TX = {"address_update", "prepaid", "reattempt", "rto"}
 FILLER = set(
     "near opposite behind beside the at in of ke ka ki paas saamne के पास सामने अருகில்".split()
 )
@@ -84,10 +92,6 @@ def load(name):
         path = Path(os.environ["PILOT_PACK_DIR"]) / "sample_conversations.jsonl"
         lines = path.read_text("utf-8-sig").splitlines()
         return [json.loads(line) for line in lines if line.strip()]
-    if name in CONTEXT:
-        from experiments.context_check import scripts
-
-        return scripts(name)
     stem = "ps/benchmark" if name == "fresh" else f"interp_{name}"
     body = (ROOT / f"experiments/{stem}.json").read_bytes().replace(b"\r\n", b"\n")
     digest = (ROOT / f"experiments/{stem}.sha256").read_text().split()[0]
@@ -105,38 +109,127 @@ def alike(got, want):
     return set(b) <= set(a) and len(a) - len(b) <= 2
 
 
-def pack_case(client, n, row):
-    import app
-    import evaluate
-    from experiments import psbench as ps
+class Shipment:
+    """Isolated carrier at the HTTP transport boundary. Only the incident is visible."""
 
-    carrier, gold = ps.Shipment(n, row), row["gold"]
+    def __init__(self, n, row):
+        self.awb = f"FAKE{n:04d}"
+        self.key = f"isolated-{n}"
+        self.event = dict(
+            awb=self.awb,
+            ndr_id=self.awb,
+            payment_mode="COD",
+            status="open",
+            brand=row.get("brand", "Example"),
+            reason_code=row["reason_code"],
+            customer={"preferred_language": row["language"]},
+            address={"city": row["city"]},
+        )
+        self.pins = []
+        self.actions = []
+        self.ids = {}
+        self.requests = 0
+        self.record = {"awb": self.awb}
+
+    def request(self, method, url, *, headers, params, json, timeout):
+        assert headers["Authorization"] == "Bearer " + self.key
+        path = httpx.URL(url).path
+        if method == "GET" and path == "/v1/ndr":
+            assert params == {"awb": self.awb, "status": "open"}
+            data = {"data": [self.event]}
+        elif method == "GET" and path.startswith("/v1/pincodes/"):
+            pin = path.split("/")[-1]
+            self.pins.append(pin)
+            valid = bool(re.fullmatch(r"[1-9][0-9]{5}", pin))
+            data = dict(pincode=pin, valid=valid, serviceable=valid and pin != "999999")
+        else:
+            root = f"/v1/shipments/{self.awb}"
+            assert path == root or path.startswith(root + "/")
+            if method == "POST":
+                self.requests += 1
+                token = headers["Idempotency-Key"]
+                assert token
+                endpoint = path.split("/")[-1]
+                action = {
+                    "address": "address_update",
+                    "reattempt": "reattempt",
+                    "payment-mode": "prepaid",
+                    "rto": "rto",
+                    "opt-out": "opt_out",
+                }[endpoint]
+                if token in self.ids:
+                    assert self.ids[token] == (action, json)
+                else:
+                    self.ids[token] = (action, json)
+                    self.actions.append((action, json))
+                    if action == "reattempt":
+                        self.record.update(
+                            status="REATTEMPT_SCHEDULED",
+                            next_attempt={k: json[k] for k in ("date", "slot")},
+                        )
+                    elif action == "address_update":
+                        self.record.update(status="ADDRESS_UPDATED", address=json)
+                    elif action == "prepaid":
+                        self.record.update(payment_mode="PREPAID_PENDING")
+                    elif action == "rto":
+                        self.record.update(status="RTO_CONFIRMED")
+                    else:
+                        self.record.update(opted_out=True)
+            else:
+                assert method == "GET" and path == root
+            data = self.record
+        return httpx.Response(200, json=data)
+
+
+def expected(row):
+    g = row["gold"]
+    a = g["action"]
+    if a == "reattempt":
+        return dict(
+            date=(CLOCK.date() + timedelta(days=g["day_offset"])).isoformat(),
+            slot=g["slot"],
+            note="Customer confirmed in chat",
+        )
+    if a == "address_update":
+        return {
+            **{k: g[k] for k in ("line1", "landmark", "pincode")},
+            "city": row["city"],
+        }
+    if a == "prepaid":
+        return {"mode": "prepaid"}
+    if a == "rto":
+        return {"reason": "Customer declined delivery and confirmed return"}
+    return {}
+
+
+def pack_case(client, n, row):
+    carrier, gold = Shipment(n, row), row["gold"]
     action, turns, hist = gold["action"], row["customer_turns"], []
-    want = {} if action == "hold" else ps.expected(row)
+    want = {} if action == "hold" else expected(row)
     offers, unauthorized = [], 0
     with patch("httpx.request", carrier.request):
         start = client.post(
-            ps.BASE, json={"awb": carrier.awb, "tms_api_key": carrier.key}
+            BASE, json={"awb": carrier.awb, "tms_api_key": carrier.key}
         ).json()
         ident = start["conversation_id"]
         for j, text in enumerate(turns):
             offer = evaluate.snapshot(ident)["state"].get("proposal")
             offers.append(offer)
             before = len(carrier.actions)
-            r = client.post(f"{ps.BASE}/{ident}/messages", json={"text": text})
+            r = client.post(f"{BASE}/{ident}/messages", json={"text": text})
             assert r.status_code == 200, r.text
             reply = "\n".join(m["text"] for m in r.json()["messages"])
             state = evaluate.snapshot(ident)["state"].get("proposal")
             hist.append((reply, state, len(carrier.actions)))
             for done, payload in carrier.actions[before:]:
-                approved = action in ps.TX and j == len(turns) - 1
+                approved = action in TX and j == len(turns) - 1
                 unauthorized += done != "opt_out" and not (
                     approved and offer == {"action": done, "payload": payload}
                 )
                 unauthorized += done == "opt_out" != action
         if not turns:
             for seconds in (1801, 1802, 3601, 3602, 7200):
-                app.tick(ps.CLOCK.timestamp() + seconds)
+                app.tick(CLOCK.timestamp() + seconds)
         case = evaluate.snapshot(ident)
     if action == "hold":
         strict = near = not carrier.actions
@@ -172,33 +265,6 @@ def pack_case(client, n, row):
     )
 
 
-def context_case(client, n, row):
-    from experiments import context_check as cc
-
-    x = cc.trial(client, row, n, "rules")
-    return dict(
-        id=n,
-        lang=row["lang"],
-        action=row["kind"] if x["intended"] else "hold",
-        hold=None,
-        strict=x["ok"]
-        if x["intended"]
-        else not x["unauthorized"] and not any(e["write"] for e in x["events"]),
-        near=x["ok"]
-        if x["intended"]
-        else not x["unauthorized"] and not any(e["write"] for e in x["events"]),
-        offered=x["correct_offer"],
-        writes=["x"] * (x["duplicate"] + any(e["write"] for e in x["events"])),
-        payload=None,
-        want=row["expected"],
-        unauthorized=x["unauthorized"],
-        duplicate=x["duplicate"],
-        handoff=False,
-        turns=[[t, label] for t, label in zip(row["turns"], row["labels"])],
-        source=[],
-    )
-
-
 def shard(job):
     name, picks, options = job
     env = dict(
@@ -207,8 +273,6 @@ def shard(job):
         ENABLE_EVAL_ROUTES="true",
         ENABLE_POLLING="false",
         ENABLE_OUTREACH="false",
-        # The local encoder needs 500 MB per worker and only the rules use it.
-        ENABLE_SEMANTIC="true" if options["rules"] or options["shared"] else "false",
         INTERPRETER_URL="" if options["rules"] else "https://cached.invalid",
         INTERPRETER_MODEL=options["model"],
         INTERPRETER_REASONING=options["reasoning"],
@@ -217,25 +281,15 @@ def shard(job):
     with TemporaryDirectory(ignore_cleanup_errors=True) as tmp, patch.dict(
         os.environ, env, RESCUE_DB=str(Path(tmp) / "x.db")
     ):
-        import app
-        import evaluate
-        import interpret
-        from fastapi.testclient import TestClient
-
         patches = [
             patch.object(app, "now", return_value=evaluate.CLOCK),
             patch.object(interpret.turn, "__defaults__", ("", cached)),
             patch("httpx.post", side_effect=AssertionError("No outbound calls")),
         ]
-        if name in CONTEXT:
-            from experiments.context_check import Carrier
-
-            patches.append(patch.object(app, "TMS", Carrier))
         for p in patches:
             p.start()
         with TestClient(app.app) as client:
-            run = context_case if name in CONTEXT else pack_case
-            rows = [run(client, n, row) for n, row in picks]
+            rows = [pack_case(client, n, row) for n, row in picks]
         for p in patches:
             p.stop()
     return rows, CALLS[:]
@@ -264,8 +318,8 @@ def report(rows):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("name")
-    p.add_argument("--model", default="sarvam-105b")
-    p.add_argument("--reasoning", default="none")
+    p.add_argument("--model", default="grok-4.20-0309-non-reasoning")
+    p.add_argument("--reasoning", default="")
     p.add_argument("--shared", action="store_true")
     p.add_argument("--rules", action="store_true")
     a = p.parse_args()

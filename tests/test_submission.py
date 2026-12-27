@@ -49,7 +49,7 @@ def test_unseen_routing(client, monkeypatch):
 
     monkeypatch.setattr(Sandbox, "lookup", incident)
     correct = total = 0
-    for row in Path("docs/holdout.txt").read_text("utf8").splitlines():
+    for row in Path("tests/routing.txt").read_text("utf8").splitlines():
         if " " not in row:
             lang = row
             continue

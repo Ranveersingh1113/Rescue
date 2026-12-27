@@ -13,7 +13,7 @@ Run `python local_demo.py` and use fresh demo shipments. Only use fictional deta
 1. Type “Flat 204B, Rose Heights, Birch Road”. Open **Enter address**. The known street and city should be present. Add “Opposite Moon School” and 999999. Submit, then type 400013. This demonstrates field retention after the simulated carrier rejects the first PIN.
 2. Read back the complete review card. Type “Change landmark to Sunrise Tower”. Confirm only the new review. The second tab refreshes automatically and an old confirmation cannot write. Show one simulated address update in the operator timeline.
 3. In a scheduling case choose **More dates** when available. Type “evening”, change the time, and check the full date before accepting. In a refusal case select **Return order**, then **Cancel**. Delivery remains unchanged.
-4. Choose a fresh address case and type “தமிழ்”. Open the form and stop messages. Show that no reminder or further offer appears. For a repeatable demonstration, see the [browser evidence and evaluation](guided.md).
+4. Choose a fresh address case and type “தமிழ்”. Open the form and stop messages. Show that no reminder or further offer appears. `python guided_browser.py` repeats these checks.
 
 ## If a reschedule is wrong
 
@@ -23,6 +23,6 @@ Check the timeline, request identity and carrier history before any retry. A tim
 
 ## Trade-offs and week one
 
-Five days favored one worker, durable SQLite, local clarification and a human queue. Prioritize accurate confirmations and recovery over voice, extra providers or automated reversals. For voice, require a consented line, approved provider, suppression and ownership checks immediately before dialing, and a single shared reminder budget. No voice integration is enabled.
+Five days favored one worker, durable SQLite, a model that only reads and a human queue. See [decisions](decisions.md). Prioritize accurate confirmations and recovery over voice, extra providers or automated reversals. For voice, require a consented line, approved provider, suppression and ownership checks immediately before dialing, and a single shared reminder budget. No voice integration is enabled.
 
 Compare matched brand and reason groups with the manual desk. Review reach within 30 minutes, replies, handoffs, backlog, median resolution, opt-outs, wrong actions and duplicate writes daily. Pause on unwanted outreach or duplicate mutations. Track completed reattempt success, verified deliveries, missing costs and pending outcomes. Wait for mature four-week cohorts before claiming an RTO reduction.

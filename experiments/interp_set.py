@@ -1,6 +1,6 @@
 """Author an unseen fictional exam with Grok. Only the specs below leave this machine.
 
-The system under test uses a different provider. The author never sees the engine,
+The system under test uses a different model. The author never sees the engine,
 its prompt or earlier fixtures. Structural checks only: nobody reads the messages
 before the first score. python -m experiments.interp_set --generate NAME SEED
 """

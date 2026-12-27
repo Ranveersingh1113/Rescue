@@ -24,7 +24,6 @@ import guided
 from storage import setup, db, tag, get, save, blocked, summary
 from tms import TMS, TmsError
 import policy
-import semantic
 import interpret
 import impact
 import outreach
@@ -366,16 +365,12 @@ def turn(ident, text, channel, revision=None, interaction=None):
                 c["state"].pop("expires", None)
             if action == "redirect" and c["state"].get("misses"):
                 label = policy.suggest(text)
-                source = "Local"
-                if not label:
-                    label = semantic.suggest(text)
-                    source = "Local semantic"
                 if label and dialogue.question_key(c["event"], label) == "handoff":
                     action = "handoff"
                 if label:
                     reply = dialogue.question(c["event"], c["state"]["lang"], label)
                     c["state"]["clarification"] = label
-                    log(c, source + " intent suggestion · " + label)
+                    log(c, "Local intent suggestion · " + label)
             if action not in ("opt_out", "close_politely") and not policy.allowed(
                 policy.PROFILES.get(c["event"]["brand"], {}), c["state"], action
             ):
@@ -492,7 +487,6 @@ def timers(stop):
 @asynccontextmanager
 async def lifespan(app):
     setup()
-    semantic.load()
     stop = threading.Event()
     tasks = [timers]
     if outreach.enabled():

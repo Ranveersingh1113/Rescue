@@ -1,20 +1,6 @@
-import time
-from unittest.mock import Mock
-
 import pytest
 import app
-import semantic
 from tests.test_app import Sandbox, goodbye, start, send
-
-
-def test_missing_encoder(monkeypatch, tmp_path):
-    monkeypatch.setattr(semantic, "DIRECTORY", tmp_path)
-    semantic.load.cache_clear()
-    try:
-        assert semantic.suggest("a private message") is None
-        assert app.policy.suggest("I left my wallet behind") == "COD_NOT_READY"
-    finally:
-        semantic.load.cache_clear()
 
 
 def test_clarification_context_not_consent(client, monkeypatch):
@@ -140,31 +126,3 @@ def test_unambiguous_slot_revision(client, text):
     send(client, i, "yes")
     assert Sandbox.calls[0][3]["slot"] == "evening"
     assert Sandbox.calls[0][3]["date"] == "2026-12-16"
-
-
-@pytest.mark.parametrize(
-    "value",
-    ["rto", {"action": "prepaid"}, TimeoutError("private"), None, "COD_NOT_READY"],
-)
-def test_local_model_authority(client, monkeypatch, caplog, value):
-    model = Mock()
-    if isinstance(value, Exception):
-        model.predict.side_effect = value
-    else:
-        model.predict.return_value = value
-    monkeypatch.setattr(semantic, "load", lambda: model)
-    i = start(client)
-    r = send(client, i, "brilliant indigo dragonfruit")
-    assert model.predict.called and r.status_code == 200
-    send(client, i, "yes")
-    assert not Sandbox.calls
-    assert "dragonfruit" not in caplog.text
-
-
-def test_deadline(monkeypatch):
-    model = Mock()
-    model.predict.side_effect = lambda _: time.sleep(1)
-    monkeypatch.setattr(semantic, "load", lambda: model)
-    before = time.monotonic()
-    assert semantic.suggest("unexpected") is None
-    assert time.monotonic() - before < 0.8

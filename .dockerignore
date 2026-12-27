@@ -1,10 +1,6 @@
 *
 !Dockerfile
 !requirements.txt
-!requirements-semantic.txt
-!fetch_encoder.py
-!semantic.py
-!teacher.json
 !brands.example.json
 !app.py
 !guided.py
