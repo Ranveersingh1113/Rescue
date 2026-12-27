@@ -17,7 +17,7 @@ Open the live app and press **Guided demo**. In about two minutes it takes you t
 3. The carrier is updated, and the timeline shows each step.
 4. Another customer stays silent, so the app calls them. You answer, by voice or by button.
 
-To explore freely, press **New demo**. Those cases are simulated. Please use made-up details, because the inbox is open to every visitor. New sandbox failures are always Wakefit orders. The judge endpoints work with all ten brands in the sandbox.
+To explore freely, press **New demo**. Those cases are simulated. Please use made-up details, because the inbox is open to every visitor. New sandbox failures are always Wakefit orders. The judge endpoints were tested with nine of the sandbox's ten brands.
 
 ## What it does
 

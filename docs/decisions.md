@@ -15,7 +15,7 @@ A larger setup with several servers and PostgreSQL was planned and dropped. One 
 **Cost:** it cannot run on more than one machine.
 
 ### 4. STOP blocks the phone number, not just the parcel
-The client said a person who says STOP must never be messaged again. We confirm once, then stay silent. Every sandbox shipment shares one phone number, so a STOP there also silences later chats in the same tenant. We considered an exception for judges and rejected it, because the test should show what real customers get.
+The client said a person who says STOP must never be messaged again. We confirm once, then stay silent. Newly created sandbox shipments all share one phone number, so a STOP on one also silences later ones in the same account. We considered an exception for judges and rejected it, because the test should show what real customers get.
 **Cost:** phrases like "stop there" are sometimes read as STOP. We accept that, because missing a real STOP is worse.
 
 ### 5. Move from rules to a language model
