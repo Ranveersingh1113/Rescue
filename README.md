@@ -107,11 +107,12 @@ docker compose run --rm --build -v "./:/app" rescue python -m pytest -q -p no:ca
 |---|---|---|
 | In the app | xAI Grok 4.20 | Reads messages the rules cannot. It never writes to the carrier |
 | In the app | xAI speech | Speaks and listens during the web call |
+| Building | OpenAI Codex | The first build, 23 to 26 December |
 | Building | Claude Code with Claude Opus | Code, tests, documents and deployment from 26 December, marked in commits |
 | Testing | AI agents, Grok 4.7 | Wrote fictional customer chats, including the three locked exams |
 | Tried and dropped | Sarvam 105B, a small local E5 model | Compared for reading messages. See [decisions](docs/decisions.md) |
 
-A person chose the scope, providers, STOP rule and release. The coding assistant read the supplied pilot pack while building. The app itself never sent the supplied conversations to a model.
+A person chose the scope, providers, STOP rule and release. The coding assistants worked with the supplied pilot pack while building. The app itself never sent the supplied conversations to a model.
 
 ## Read more
 
